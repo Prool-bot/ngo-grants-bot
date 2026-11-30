@@ -226,7 +226,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "wooloo.org", "xhbt.org", "artdeadline.com", "transartists.org", "onthemove.org", "resartis.org",
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
-                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales")
+                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -3584,8 +3584,18 @@ def is_weak_source_url(url: str) -> bool:
         return True
     if re.match(r"forms?\d*\.", host):
         return True
-    m = re.search(r"/(20\d\d)/\d{1,2}/", p.path)
-    return bool(m and int(m.group(1)) < date.today().year - 1)
+    m = re.search(r"/(20\d\d)/(\d{1,2})/", p.path)
+    if not m:
+        return False
+    if int(m.group(1)) < date.today().year - 1:
+        return True
+    # Новина/стаття з датою в шляху, старша за ~5 місяців (пост 4180: КПІ,
+    # травень 2026) — майже напевно вже не актуальне оголошення.
+    try:
+        age = (date.today().year - int(m.group(1))) * 12 + date.today().month - int(m.group(2))
+    except ValueError:
+        return False
+    return age >= 5
 
 
 def _host_matches_title(url: str, title: str) -> bool:
