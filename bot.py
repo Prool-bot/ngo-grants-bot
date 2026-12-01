@@ -3532,11 +3532,19 @@ _GENERIC_TITLE_WORDS = {"grant", "grants", "fund", "funds", "funding", "call", "
                         "opportunity", "support", "with", "from", "that", "this", "for", "the", "and", "into"}
 
 
+_WP_REST_POST_RE = re.compile(r"^(?P<base>.*?)/wp-json/wp/v2/(?:posts|pages|[\w\-]+)/(?P<id>\d+)/?$")
+
+
 def clean_tracking_params(url: str) -> str:
     """Прибирає utm_*/fbclid/gclid тощо (напр. utm_source=chatgpt.com), щоб у пості
-    не було службових міток і щоб одне посилання не рахувалось двічі."""
+    не було службових міток і щоб одне посилання не рахувалось двічі. Сирий
+    WordPress REST-ендпоінт (…/wp-json/wp/v2/posts/ID — пост 4284) перетворює на
+    звичайну сторінку …/?p=ID, яка редіректить на нормальну адресу допису."""
     try:
         p = urlparse(url)
+        m = _WP_REST_POST_RE.match(url.split("?")[0])
+        if m:
+            return f"{m.group('base')}/?p={m.group('id')}"
         if not p.query:
             return url
         q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
@@ -3576,6 +3584,13 @@ def is_weak_source_url(url: str) -> bool:
     if _FORM_HOST_RE.search(host) or (host == "docs.google.com" and "/forms/" in p.path):
         return True
     if any(d in host for d in KNOWN_AGGREGATOR_DOMAINS):
+        return True
+    # Соцмережі (пост 4290: instagram.com/p/…) — не першоджерело.
+    if any(host == d or host.endswith("." + d) for d in SOCIAL_MEDIA_DOMAINS + ("threads.net", "threads.com", "youtu.be", "fb.me")):
+        return True
+    # Сторінка-список (тег/рубрика), а не конкретне оголошення (пост 4289: mon.gov.ua/tag/…),
+    # і «сирий» REST-ендпоінт WordPress, який не відкривається як сторінка.
+    if re.search(r"/(tags?|category|categories|topic|topics)/", p.path.lower()) or "/wp-json/" in p.path.lower():
         return True
     # Загальне правило для невідомих хостів: адреса сама каже, що це форма заявки
     # (/forms/, /form/, /apply-form, responsepage.aspx, /viewform), а не опис програми.
