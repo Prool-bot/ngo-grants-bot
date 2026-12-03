@@ -226,7 +226,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "wooloo.org", "xhbt.org", "artdeadline.com", "transartists.org", "onthemove.org", "resartis.org",
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
-                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua")
+                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -1210,6 +1210,34 @@ _NATIONAL_GOV_HOST_RE = re.compile(
     r"grants\.gov|nih\.gov|nsf\.gov|ed\.gov|usda\.gov|hhs\.gov)$", re.IGNORECASE)
 
 
+# Позиції/стипендії для дослідників при конкретному університеті, консорціумні
+# програми та кадрові бази — не для ГО/митців/молоді (пости 4305–4310 та ін.).
+_ACADEMIC_POSITION_RE = re.compile(
+    r"\bph\.?\s?d\b|\bdphil\b|doctoral|doctorate|post-?doc|research fellow|"
+    r"докторант|аспірант|постдок|докторськ", re.IGNORECASE)
+_CONSORTIUM_RE = re.compile(r"consorti|консорціум", re.IGNORECASE)
+_TALENT_POOL_RE = re.compile(r"talent (platform|pool|network)|job board|кадровий резерв|вакансі", re.IGNORECASE)
+_UNIVERSITY_HOST_RE = re.compile(r"(\.edu(\.[a-z]{2})?$|\.ac\.[a-z]{2}$|univers|(^|\.)uni-|\.uni[a-z]*\.)")
+
+
+def is_academic_or_pool_item(title: str, description: str, link: str) -> str:
+    """Повертає причину відсіву або "". Працює лише для шумних джерел і лише коли
+    Україна в тексті не названа."""
+    text = f"{title} {description}"
+    if re.search(r"\bUkrain|Україн", text, re.IGNORECASE):
+        return ""
+    if _TALENT_POOL_RE.search(title):
+        return "кадрова база/вакансії, не грант"
+    if _ACADEMIC_POSITION_RE.search(f"{title} {description[:600]}"):
+        return "позиція/стипендія для дослідників при університеті"
+    host = (urlparse(link).hostname or "").lower()
+    if re.search(r"fellowship", title, re.IGNORECASE) and not host.endswith(".ua") and _UNIVERSITY_HOST_RE.search(host):
+        return "університетський fellowship"
+    if _CONSORTIUM_RE.search(f"{title} {description[:1500]}"):
+        return "лише для консорціумів"
+    return ""
+
+
 def is_national_gov_url(url: str) -> bool:
     try:
         return bool(_NATIONAL_GOV_HOST_RE.search(urlparse(url).netloc.lower().split(":")[0]))
@@ -1301,6 +1329,12 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
             and not re.search(r"\bUkrain|Україн", f"{title} {description}", re.IGNORECASE)):
         print(f"[{source_label}] Skipped (національне урядове відомство без згадки України): {title[:60]}")
         return _SkippedIrrelevant()
+
+    if strict_fallback and "офіційна сторінка" not in source_label and not source_label.startswith("EU Funding"):
+        _why = is_academic_or_pool_item(title, description, link)
+        if _why:
+            print(f"[{source_label}] Skipped ({_why}, Україна не названа): {title[:60]}")
+            return _SkippedIrrelevant()
 
     if strict_fallback and not source_label.startswith("Google Alerts:") and is_likely_country_restricted(f"{title} {description}"):
         print(f"[{source_label}] Skipped (схоже, обмежено конкретною країною — без виклику AI): {title[:60]}")
