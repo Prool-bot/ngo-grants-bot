@@ -610,8 +610,13 @@ def is_semantic_duplicate(title: str, posted_keywords: list, threshold: int = 2,
     tok = deadline_token(deadline)
     # Службові токени дедлайну не беруть участі в загальному правилі.
     plain = lambda s: {w for w in s if not w.startswith("dl2")}
+    # Рік («2027») і загальні слова («стипендія», «молодих») самі по собі не
+    # доводять, що це той самий конкурс (хибний «дубль» SCAR INSTANT).
+    _generic = {"стипендія", "стипендії", "стипендію", "молодих", "молоді", "вчених",
+                "науковців", "митців", "художників", "фільму", "документального"}
+    meaningful = lambda s: {w for w in s if not w.isdigit() and w not in _generic}
     for existing_kw in posted_keywords:
-        if len(kw & plain(existing_kw)) >= threshold:
+        if len(meaningful(kw) & meaningful(plain(existing_kw))) >= threshold:
             return True
     if tok:
         # Той самий дедлайн + спільне РІДКІСНЕ слово назви (наприклад
@@ -1393,6 +1398,37 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
             print(f"[{source_label}] Дубль в архіві: {duplicate_url}")
             return _SkippedDuplicate()
     deadline = ai.get("deadline") or deadline_hint
+
+    _lh = (urlparse(link).hostname or "").lower()
+    if (_lh.endswith("controller.bot") or "/media/files/" in link) and not ai.get("extra_links"):
+        print(f"[{source_label}] Skipped (посилання-джерело — файл Telegram-бота, не офіційна сторінка): {final_title[:60]}")
+        return _SkippedIrrelevant()
+
+    # AI інколи вигадує «Україна належить до ЄС» (допис 4397): прибираємо таке
+    # твердження, а якщо після цього зв'язку з Україною немає — не публікуємо.
+    _ur = ai.get("ukraine_relevance") or ""
+    if _ur and re.search(r"(до\s+яко\w+\s+належить\s+Україна|Україна\s+(є\s+)?(член|належить)|"
+                         r"Україн\w*\s+як\s+(асоційован|член))", _ur, re.IGNORECASE):
+        print(f"[{source_label}] Прибрано вигадане твердження про Україну/ЄС: {_ur[:80]}")
+        ai["ukraine_relevance"] = None
+    if strict_fallback and not source_label.startswith("EU Funding"):
+        _raw = f"{title} {description} {final_title} {ai.get('intro') or ''}"
+        _ua_in_text = bool(re.search(r"\bUkrain|Україн", _raw, re.IGNORECASE))
+        _geo = (ai.get("geography") or "").lower()
+        _global = bool(re.search(r"весь світ|world|global|міжнародн|будь-як", _geo))
+        if not _ua_in_text and not _global and not ai.get("ukraine_relevance"):
+            print(f"[{source_label}] Skipped (географія без України і не глобальна): {final_title[:60]}")
+            return _SkippedIrrelevant()
+        if not _ua_in_text:
+            # Україну не названо в першоджерелі: академічні/консорціумні/кадрові
+            # позиції відсікаємо вже по тексту після AI (SCAR INSTANT, допис 4411).
+            _blob = " ".join([final_title, ai.get("intro") or ""]
+                             + list(ai.get("audience") or []) + list(ai.get("eligible_categories") or [])
+                             + list(ai.get("key_conditions") or []))
+            _why = is_academic_or_pool_item(final_title, _blob, link)
+            if _why:
+                print(f"[{source_label}] Skipped (після AI: {_why}, Україна не названа): {final_title[:60]}")
+                return _SkippedIrrelevant()
 
     # Запобіжник для шумних джерел (strict_fallback=True: Google Alerts,
     # AI-пошук) НА ВИПАДОК, якщо AI (Groq не завжди ідеально дотримується
@@ -3618,6 +3654,9 @@ def is_weak_source_url(url: str) -> bool:
     if _FORM_HOST_RE.search(host) or (host == "docs.google.com" and "/forms/" in p.path):
         return True
     if any(d in host for d in KNOWN_AGGREGATOR_DOMAINS):
+        return True
+    # Медіафайл із сервера Telegram-бота (допис 4392: controller.bot/media/files/…).
+    if host.endswith("controller.bot") or "/media/files/" in p.path:
         return True
     # Соцмережі (пост 4290: instagram.com/p/…) — не першоджерело.
     if any(host == d or host.endswith("." + d) for d in SOCIAL_MEDIA_DOMAINS + ("threads.net", "threads.com", "youtu.be", "fb.me")):
