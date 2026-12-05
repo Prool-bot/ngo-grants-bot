@@ -2543,6 +2543,13 @@ def run_tg_channel(username: str, channel_name: str,
             except Exception as e:
                 print(f"[@{username}] TG-пошук першоджерела не вдався: {e}")
                 source_url, source_label = None, None
+        if not source_url and username != "houseofeurope":
+            # Канали-ретранслятори (допис 4427: t.me/grants_here/…) — не першоджерело.
+            # Без офіційної сторінки не публікуємо, щоб канал не віддавав читачів агрегаторам.
+            print(f"[@{username}] Skipped (не знайдено першоджерело, лишився лише пост каналу-агрегатора): {first_line[:60]}")
+            save_posted_link(item_key)
+            posted_links.add(item_key)
+            continue
         if not source_url:
             source_url, source_label = msg_url, f"{channel_name} — джерело"
 
@@ -3712,9 +3719,18 @@ def prefer_official_main(link: str, label: str, extras: list, title: str):
     return link, label, extras
 
 
+_CALL_SUBDOMAIN_RE = re.compile(r"^[a-z0-9-]*(call|apply|application|grants?|fstp|opencall|submission)[a-z0-9-]*\.[a-z0-9-]+\.", re.I)
+
+
 def is_site_root(url: str) -> bool:
     p = urlparse(url)
-    return p.path.strip("/") == "" and not p.query
+    if p.path.strip("/") != "" or p.query:
+        return False
+    # Окремий піддомен під конкретний конкурс (dstorm-fstp-call1.evalato.com) —
+    # це сторінка оголошення, а не головна сайту (допис 4427).
+    if _CALL_SUBDOMAIN_RE.match((p.hostname or "").lower()):
+        return False
+    return True
 
 
 def page_matches_call(page, title: str, url: str = "") -> bool:
