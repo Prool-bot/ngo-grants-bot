@@ -226,7 +226,8 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "wooloo.org", "xhbt.org", "artdeadline.com", "transartists.org", "onthemove.org", "resartis.org",
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
-                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu")
+                            "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
+                            "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -1218,7 +1219,8 @@ _NATIONAL_GOV_HOST_RE = re.compile(
 # Позиції/стипендії для дослідників при конкретному університеті, консорціумні
 # програми та кадрові бази — не для ГО/митців/молоді (пости 4305–4310 та ін.).
 _ACADEMIC_POSITION_RE = re.compile(
-    r"\bph\.?\s?d\b|\bdphil\b|doctoral|doctorate|post-?doc|research fellow|"
+    r"research (grant|scholarship|fellowship|position)|bolsa de investiga|bolseiro|"
+    r"дослідницьк\w+ стипенді|стипенді\w+ для магістрант|\bph\.?\s?d\b|\bdphil\b|doctoral|doctorate|post-?doc|research fellow|"
     r"докторант|аспірант|постдок|докторськ", re.IGNORECASE)
 _CONSORTIUM_RE = re.compile(r"consorti|консорціум", re.IGNORECASE)
 _TALENT_POOL_RE = re.compile(r"talent (platform|pool|network)|job board|кадровий резерв|вакансі", re.IGNORECASE)
@@ -3662,6 +3664,9 @@ def is_weak_source_url(url: str) -> bool:
         return True
     if any(d in host for d in KNOWN_AGGREGATOR_DOMAINS):
         return True
+    # Вакансійні/«університетські роботи» розділи (допис 4449: …/vacancies/7824/).
+    if re.search(r"/(vacancies|vacancy|university-jobs|jobs?|careers)/", p.path.lower()):
+        return True
     # Медіафайл із сервера Telegram-бота (допис 4392: controller.bot/media/files/…).
     if host.endswith("controller.bot") or "/media/files/" in p.path:
         return True
@@ -4711,6 +4716,12 @@ def run_ai_discovery(posted_links: set, posted_titles: set, posted_keywords: lis
                     print(f"[AI-пошук] Лише стаття без першоджерела, пропускаю: {link[:100]}")
                     continue
                 source_url, source_label = link, "AI-пошук — джерело"
+            if is_weak_source_url(source_url):
+                # Допис 4452: instagram.com/reel/… як «джерело». Соцмережа/агрегатор/форма — не першоджерело.
+                print(f"[AI-пошук] Skipped (джерело — соцмережа/агрегатор/форма): {source_url[:100]}")
+                save_posted_link(link)
+                posted_links.add(link)
+                continue
             resp2 = build_and_send("🔎", title, source_url, description, source_label,
                                     posted_titles, posted_keywords, posted_links,
                                     strict_fallback=True)
