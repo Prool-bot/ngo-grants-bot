@@ -3651,7 +3651,7 @@ def looks_like_article_url(url: str) -> bool:
 
 
 _FORM_HOST_RE = re.compile(r"(^|\.)(forms\.gle|typeform\.com|jotform\.com|airtable\.com|forms\.office\.com|forms\.cloud\.microsoft|forms\.microsoft\.com|forms\.fillout\.com|"
-                           r"surveymonkey\.com|tally\.so|forms\.zohopublic\.com)$", re.I)
+                           r"surveymonkey\.com|tally\.so|forms\.zohopublic\.com|kobotoolbox\.org|ee\.kobotoolbox\.org|ee\.humanitarianresponse\.info)$", re.I)
 
 
 def is_weak_source_url(url: str) -> bool:
@@ -3681,6 +3681,8 @@ def is_weak_source_url(url: str) -> bool:
     # (/forms/, /form/, /apply-form, responsepage.aspx, /viewform), а не опис програми.
     path_q = (p.path + "?" + p.query).lower()
     if re.search(r"(/forms?/|/apply[-_]?form|/application[-_]?form|responsepage\.aspx|/viewform|/submit[-_]?form)", path_q):
+        return True
+    if "/accounts/login" in p.path.lower() or "kobotoolbox" in host:
         return True
     if re.match(r"forms?\d*\.", host):
         return True
