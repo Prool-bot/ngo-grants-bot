@@ -3790,6 +3790,11 @@ def page_matches_call(page, title: str, url: str = "") -> bool:
     host = (urlparse(url).hostname or "").lower() if url else ""
     trusted = bool(url) and (_host_matches_title(url, title) or any(
         z in host for z in (".gov", ".edu", ".europa.eu", ".int", ".org.ua", ".fund")))
+    # Короткі назви (2–4 значущі слова): сторінка має містити їх усі. Інакше збіг двох
+    # слів із трьох видає чужу подію за першоджерело (Winter Omics Hackathon ↔
+    # Cambridge «Hackathon AI cancer omics», допис 4502).
+    if 2 <= len(words) <= 4:
+        return hit >= 1.0
     return hit >= (0.3 if trusted else 0.5)
 
 
