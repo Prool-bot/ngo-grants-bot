@@ -227,7 +227,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
                             "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
-                            "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
+                            "chancehub.ai", "reviewedbyartists.com", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -979,7 +979,24 @@ def ai_preclassify(title: str, description: str, source: str):
 
 
 def _bullets(items) -> str:
-    return "\n".join(f"• {it}" for it in items) if items else ""
+    if not items:
+        return ""
+    # Прибираємо повтори (допис Kucku: «€800 stipend» + окремо «стипендія», «подорожі»…):
+    # однослівний пункт без цифр відкидаємо, якщо його корінь уже є в іншому пункті
+    # або це англомовне слово з уже наявного пункту; точні дублі — теж.
+    out, seen = [], set()
+    for it in items:
+        key = re.sub(r"\s+", " ", str(it).strip().lower())
+        if key and key not in seen:
+            seen.add(key)
+            out.append(str(it).strip())
+    singles = [x for x in out if len(x.split()) == 1 and not re.search(r"\d", x)]
+    others = [x for x in out if x not in singles]
+    keep_singles = [x for x in singles
+                    if not any(x.lower()[:5] in o.lower() for o in others)]
+    # однослівні пункти, що лише повторюють сусідні однослівні, лишаємо тільки якщо вони є єдиними
+    final = others + (keep_singles if not others else [])
+    return "\n".join(f"• {it}" for it in (final or out))
 
 def _dedupe_paragraphs(msg: str) -> str:
     """Запобіжник на випадок, якщо AI (чи саме джерело) продублювало
@@ -3651,7 +3668,7 @@ def looks_like_article_url(url: str) -> bool:
 
 
 _FORM_HOST_RE = re.compile(r"(^|\.)(forms\.gle|typeform\.com|jotform\.com|airtable\.com|forms\.office\.com|forms\.cloud\.microsoft|forms\.microsoft\.com|forms\.fillout\.com|"
-                           r"surveymonkey\.com|tally\.so|forms\.zohopublic\.com)$", re.I)
+                           r"surveymonkey\.com|tally\.so|forms\.zohopublic\.com|kobotoolbox\.org|ee\.kobotoolbox\.org|ee\.humanitarianresponse\.info)$", re.I)
 
 
 def is_weak_source_url(url: str) -> bool:
@@ -3681,6 +3698,8 @@ def is_weak_source_url(url: str) -> bool:
     # (/forms/, /form/, /apply-form, responsepage.aspx, /viewform), а не опис програми.
     path_q = (p.path + "?" + p.query).lower()
     if re.search(r"(/forms?/|/apply[-_]?form|/application[-_]?form|responsepage\.aspx|/viewform|/submit[-_]?form)", path_q):
+        return True
+    if "/accounts/login" in p.path.lower() or "kobotoolbox" in host:
         return True
     if re.match(r"forms?\d*\.", host):
         return True
