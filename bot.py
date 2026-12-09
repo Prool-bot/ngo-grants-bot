@@ -4104,10 +4104,19 @@ def run_monitor_wolynski(posted_links: set, posted_titles: set, posted_keywords:
         if not description:
             description = title
 
-        source_url, source_label = (find_original_source_link(article_page, extra_skip_domains=("monitorwolynski",))
+        source_url, source_label = (find_original_source_link(article_page, extra_skip_domains=("monitorwolynski", "monitor-press"))
                                      if article_page else (None, None))
+        # Головна сторінка чужого сайту (monitor-press.info/uk, допис 4516) — не першоджерело
+        if source_url and is_site_root(source_url):
+            print(f"[Monitor Wolynski] Знайдене «джерело» — головна сторінка, відкидаю: {source_url[:80]}")
+            source_url = None
         if not source_url:
-            source_url, source_label = link, "Monitor Wolynski — джерело"
+            source_url, source_label = find_validated_source_by_search(title, description)
+        if not source_url:
+            print(f"[Monitor Wolynski] Skipped (не знайдено першоджерело, лише стаття медіа): {title[:60]}")
+            save_posted_link(link)
+            posted_links.add(link)
+            continue
 
         try:
             resp = build_and_send("🎓", title, source_url, description, source_label,
