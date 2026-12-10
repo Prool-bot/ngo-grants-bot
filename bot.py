@@ -227,7 +227,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
                             "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
-                            "chancehub.ai", "reviewedbyartists.com", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
+                            "chancehub.ai", "reviewedbyartists.com", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
