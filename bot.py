@@ -1464,6 +1464,18 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
         print(f"[{source_label}] Skipped (новинна замітка без дедлайну/суми/форми подачі, а не оголошення гранту): {final_title[:60]}")
         return _SkippedIrrelevant()
 
+    # Без реальної підтримки і без згадки України — це не грант для нашого каналу
+    # (Warwick CIM Fellowship: лише «доступ до експертизи»; «On Being Human»: фінансування
+    # «Не зазначено»). EU-портал, офіційні сторінки та тексти з Україною не зачіпаємо.
+    if strict_fallback and not source_label.startswith("EU Funding") and "офіційна сторінка" not in source_label:
+        _raw2 = f"{title} {description[:3000]} {final_title} {ai.get('intro') or ''}"
+        if not re.search(r"\bUkrain|Україн", _raw2, re.IGNORECASE):
+            _fund = " ".join((ai.get("funding") or []) + (ai.get("supported") or []))
+            if not re.search(r"\d|€|\$|£|грн|стипенд|грант|премі|нагород|оплат|покрит|компенсац|проживан|квитк|гонорар|"
+                             r"stipend|prize|award|honorari|scholarship|funded", _fund, re.IGNORECASE):
+                print(f"[{source_label}] Skipped (немає реальної підтримки/суми, Україна не названа): {final_title[:60]}")
+                return _SkippedIrrelevant()
+
     # Перевірка на прострочений дедлайн раніше стояла лише в 5 окремих
     # джерелах (ISAR/МФВ/УКФ/ВФ/УМФ), і там звіряла regex-дедлайн зі
     # сторінки ДО AI. Дедлайн, який повертає сам AI (ai.get("deadline")),
@@ -3641,6 +3653,8 @@ def clean_tracking_params(url: str) -> str:
         m = _WP_REST_POST_RE.match(url.split("?")[0])
         if m:
             return f"{m.group('base')}/?p={m.group('id')}"
+        p = p._replace(path=re.sub(r"/ref/\d+/?$", "/", p.path))  # реферальний хвіст /ref/78/
+        url = urlunparse(p)
         if not p.query:
             return url
         q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
