@@ -227,7 +227,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
                             "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
-                            "chancehub.ai", "reviewedbyartists.com", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
+                            "chancehub.ai", "reviewedbyartists.com", "grassrootsjusticenetwork.org", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -1470,6 +1470,13 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
     if strict_fallback and not source_label.startswith("EU Funding") and "офіційна сторінка" not in source_label:
         _raw2 = f"{title} {description[:3000]} {final_title} {ai.get('intro') or ''}"
         if not re.search(r"\bUkrain|Україн", _raw2, re.IGNORECASE):
+            # Добірка кількох різних програм/фондів в одному дописі (допис 4540: CIVICUS +
+            # Front Line Defenders + Urgent Action Fund зі сторінки мережі) — не оголошення.
+            _named = [f for f in (ai.get("funding") or [])
+                      if re.search(r"\d", f) and re.search(r"\b(Fund|Grants?|Programme|Program|Foundation)\b|Фонд|Програм", f)]
+            if len(_named) >= 2:
+                print(f"[{source_label}] Skipped (добірка кількох програм, а не одне оголошення): {final_title[:60]}")
+                return _SkippedIrrelevant()
             _fund = " ".join((ai.get("funding") or []) + (ai.get("supported") or []))
             if not re.search(r"\d|€|\$|£|грн|стипенд|грант|премі|нагород|оплат|покрит|компенсац|проживан|квитк|гонорар|"
                              r"stipend|prize|award|honorari|scholarship|funded", _fund, re.IGNORECASE):
@@ -1658,6 +1665,16 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
             blocks.append((1, "🇺🇦 <b>МОЖЛИВОСТІ ДЛЯ УКРАЇНИ</b>\n" + ai["ukraine_relevance"]))
         links_block = "🔗 <b>ОФІЦІЙНІ УМОВИ ТА ПОДАННЯ ЗАЯВКИ</b>\n" + links_block
         contact = re.sub(r"[<>]", "", str(ai.get("contact") or "")).strip()
+        # Контакт — лише з домену самого оголошення (допис 4540: info@dignitylgbti.org
+        # зі сторінки мережі-посередника, не організатора фонду).
+        _cm = re.search(r"[\w.+-]+@([\w.-]+\.\w+)", contact)
+        if _cm:
+            _reg = lambda h: ".".join((h or "").lower().replace("www.", "").split(".")[-2:])
+            _lnk = re.search(r'href="([^"]+)"', links_block)
+            _lhost = urlparse(_lnk.group(1)).hostname if _lnk else (urlparse(link).hostname or "")
+            if _reg(_cm.group(1)) != _reg(_lhost) and _reg(_cm.group(1)) != _reg(urlparse(link).hostname):
+                print(f"[{source_label}] Контакт з чужого домену прибрано: {contact[:60]}")
+                contact = ""
         if contact:
             links_block += f"\n📧 <b>Контакт організатора:</b> {contact}"
 
