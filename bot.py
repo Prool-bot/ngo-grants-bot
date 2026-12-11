@@ -1470,6 +1470,16 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
     if strict_fallback and not source_label.startswith("EU Funding") and "офіційна сторінка" not in source_label:
         _raw2 = f"{title} {description[:3000]} {final_title} {ai.get('intro') or ''}"
         if not re.search(r"\bUkrain|Україн", _raw2, re.IGNORECASE):
+            # Програми для інших регіонів (допис 4547: ADA — Вірменія, Ефіопія, Уганда, Африка
+            # на південь від Сахари; AI вигадав «можуть подати українські НГО»).
+            _other = re.search(r"sub[-\u2010\u2011]?saharan|суб[-\u2010\u2011]?са[хґ]|\bAfrica\b|Афри[кц]|Latin America|Латинськ\w+ Америк|"
+                               r"\bCaribbean|Карибськ|Pacific Island|Тихоокеанськ|South(ern)? Asia|Південн\w+ Азі|"
+                               r"Middle East|Близьк\w+ Схід|Sahel|Сахел", _raw2, re.IGNORECASE)
+            _wide = re.search(r"\bEurope|Європ|Eastern|Східн|worldwide|\bglobal(ly)?\b|всі країни|усі країни|"
+                              r"any country|будь-як\w+ країн", _raw2, re.IGNORECASE)
+            if _other and not _wide:
+                print(f"[{source_label}] Skipped (програма для іншого регіону — {_other.group(0)}, Україна не названа): {final_title[:60]}")
+                return _SkippedIrrelevant()
             # Добірка кількох різних програм/фондів в одному дописі (допис 4540: CIVICUS +
             # Front Line Defenders + Urgent Action Fund зі сторінки мережі) — не оголошення.
             _named = [f for f in (ai.get("funding") or [])
