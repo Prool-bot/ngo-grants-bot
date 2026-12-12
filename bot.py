@@ -227,7 +227,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
                             "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
-                            "chancehub.ai", "reviewedbyartists.com", "grassrootsjusticenetwork.org", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
+                            "ukr.ngo", "chancehub.ai", "reviewedbyartists.com", "grassrootsjusticenetwork.org", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -4248,6 +4248,84 @@ def run_granthub(posted_links: set, posted_titles: set, posted_keywords: list) -
           f"{already_posted} вже було раніше, {skipped_by_title} відфільтровано за заголовком")
 
 
+UKR_NGO_LIST_URL = "https://ukr.ngo/grants"
+UKR_NGO_PAGES = 2            # найновіше зверху; глибше сенсу немає
+UKR_NGO_MAX_PER_RUN = 8      # ліміт нових записів за прогін (квота AI/пошуку)
+
+
+def run_ukr_ngo(posted_links: set, posted_titles: set, posted_keywords: list) -> None:
+    """ukr.ngo/grants — український каталог (агрегатор): усі записи про Україну, з донором і
+    дедлайном. Сам не є першоджерелом, а «Перейти до гранту» веде на інший агрегатор
+    (granthub) чи лише на головну донора. Тому беремо його як джерело КАНДИДАТІВ:
+    офіційну сторінку конкурсу шукаємо пошуком із перевіркою збігу; не знайшли — пропускаємо.
+    Посилання на ukr.ngo і granthub у допис не потрапляє."""
+    items, seen = [], set()
+    for n in range(1, UKR_NGO_PAGES + 1):
+        page = fetch_html(UKR_NGO_LIST_URL if n == 1 else f"{UKR_NGO_LIST_URL}?page={n}")
+        if not page:
+            if n == 1:
+                print("[ukr.ngo] Не вдалось завантажити список")
+                return
+            break
+        for a in page.find_all("a", href=True):
+            href = a["href"]
+            if not re.match(r"^(https://ukr\.ngo)?/grants/[^/?#]+/?$", href):
+                continue
+            full = href if href.startswith("http") else "https://ukr.ngo" + href
+            text = a.get_text(" ", strip=True)
+            if len(text) < 12 or full in seen:
+                continue
+            seen.add(full)
+            items.append((text, full))
+    print(f"[ukr.ngo] Знайдено {len(items)} записів")
+
+    new_processed = already = excluded = nosrc = 0
+    for title, link in items:
+        if link in posted_links:
+            already += 1
+            continue
+        if is_excluded(title):
+            excluded += 1
+            save_posted_link(link)
+            posted_links.add(link)
+            continue
+        if new_processed >= UKR_NGO_MAX_PER_RUN:
+            break
+        new_processed += 1
+        detail = fetch_html(link)
+        description = collect_paragraphs(detail, min_len=40) if detail else title
+        description = description or title
+
+        # 1) прямі зовнішні посилання зі сторінки (крім агрегаторів і головних сторінок)
+        source_url, source_label = (find_original_source_link(
+            detail, extra_skip_domains=("ukr.ngo", "granthub")) if detail else (None, None))
+        if source_url and (is_site_root(source_url) or is_weak_source_url(source_url)):
+            source_url = None
+        # 2) інакше — пошук офіційної сторінки з перевіркою збігу
+        if not source_url:
+            source_url, source_label = find_validated_source_by_search(title, description)
+        if not source_url:
+            nosrc += 1
+            print(f"[ukr.ngo] Skipped (не знайдено першоджерело): {title[:60]}")
+            save_posted_link(link)
+            posted_links.add(link)
+            continue
+        try:
+            resp = build_and_send("📋", title, source_url, description, source_label or "ukr.ngo — джерело",
+                                   posted_titles, posted_keywords, posted_links, strict_fallback=False,
+                                   template_fallback=True)
+            if resp.status_code == 200:
+                save_posted_link(link)
+                posted_links.add(link)
+                if source_url != link:
+                    save_posted_link(source_url)
+                    posted_links.add(source_url)
+        except Exception as e:
+            print(f"[ukr.ngo] ERROR {link}: {e}")
+    print(f"[ukr.ngo] Підсумок: {new_processed} нових оброблено, {already} вже було, "
+          f"{excluded} відфільтровано за заголовком, {nosrc} без першоджерела")
+
+
 def run_cascade_funding(posted_links: set, posted_titles: set, posted_keywords: list) -> None:
     """cascadefunding.eu — агрегатор відкритих конкурсів каскадного
     (sub-grant) фінансування в ЄС. Сторінка конкурсу /open-call/<slug>/ має
@@ -4906,6 +4984,7 @@ def main():
     run_simple_source(PROSTIR_RSS,  "Громадський Простір — джерело", posted_links,
                       posted_titles, posted_keywords, strict_fallback=True)
     run_granthub(posted_links, posted_titles, posted_keywords)
+    run_ukr_ngo(posted_links, posted_titles, posted_keywords)
     run_cascade_funding(posted_links, posted_titles, posted_keywords)
     run_eu_funding_portal(posted_links, posted_titles, posted_keywords)
     run_donor_pages(posted_links, posted_titles, posted_keywords)
