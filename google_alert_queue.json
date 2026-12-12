@@ -2,7 +2,7 @@
   "https://www.xhbt.org/open-calls/open-call-steirischer-herbst-27-partnerprogramm": {
     "title": "steirischer herbst 2027 Partnerprogramm Open Call , Graz - XHBT",
     "snippet": "Open call for artists in Graz and Steiermark: 15 to 20 projects join ... NxEra Art Gallery's MYSELF online exhibition for women artists runs March 1 to ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-12",
     "rss_html": "<b>Open call</b> for <b>artists</b> in Graz and Steiermark: 15 to 20 projects join ... NxEra Art Gallery's MYSELF online <b>exhibition</b> for women <b>artists</b> runs March 1 to&nbsp;...",
     "search": {
@@ -11,45 +11,60 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.applykite.com/positions/phd-fellowship-in-agentic-ai-for-computational-physics-6oxihqzc48": {
     "title": "PhD Fellowship in Agentic AI for Computational - ApplyKite",
     "snippet": "PhD Fellowship in Agentic AI for Computational Physics University of Stavanger in Norway. Degree Level. PhD. Field of study. Computer Science. Funding.",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-12",
     "rss_html": "<b>PhD Fellowship</b> in Agentic AI for Computational Physics University of Stavanger in Norway. Degree Level. PhD. Field of study. Computer Science. Funding.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www.applykite.com/scholarships/phd-fellowship-in-neuroscience-circadian-regulation-of-hippocampal-synaptic-plasticity-h1k6d2ttig": {
     "title": "PhD Fellowship in Neuroscience 2027 | Barcelona - ApplyKite",
     "snippet": "PhD Fellowships · PhD Fellowship in Neuroscience: Circadian Regulation of Hippocampal Synaptic Plasticity University of Barcelona in Spain · Apply for ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-12",
     "rss_html": "PhD Fellowships &middot; <b>PhD Fellowship</b> in Neuroscience: Circadian Regulation of Hippocampal Synaptic Plasticity University of Barcelona in Spain &middot; Apply for&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://mtcyouth.org/committee": {
     "title": "Committee - Diocesan Youth Fellowship",
     "snippet": "Meet the 2026–2029 Diocesan Youth Fellowship Council, youth chaplains and lay chaplains.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-12",
     "rss_html": "Meet the 2026–2029 Diocesan <b>Youth Fellowship</b> Council, youth chaplains and lay chaplains.",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.facebook.com/ccasantafenm/posts/open-call-for-ceramic-artists-in-northern-new-mexico-groundwork-2027-is-the-inau/1648881257263602/": {
     "title": "Open call for ceramic artists in northern New Mexico. Groundwork 2027 is the inaugural ...",
     "snippet": "Open call for ceramic artists in northern New Mexico.✨ Groundwork 2027 is the inaugural juried ceramics intensive and exhibition , led by artist ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-12",
     "rss_html": "<b>Open call</b> for ceramic <b>artists</b> in northern New Mexico.✨   Groundwork 2027 is the inaugural juried ceramics intensive and <b>exhibition</b>, led by artist&nbsp;...",
+    "search": {
+      "at": "2026-12-12",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 6,
+    "review_notified": true
+  },
+  "https://www.opencallforartists.com/article/kathelijne-vangheluwe-pieces-together-surreal-dreamworlds-from-flea-market-finds-and-faded-glamour": {
+    "title": "Kathelijne Vangheluwe Pieces Together Surreal Dreamworlds from Flea-Market Finds and ...",
+    "snippet": "At Open Call for Artists , our Home exhibition explores the different ways we experience belonging and the connections we form with the places, ...",
+    "attempts": 5,
+    "added": "2026-12-12",
+    "rss_html": "At <b>Open Call</b> for <b>Artists</b>, our Home <b>exhibition</b> explores the different ways we experience belonging and the connections we form with the places,&nbsp;...",
     "search": {
       "at": "2026-12-12",
       "url": null
@@ -59,35 +74,20 @@
     "source_attempts": 5,
     "review_notified": true
   },
-  "https://www.opencallforartists.com/article/kathelijne-vangheluwe-pieces-together-surreal-dreamworlds-from-flea-market-finds-and-faded-glamour": {
-    "title": "Kathelijne Vangheluwe Pieces Together Surreal Dreamworlds from Flea-Market Finds and ...",
-    "snippet": "At Open Call for Artists , our Home exhibition explores the different ways we experience belonging and the connections we form with the places, ...",
-    "attempts": 4,
-    "added": "2026-12-12",
-    "rss_html": "At <b>Open Call</b> for <b>Artists</b>, our Home <b>exhibition</b> explores the different ways we experience belonging and the connections we form with the places,&nbsp;...",
-    "search": {
-      "at": "2026-12-12",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 4,
-    "review_notified": true
-  },
   "https://www.applykite.com/positions/fully-funded-phd-fellowship-in-agentic-ai-for-drug-safety-and-automated-pharmacokinetic-modelling-lquqgcrlyb": {
     "title": "Fully Funded PhD Fellowship in Agentic AI | Liverpool - ApplyKite",
     "snippet": "Fully funded PhD fellowship , including international fees, supported by the iDTC-MIF International Doctoral Training Centre through Marie Skłodowska- ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-12",
     "rss_html": "Fully funded <b>PhD fellowship</b>, including international fees, supported by the iDTC-MIF International Doctoral Training Centre through Marie Skłodowska-&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www.opencallartist.com/o/d6cdb6e0-c33b-4498-9139-5b4d933fa936/tarascon-remix-2027-appel-a-candidatures-pour-une-exposition": {
     "title": "Tarascon Remix 2027 : appel à candidatures pour une exposition photographique collective ...",
     "snippet": "... exhibition at Galerie Bokeh, from 6 May to 27 June 2027. Deadline Feb 14 ... OPEN CALL : NOORDERLICHT BIENNALE PLAY! Noorderlicht is seeking ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-12",
     "rss_html": "... <b>exhibition</b> at Galerie Bokeh, from 6 May to 27 June 2027. Deadline Feb 14 ... <b>OPEN CALL</b>: NOORDERLICHT BIENNALE PLAY! Noorderlicht is seeking&nbsp;...",
     "search": {
@@ -96,13 +96,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www.youtube.com/shorts/aNQVoVFprmo": {
     "title": "How to write an award winning Research grant proposal (9 simple steps) - YouTube",
     "snippet": "How to Write an Award-Winning Research Grant Proposal (9 Simple Steps) Swipe through these 9 essential steps to structure your next research grant ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-12",
     "rss_html": "How to Write an Award-Winning <b>Research Grant</b> Proposal (9 Simple Steps) Swipe through these 9 essential steps to structure your next <b>research grant</b>&nbsp;...",
     "search": {
@@ -111,12 +111,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.youtube.com/playlist?list=PLCeKGdXIu2Z0": {
     "title": "Saman Kelegama Research Grant - YouTube",
     "snippet": "Tap to unmute. Your browser can't play this video. Learn more. Saman Kelegama Research Grant . Home. Shorts. Library. Saman Kelegama Research Grant .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-12",
     "rss_html": "Tap to unmute. Your browser can't play this video. Learn more. Saman Kelegama <b>Research Grant</b>. Home. Shorts. Library. Saman Kelegama <b>Research Grant</b>.",
     "search": {
@@ -125,12 +125,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.facebook.com/groups/biblediscussionforum/posts/30272386552398977/": {
     "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
     "snippet": "Ankit Kumar ▻ Christian Youth Fellowship (A Youth Discussion Forum). 9m · Public. Ankit Kumar. 3h · Public. 0 reactions. Yesudasu Samanthula ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "Ankit Kumar ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 9m · Public. Ankit Kumar. 3h · Public. 0 reactions. Yesudasu Samanthula&nbsp;...",
     "search": {
@@ -139,12 +139,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.facebook.com/groups/biblediscussionforum/posts/30272721722365460/": {
     "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
     "snippet": "OCR: God will restore what's been lost & stolen DailyBibleAudio.com in your life. Other posts. Ajmal Arslan ▻ Christian Youth Fellowship (A Youth ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "OCR: God will restore what's been lost &amp; stolen DailyBibleAudio.com in your life. Other posts. Ajmal Arslan ▻ Christian <b>Youth Fellowship</b> (A Youth&nbsp;...",
     "search": {
@@ -153,12 +153,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.instagram.com/p/Dg0mOTuC41n/": {
     "title": "Photo by mountain of testimony youth fellowship (@m.o.t_youth) · December 11, 2026 - Instagram",
     "snippet": "•. Follow · Ebute Metta Lagos Mainland. Photo by mountain of testimony youth fellowship on December 11, 2026. May be an. 4 likes. m.o.t_youth · 37 ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "•. Follow &middot; Ebute Metta Lagos Mainland. Photo by mountain of testimony <b>youth fellowship</b> on December 11, 2026. May be an. 4 likes. m.o.t_youth &middot; 37&nbsp;...",
     "search": {
@@ -167,12 +167,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.facebook.com/groups/biblediscussionforum/posts/30275692462068386/": {
     "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
     "snippet": "Paul Nweze ▻ Christian Youth Fellowship (A Youth Discussion Forum). 6m · Public. Paul Nweze. 14m · Public · Bible reference: Matthew 4:4 (KJV) Jesus ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "Paul Nweze ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 6m · Public. Paul Nweze. 14m · Public &middot; Bible reference: Matthew 4:4 (KJV) Jesus&nbsp;...",
     "search": {
@@ -181,12 +181,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.facebook.com/groups/biblediscussionforum/posts/30279180361719596/": {
     "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
     "snippet": "8 comments. ·. 2 shares. Sharoon Sunil ▻ Christian Youth Fellowship (A Youth Discussion Forum). 34m · Public. Justin Iqbal. 11h · Public. 0 reactions.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "8 comments. ·. 2 shares. Sharoon Sunil ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 34m · Public. Justin Iqbal. 11h · Public. 0 reactions.",
     "search": {
@@ -195,12 +195,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.youtube.com/shorts/JsFTLBlefoc": {
     "title": "Youth fellowship #shorts #highlightseveryone - YouTube",
     "snippet": "Tap to unmute. Your browser can't play this video. Learn more · @Cs.luces13. Subscribe. Youth fellowship #shorts #highlightseveryone. 3. 0.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-12",
     "rss_html": "Tap to unmute. Your browser can't play this video. Learn more &middot; @Cs.luces13. Subscribe. <b>Youth fellowship</b> #shorts #highlightseveryone. 3. 0.",
     "search": {
@@ -209,12 +209,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.instagram.com/p/Dg145lxSorl/": {
     "title": "WHO'S ON THE RADAR? Did you know that campus press freedom is protected under the ...",
     "snippet": "Teodoro Lorenzo Fernandez at the 28th Inkblots! ⚖️ Inkblots is the annual journalism workshop and campus journalism fellowship organized by The ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-12",
     "rss_html": "Teodoro Lorenzo Fernandez at the 28th Inkblots! ⚖️ Inkblots is the annual journalism workshop and campus <b>journalism fellowship</b> organized by The&nbsp;...",
     "search": {
@@ -223,12 +223,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.jobleads.com/gb/job/ai-scientist-phd-fellowship-build-the-future-of-lab-automation--liverpool--e8fc434ccc3425e9b47f5a1d1f5efeb5a": {
     "title": "AI Scientist PhD Fellowship : Build the Future of Lab Automation | Liverpool | JobLeads.com",
     "snippet": "University of Liverpool is hiring AI Scientist PhD Fellowship : Build the Future of Lab Automation in Liverpool. Apply now with JobLeads!",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-12",
     "rss_html": "University of Liverpool is hiring AI Scientist <b>PhD Fellowship</b>: Build the Future of Lab Automation in Liverpool. Apply now with JobLeads!",
     "search": {
@@ -237,12 +237,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.facebook.com/groups/biblediscussionforum/posts/30277535791884053/": {
     "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
     "snippet": "Other posts. Abi Saloom ▻ Christian Youth Fellowship (A Youth Discussion Forum). 15m · Public · May be an image of text. 0 reactions. Imran Sindhu ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-12",
     "rss_html": "Other posts. Abi Saloom ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 15m · Public &middot; May be an image of text. 0 reactions. Imran Sindhu&nbsp;...",
     "search": {
@@ -251,12 +251,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.youtube.com/watch?v=kWkHoqkX7kA": {
     "title": "Public Lectureship// Launch of Central Regional Youth Fellowship 2026 - YouTube",
     "snippet": "You are watching the livestream of Public Lectureship// Launch of Central Regional Youth Fellowship 2026.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-12",
     "rss_html": "You are watching the livestream of Public Lectureship// Launch of Central Regional <b>Youth Fellowship</b> 2026.",
     "search": {
@@ -265,14 +265,66 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.linkedin.com/posts/adityaparekhphd_phd-fellowship-delay-activity-7537434777449119744-A9VP": {
     "title": "# phd #fellowship #delay #stipend | Aditya Parekh, PhD - LinkedIn",
     "snippet": "... PhD #fellowship #delay #stipend Prof. V Ramgopal Rao Ramaswamy Subramanian Swami Subramaniam Sakshi Poddar, PhD Virender Singh, Ph.D. Shivkumar ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-12",
     "rss_html": "... <b>PhD #fellowship</b> #delay #stipend Prof. V Ramgopal Rao Ramaswamy Subramanian Swami Subramaniam Sakshi Poddar, PhD Virender Singh, Ph.D. Shivkumar&nbsp;...",
+    "search": {
+      "at": "2026-12-12",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://www.uc.pt/en/cech/calls/it137-26-528/": {
+    "title": "Call for 2 Research Grant Assignments - 1252034 [Ref.: IT137-26-528]",
+    "snippet": "11/12/2026 - 28/12/2026. The call is governed by this Notice of Opening, the University of Coimbra Research Grant Regulations (RBI-UC), subsidiarily ...",
+    "attempts": 1,
+    "added": "2026-12-12",
+    "rss_html": "11/12/2026 - 28/12/2026. The call is governed by this Notice of Opening, the University of Coimbra <b>Research Grant</b> Regulations (RBI-UC), subsidiarily&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://www.xhbt.org/open-calls/the-waiting-room-2027-open-call-exhibitions-and-residency": {
+    "title": "The Waiting Room 2027 Open Call : Exhibitions and Residency - XHBT",
+    "snippet": "The Waiting Room's 2027 Open Call takes solo and group exhibition proposals plus one Summer Art Residency. ... artists worldwide. Browse ...",
+    "attempts": 1,
+    "added": "2026-12-12",
+    "rss_html": "The Waiting Room's 2027 <b>Open Call</b> takes solo and group <b>exhibition</b> proposals plus one Summer Art Residency. ... <b>artists</b> worldwide. Browse&nbsp;...",
+    "search": {
+      "at": "2026-12-12",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.xhbt.org/open-calls/what-are-we-doing-here-culture-lab-lic-and-studio-44": {
+    "title": "Art Exchange: Stockholm x NYC Open Call , Culture Lab LIC | XHBT®",
+    "snippet": "The exhibition WHAT ARE WE DOING HERE asks artists to submit work that explores themes of home. The curators, Tess Howsam & Thomas Watkiss of ...",
+    "attempts": 1,
+    "added": "2026-12-12",
+    "rss_html": "The <b>exhibition</b> WHAT ARE WE DOING HERE asks <b>artists</b> to submit work that explores themes of home. The curators, Tess Howsam &amp; Thomas Watkiss of&nbsp;...",
+    "search": {
+      "at": "2026-12-12",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.facebook.com/groups/biblediscussionforum/posts/30280174414953524/": {
+    "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
+    "snippet": "Mary Sahotra ▻ Christian Youth Fellowship (A Youth Discussion Forum). 5h · Public · Amen... May be an image of text. Cheen Ptaan and 16 others. 17 ...",
+    "attempts": 1,
+    "added": "2026-12-12",
+    "rss_html": "Mary Sahotra ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 5h · Public &middot; Amen... May be an image of text. Cheen Ptaan and 16 others. 17&nbsp;...",
     "search": {
       "at": "2026-12-12",
       "url": null
