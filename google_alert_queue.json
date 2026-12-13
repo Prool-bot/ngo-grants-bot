@@ -1,32 +1,8 @@
 {
-  "https://pt.jooble.org/jdp/1747234546348041771": {
-    "title": "Research Grant : High-Performance Modeling & Simulation - €1.359,6 A Month - Jooble",
-    "snippet": "Vaga de emprego na University of Coimbra para Research Grant : High-Performance Modeling & Simulation - €1.359,6 A Month em Lisboa.",
-    "attempts": 10,
-    "added": "2026-12-13",
-    "rss_html": "Vaga de emprego na University of Coimbra para <b>Research Grant</b>: High-Performance Modeling &amp; Simulation - €1.359,6 A Month em Lisboa.",
-    "search": {
-      "at": "2026-12-13",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://www.applykite.com/scholarships/finnish-medical-foundation-research-grant-xkrf5zvy1h": {
-    "title": "Finnish Medical Foundation Research Grant 2027 | ApplyKite",
-    "snippet": "Finnish Medical Foundation Research Grant Finnish Medical Foundation in Finland. Degree Level. PhD, Postdoc. Field of study. Medicine. Funding.",
-    "attempts": 10,
-    "added": "2026-12-13",
-    "rss_html": "Finnish Medical Foundation <b>Research Grant</b> Finnish Medical Foundation in Finland. Degree Level. PhD, Postdoc. Field of study. Medicine. Funding.",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
   "https://www.xhbt.org/open-calls/aparte-kunst-galerie-open-call-40-special-exhibition": {
     "title": "Aparte Kunst Galerie Open Call : \"40\" Special Exhibition - XHBT",
     "snippet": "MÜLHEIM CALLING at the Kunstmuseum Mülheim an der Ruhr: any medium, for artists with ties to the city. Deadline 02. Februar 2027. Open call : MÜLHEIM ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-13",
     "rss_html": "MÜLHEIM CALLING at the Kunstmuseum Mülheim an der Ruhr: any medium, for <b>artists</b> with ties to the city. Deadline 02. Februar 2027. <b>Open call</b>: MÜLHEIM&nbsp;...",
     "search": {
@@ -35,13 +11,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www.youtube.com/watch?v=FzCNL6jYHyU": {
     "title": "Top 3 Most Unbelievable Moments in Spring High School Volleyball That Looked Just Like ...",
     "snippet": "10:59 · Go to channel 令和政治ナビ. University of Tokyo shockingly rejected for ¥50 billion annual research grant : A string of scanda... 令和政治ナビ ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-13",
     "rss_html": "10:59 &middot; Go to channel 令和政治ナビ. University of Tokyo shockingly rejected for ¥50 billion annual <b>research grant</b>: A string of scanda... 令和政治ナビ&nbsp;...",
     "search": {
@@ -50,6 +26,20 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
+  },
+  "https://www.opencallartist.com/o/2e24f82f-0b4b-4829-95e1-033d2e5feb44/2027-bmfa-juried-art-show": {
+    "title": "2027 BMFA Juried Art Show - Call for Artists · Apply by Feb 28, 2027 - OpenCall | Artist",
+    "snippet": "It's an open call for artists in any medium. 2,871 more like it are open right now. 5 questions score every open call against your work. Free. See ...",
+    "attempts": 1,
+    "added": "2026-12-13",
+    "rss_html": "It's an <b>open call</b> for <b>artists</b> in any medium. 2,871 more like it are open right now. 5 questions score every <b>open call</b> against your work. Free. See&nbsp;...",
+    "search": {
+      "at": "2026-12-13",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
   }
 }
