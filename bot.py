@@ -227,7 +227,7 @@ KNOWN_AGGREGATOR_DOMAINS = ("grant-radar.app", "grantradar.com.ua", "scientifyre
                             "artistcommunities.org", "mushrooming.fi", "jobleads.com", "jobindex.dk", "jobs.ac.uk", "academictransfer.com", "jobbnorge.no", "jooble.org", "indeed.com", "glassdoor.com",
                             "findaphd.com", "academicpositions.com", "scholarshipdb.net", "scholarshipportal.com", "opencallartist.com", "callforentry.org", "streamlyne", "opportunitytracker", "h-net.org", "triple-funds", "opportunitydesk",
                             "scholars4dev", "youthop", "opportunitiesforafricans", "afterschoolafrica", "recursosculturales", "photocontestguru", "artsmart.co.za", "weda.org.ua", "oneprep.com", "cost-action.eu",
-                            "ukr.ngo", "chancehub.ai", "reviewedbyartists.com", "grassrootsjusticenetwork.org", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
+                            "ukr.ngo", "granthub.org.ua", "getgrant.ua", "osvita-eu.info", "chancehub.ai", "reviewedbyartists.com", "grassrootsjusticenetwork.org", "iowaartistdirectory.org", "thecda.co", "academicjobs.com", "kyekyekule.com", "goodstuffweekly.com", "zanazworld.com", "ukrdiaspora.nauka.gov.ua")
 
 # ---------------------------------------------------------------------------
 # ФІЛЬТРИ
@@ -1425,6 +1425,15 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
 
     # AI інколи вигадує «Україна належить до ЄС» (допис 4397): прибираємо таке
     # твердження, а якщо після цього зв'язку з Україною немає — не публікуємо.
+    if not source_label.startswith("EU Funding"):
+        _digest_title = re.search(
+            r"^\W*(\d+|два|три|чотири|п.ять|шість|сім|вісім|дев.ять|десять)\s+(міжнародн\w+\s+)?(фонд|гранти|грантов|програм|конкурс|можливост)|"
+            r"\b(добірка|підбірка|дайджест|топ-?\d+)\b", final_title, re.IGNORECASE)
+        _named3 = [f for f in (ai.get("funding") or [])
+                   if re.search(r"\d", f) and re.search(r"\b(Fund|Grants?|Programme|Program|Foundation)\b|Фонд|Програм", f)]
+        if _digest_title or len(_named3) >= 3:
+            print(f"[{source_label}] Skipped (дайджест/добірка кількох фондів, не одне оголошення): {final_title[:60]}")
+            return _SkippedIrrelevant()
     _ur = ai.get("ukraine_relevance") or ""
     if _ur and re.search(r"(до\s+яко\w+\s+належить\s+Україна|Україна\s+(є\s+)?(член|належить)|"
                          r"Україн\w*\s+як\s+(асоційован|член))", _ur, re.IGNORECASE):
@@ -1601,6 +1610,15 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
         main_link_label = source_label
     main_url, main_link_label, extra_links = prefer_official_main(
         link, main_link_label, ai.get("extra_links"), final_title)
+    # Підсумковий захист: агрегатор не може бути основним посиланням допису
+    # (допис 4604: granthub.org.ua/en/grants/… під підписом «на сайті фонду»).
+    _mh = (urlparse(main_url).hostname or "").lower()
+    if urlparse(main_url).netloc.lower() != "t.me" and any(d in _mh for d in KNOWN_AGGREGATOR_DOMAINS):
+        print(f"[{source_label}] Skipped (основне посилання — агрегатор {_mh}): {final_title[:60]}")
+        return _SkippedIrrelevant()
+    # Адресу в href екрануємо й кодуємо: інакше Telegram мовчки губить посилання
+    # (допис 4582 VALLEYS вийшов без лінка).
+    main_url = html.escape(requests.utils.requote_uri(main_url), quote=True)
     links_block = f"🔗 <a href=\"{main_url}\">{main_link_label}</a>"
     if form_url and form_url != main_url:
         # Форма заявки — не першоджерело, але для курсів/програм це єдина дія для
@@ -1609,7 +1627,7 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
     for l in extra_links:
         url, label = l.get("url"), l.get("label")
         if url and label:
-            links_block += f"\n🔗 <a href=\"{url}\">{label}</a>"
+            links_block += f"\n🔗 <a href=\"{html.escape(requests.utils.requote_uri(url), quote=True)}\">{label}</a>"
 
     body_for_hashtags = " ".join(
         [ai.get("intro") or "", ai.get("ukraine_relevance") or ""]
