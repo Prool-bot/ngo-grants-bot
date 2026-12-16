@@ -1693,6 +1693,7 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
             blocks.append((1, "🇺🇦 <b>МОЖЛИВОСТІ ДЛЯ УКРАЇНИ</b>\n" + ai["ukraine_relevance"]))
         links_block = "🔗 <b>ОФІЦІЙНІ УМОВИ ТА ПОДАННЯ ЗАЯВКИ</b>\n" + links_block
         contact = re.sub(r"[<>]", "", str(ai.get("contact") or "")).strip()
+        contact = re.sub(r"\[email[\s\u00a0]*protected\]\s*[,;]?\s*", "", contact).strip(" ,;")
         # Контакт — лише з домену самого оголошення (допис 4540: info@dignitylgbti.org
         # зі сторінки мережі-посередника, не організатора фонду).
         _cm = re.search(r"[\w.+-]+@([\w.-]+\.\w+)", contact)
@@ -1824,6 +1825,22 @@ _fetch_total_failures = {}
 _fetch_direct_failures = {}
 
 
+def _decode_cf_emails(soup):
+    """Cloudflare підміняє email на «[email protected]» + data-cfemail (допис 4652 вийшов з
+    літеральним «[email protected]» у контактах). Розкодовуємо назад."""
+    try:
+        for tag in soup.select("[data-cfemail]"):
+            enc = tag.get("data-cfemail") or ""
+            key = int(enc[:2], 16)
+            mail = "".join(chr(int(enc[i:i + 2], 16) ^ key) for i in range(2, len(enc), 2))
+            tag.replace_with(mail)
+        for a in soup.select('a[href^="/cdn-cgi/l/email-protection"]'):
+            a.replace_with("")
+    except Exception:
+        pass
+    return soup
+
+
 def fetch_html(url: str, timeout: int = 60, retries: int = 2):
     import warnings
     try:
@@ -1851,7 +1868,7 @@ def fetch_html(url: str, timeout: int = 60, retries: int = 2):
                 "Accept-Language": "en-US,en;q=0.9,uk;q=0.8",
             })
             resp.raise_for_status()
-            return BeautifulSoup(resp.text, "html.parser")
+            return _decode_cf_emails(BeautifulSoup(resp.text, "html.parser"))
         except Exception as e:
             if attempt < retries - 1:
                 print(f"[fetch_html] Retry {attempt+1} for {url}: {e}")
@@ -3843,6 +3860,10 @@ def page_matches_call(page, title: str, url: str = "") -> bool:
         toks |= {re.sub(r"\D", "", n) for n in re.findall(r"\d[\d\s.,]*\d", t) if len(re.sub(r"\D", "", n)) >= 3}
         digits_text = re.sub(r"[\s.,]", "", text)
         if toks:
+            # «The Invisible Life — Journalismfund Europe» ↔ epsenkaas.be (допис 4641):
+            # рідкісні (≥8 літер) слова назви мають бути на сторінці всі.
+            if any(len(w) >= 8 and w not in text for w in toks):
+                return False
             hit = sum(1 for w in toks if w in text or (w.isdigit() and w in digits_text)) / len(toks)
             return hit >= 0.5
     hit = sum(1 for w in words if w in text) / len(words)
@@ -3854,6 +3875,8 @@ def page_matches_call(page, title: str, url: str = "") -> bool:
     # Cambridge «Hackathon AI cancer omics», допис 4502).
     if 2 <= len(words) <= 4:
         return hit >= 1.0
+    if any(len(w) >= 10 and re.fullmatch(r"[a-z]+", w) and w not in text for w in words):
+        return False
     return hit >= (0.3 if trusted else 0.5)
 
 
