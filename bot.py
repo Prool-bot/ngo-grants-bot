@@ -1433,9 +1433,15 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
     if not source_label.startswith("EU Funding"):
         _digest_title = re.search(
             r"^\W*(\d+|два|три|чотири|п.ять|шість|сім|вісім|дев.ять|десять)\s+(міжнародн\w+\s+)?(фонд|гранти|грантов|програм|конкурс|можливост)|"
-            r"\b(добірка|підбірка|дайджест|топ-?\d+)\b", final_title, re.IGNORECASE)
+            r"\b(збірка|перелік|добірка|підбірка|дайджест|топ-?\d+)\b", final_title, re.IGNORECASE)
         _named3 = [f for f in (ai.get("funding") or [])
                    if re.search(r"\d", f) and re.search(r"\b(Fund|Grants?|Programme|Program|Foundation)\b|Фонд|Програм", f)]
+        # Порожній допис (4727 «Збірка грантів…»): жодної суми, аудиторії чи умов — нічого опублікувати
+        _content = [ai.get("funding"), ai.get("audience"), ai.get("eligible_categories"),
+                    ai.get("key_conditions"), ai.get("supported")]
+        if not any(_content):
+            print(f"[{source_label}] Skipped (порожній допис: немає фінансування/аудиторії/умов): {final_title[:60]}")
+            return _SkippedIrrelevant()
         if _digest_title or len(_named3) >= 3:
             print(f"[{source_label}] Skipped (дайджест/добірка кількох фондів, не одне оголошення): {final_title[:60]}")
             return _SkippedIrrelevant()
