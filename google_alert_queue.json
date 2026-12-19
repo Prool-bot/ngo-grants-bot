@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 46,
+    "attempts": 47,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 19,
+    "attempts": 20,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,12 +22,12 @@
   "https://www.glassdoor.it/job-listing/jv?jl=1010351149694": {
     "title": "Offerta di lavoro di C & S Lagos State Youth Fellowship per Marketing Officer Job in ... - Glassdoor",
     "snippet": "C & S Lagos State Youth Fellowship . Marketing Officer Job in Lagos. Anambra. Candidati sul sito dell'aziendaCandidati ora. Candidati sul sito dell ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-19",
     "rss_html": "C &amp; S Lagos State <b>Youth Fellowship</b>. Marketing Officer Job in Lagos. Anambra. Candidati sul sito dell'aziendaCandidati ora. Candidati sul sito dell&nbsp;...",
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "search": {
       "at": "2026-12-19",
       "url": null
@@ -36,11 +36,31 @@
   "https://www.lvivpost.net/peole/veterany-rushijna-syla-ukrayiny-u-lvovi-projshov-forum-pro-vazhlyvist-veteranskogo-liderstva/": {
     "title": "« Ветерани – рушійна сила України »: у Львові пройшов форум про ... - Львівська Пошта",
     "snippet": "На зустрічі також ділились власними історіями учасники Ukrainian Veteran Leadership Program, що проходить в Єльському університеті. На заході були ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-19",
     "rss_html": "На зустрічі також ділились власними історіями учасники Ukrainian Veteran Leadership Program, що проходить в Єльському університеті. На заході були&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 4
+    "source_attempts": 5
+  },
+  "https://komersant.ua/ru/granti-do-1-mln-grn-na-vlasnu-spravu-hto-peremig-u-programi-zhiti-nazustrich-vid-pumb/": {
+    "title": "Гранты до 1 млн грн на собственное дело: кто стал победителем программы «Жить…",
+    "snippet": "Всего свои бизнес-модели перед экспертным жюри представили 38 команд ветеранов . Программу банк реализует совместно с ОО «Редут Бизнес» и KSE Business ...",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "Всего свои бизнес-модели перед экспертным жюри представили 38 команд <b>ветеранов</b>. Программу банк реализует совместно с ОО «Редут Бизнес» и KSE Business&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://www.artsume.com/programs/f3824ce9-f88d-4f3f-a5c4-1f54d1b594fa": {
+    "title": "PASSAGES - Open Call For Artists - Artsume",
+    "snippet": "Juried exhibition open call exploring the theme of passage, exhibiting in New York; all fine art mediums including digital art welcome.",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "Juried <b>exhibition open call</b> exploring the theme of passage, exhibiting in New York; all fine art mediums including digital art welcome.",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
   }
 }
