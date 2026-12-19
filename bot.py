@@ -451,6 +451,11 @@ _DIGEST_REPOST_MARKERS = (
     "список грант", "перелік грант", "каталог грант",
 )
 
+# Чати штучного інтелекту (ukr.ngo має кнопку «Запитати Grok», допис 4718) — не джерела.
+KNOWN_AGGREGATOR_DOMAINS = tuple(KNOWN_AGGREGATOR_DOMAINS) + (
+    "grok.com", "chatgpt.com", "chat.openai.com", "claude.ai", "perplexity.ai",
+    "gemini.google.com", "copilot.microsoft.com")
+
 # Домени, які самі по собі НІКОЛИ не є сторінкою конкретного гранту — це
 # папка/диск із файлами, яку бот не вміє надійно розібрати на окремі
 # пункти (на відміну від звичайної HTML-сторінки). Якщо такий лінк
@@ -2630,6 +2635,16 @@ def run_tg_channel(username: str, channel_name: str,
                 print(f"[@{username}] Посилання схоже на статтю, а не оголошення — {source_url[:100]}; беру пост каналу")
                 source_url, source_label = None, None
 
+        # Посилання з поста ретранслятора теж має відповідати назві (допис 4712: МФВ → responsibility-award.com)
+        if source_url and not is_social_media_url(source_url):
+            try:
+                _pg = fetch_html(source_url, timeout=30, retries=1)
+                if _pg is not None and not page_matches_call(_pg, first_line, source_url):
+                    print(f"[@{username}] Посилання з поста не відповідає назві конкурсу, відкидаю: {source_url[:100]}")
+                    source_url, source_label = None, None
+            except Exception as e:
+                print(f"[@{username}] Перевірка посилання з поста не вдалась: {e}")
+
         if not source_url:
             try:
                 source_url, source_label = find_validated_source_by_search(first_line, text)
@@ -3756,6 +3771,9 @@ def is_weak_source_url(url: str) -> bool:
     if _FORM_HOST_RE.search(host) or (host == "docs.google.com" and "/forms/" in p.path):
         return True
     if any(d in host for d in KNOWN_AGGREGATOR_DOMAINS):
+        return True
+    # Сторінки пагінації списків (допис 4719: arts.ca.gov/…/international/page/4) — каталог, не оголошення.
+    if re.search(r"/page/\d+/?$", p.path.lower()):
         return True
     # Вакансійні/«університетські роботи» розділи (допис 4449: …/vacancies/7824/).
     if re.search(r"/(vacancies|vacancy|university-jobs|jobs?|careers)/", p.path.lower()):
