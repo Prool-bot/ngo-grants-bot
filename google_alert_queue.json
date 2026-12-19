@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 47,
+    "attempts": 48,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 20,
+    "attempts": 21,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,12 +22,12 @@
   "https://www.glassdoor.it/job-listing/jv?jl=1010351149694": {
     "title": "Offerta di lavoro di C & S Lagos State Youth Fellowship per Marketing Officer Job in ... - Glassdoor",
     "snippet": "C & S Lagos State Youth Fellowship . Marketing Officer Job in Lagos. Anambra. Candidati sul sito dell'aziendaCandidati ora. Candidati sul sito dell ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-19",
     "rss_html": "C &amp; S Lagos State <b>Youth Fellowship</b>. Marketing Officer Job in Lagos. Anambra. Candidati sul sito dell'aziendaCandidati ora. Candidati sul sito dell&nbsp;...",
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "search": {
       "at": "2026-12-19",
       "url": null
@@ -36,31 +36,103 @@
   "https://www.lvivpost.net/peole/veterany-rushijna-syla-ukrayiny-u-lvovi-projshov-forum-pro-vazhlyvist-veteranskogo-liderstva/": {
     "title": "« Ветерани – рушійна сила України »: у Львові пройшов форум про ... - Львівська Пошта",
     "snippet": "На зустрічі також ділились власними історіями учасники Ukrainian Veteran Leadership Program, що проходить в Єльському університеті. На заході були ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-19",
     "rss_html": "На зустрічі також ділились власними історіями учасники Ukrainian Veteran Leadership Program, що проходить в Єльському університеті. На заході були&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://komersant.ua/ru/granti-do-1-mln-grn-na-vlasnu-spravu-hto-peremig-u-programi-zhiti-nazustrich-vid-pumb/": {
     "title": "Гранты до 1 млн грн на собственное дело: кто стал победителем программы «Жить…",
     "snippet": "Всего свои бизнес-модели перед экспертным жюри представили 38 команд ветеранов . Программу банк реализует совместно с ОО «Редут Бизнес» и KSE Business ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-19",
     "rss_html": "Всего свои бизнес-модели перед экспертным жюри представили 38 команд <b>ветеранов</b>. Программу банк реализует совместно с ОО «Редут Бизнес» и KSE Business&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
-  "https://www.artsume.com/programs/f3824ce9-f88d-4f3f-a5c4-1f54d1b594fa": {
-    "title": "PASSAGES - Open Call For Artists - Artsume",
-    "snippet": "Juried exhibition open call exploring the theme of passage, exhibiting in New York; all fine art mediums including digital art welcome.",
+  "https://www.facebook.com/groups/biblediscussionforum/posts/30363123323325299/": {
+    "title": "Christian Youth Fellowship (A Youth Discussion Forum) - Facebook",
+    "snippet": "Remi Brusi ▻ Christian Youth Fellowship (A Youth Discussion Forum). 30m · Public. Remi Brusi. 13h · Public. Bible Riddle/ வேதாகம விடுகதை ...",
     "attempts": 1,
     "added": "2026-12-19",
-    "rss_html": "Juried <b>exhibition open call</b> exploring the theme of passage, exhibiting in New York; all fine art mediums including digital art welcome.",
+    "rss_html": "Remi Brusi ▻ Christian <b>Youth Fellowship</b> (A Youth Discussion Forum). 30m · Public. Remi Brusi. 13h · Public. Bible Riddle/ வேதாகம விடுகதை&nbsp;...",
+    "search": {
+      "at": "2026-12-19",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.ukr.net/ru/news/details/kyiv/121056109.html": {
+    "title": "Упродовж 2026 року на Київщині роботу знайшли 322 ветерани та учасники бойових дій",
+    "snippet": "Гранти на відкриття або розвиток бізнесу за програмою « Грант для ветеранів ... «З 1 вересня 2026 року оновилася й державна програма “Власна справа 2.0”.",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "Гранти на відкриття або розвиток бізнесу за програмою «<b>Грант</b> для <b>ветеранів</b> ... «З 1 вересня 2026 року оновилася й державна <b>програма</b> “Власна справа 2.0”.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://scholarships.plus/scholarship/aga-khan-foundation-canada-international-youth-fellowship-2027-2028/": {
+    "title": "Aga Khan Foundation Canada International Youth Fellowship 2027/2028 for Bachelor",
+    "snippet": "The Aga Khan Foundation Canada (AKFC) International Youth Fellowship is a funded professional development programme that gives young graduates ...",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "The Aga Khan Foundation Canada (AKFC) International <b>Youth Fellowship</b> is a funded professional development programme that gives young graduates&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=bMAOehamZzk": {
+    "title": "JOINT YOUTH FELLOWSHIP CONVENTION 2026 - YouTube",
+    "snippet": "JOINT YOUTH FELLOWSHIP CONVENTION 2026. @ChristianWorshipCentreNNPC 1 like 2 watching now. #ChristianWorshipCentreNNPC. more. Subscribe.",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "JOINT <b>YOUTH FELLOWSHIP</b> CONVENTION 2026. @ChristianWorshipCentreNNPC 1 like 2 watching now. #ChristianWorshipCentreNNPC. more. Subscribe.",
+    "search": {
+      "at": "2026-12-19",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.applykite.com/scholarships/fwo-phd-fellowship-fundamental-research-5bagzuwg5y": {
+    "title": "FWO PhD Fellowship (Fundamental Research) 2027 - ApplyKite",
+    "snippet": "FWO PhD Fellowship (Fundamental Research) FWO in Belgium. Degree Level. PhD. Field of study. not provided. Funding. Net grant of at least €2,700 per ...",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "FWO <b>PhD Fellowship</b> (Fundamental Research) FWO in Belgium. Degree Level. PhD. Field of study. not provided. Funding. Net grant of at least €2,700 per&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://www.indeed.com/viewjob?jk=e4d556aa7598966a": {
+    "title": "Pediatrics Clinical Research Grant Manager - Greenville, NC - Indeed.com",
+    "snippet": "Apply for the Pediatrics Clinical Research Grant Manager job in Greenville, NC! Learn more about the job description, salary, and job details to ...",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "Apply for the Pediatrics Clinical <b>Research Grant</b> Manager job in Greenville, NC! Learn more about the job description, salary, and job details to&nbsp;...",
+    "search": {
+      "at": "2026-12-19",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.ghanaweb.com/GhanaHomePage/regional/Four-postgraduate-students-secure-AFIRI-research-grants-for-2026-2066777": {
+    "title": "Four postgraduate students secure AFIRI research grants for 2026 - GhanaWeb",
+    "snippet": "Four postgraduate students secure AFIRI research grants for 2026. AFIRI Research Grant .png Research grants awarded to support postgraduate studies.",
+    "attempts": 1,
+    "added": "2026-12-19",
+    "rss_html": "Four postgraduate students secure AFIRI research grants for 2026. AFIRI <b>Research Grant</b>.png Research grants awarded to support postgraduate studies.",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
     "source_attempts": 1
   }
 }
