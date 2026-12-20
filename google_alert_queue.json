@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 64,
+    "attempts": 65,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,55 +12,17 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 37,
+    "attempts": 38,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
     "source_status": "retry",
     "source_attempts": 0
   },
-  "https://www.britannica.com/biography/Why-was-the-WE-Charity-student-grant-program-controversial": {
-    "title": "Why was the WE Charity student grant program controversial? - Britannica",
-    "snippet": "Why was the WE Charity student grant program controversial? · How can a Canadian political party win more seats while receiving fewer total votes than ...",
-    "attempts": 10,
-    "added": "2026-12-20",
-    "rss_html": "Why was the WE Charity <b>student grant</b> program controversial? &middot; How can a Canadian political party win more seats while receiving fewer total votes than&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://www.youtube.com/watch?v=9dxfk6j32b4": {
-    "title": "Youth fellowship in Hosann Mennonite church - YouTube",
-    "snippet": "Video unavailable. This content isn't available. Youth fellowship in Hosann Mennonite church. @gopaljoelpariyar7470 No likes 4 views 11 min ago. more.",
-    "attempts": 10,
-    "added": "2026-12-20",
-    "rss_html": "Video unavailable. This content isn't available. <b>Youth fellowship</b> in Hosann Mennonite church. @gopaljoelpariyar7470 No likes 4 views 11 min ago. more.",
-    "search": {
-      "at": "2026-12-20",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://www.youtube.com/watch?v=DxINrHasG3I": {
-    "title": "End-of-Year Youth Fellowship 2026 | NCES Youth #Shorts #gospelmusic #worshipmusic",
-    "snippet": "Thank you to everyone who joined us at Dove Hotel, Kigali for the End-of-Year Youth Fellowship ! Special thanks to Pastor Joseph Mugabowindekwe for ...",
-    "attempts": 10,
-    "added": "2026-12-20",
-    "rss_html": "Thank you to everyone who joined us at Dove Hotel, Kigali for the End-of-Year <b>Youth Fellowship</b>! Special thanks to Pastor Joseph Mugabowindekwe for&nbsp;...",
-    "search": {
-      "at": "2026-12-20",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
   "https://x.com/BishopAngaelos/status/2134192320048136257": {
     "title": "Archbishop Angaelos on X: \"A Q&A and discussion over a lovely Advent dinner with the ...",
     "snippet": "A Q&A and discussion over a lovely Advent dinner with the youth fellowship of @SMAAMchurch on Thursday, addressing the needs of young people of ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-20",
     "rss_html": "A Q&amp;A and discussion over a lovely Advent dinner with the <b>youth fellowship</b> of @SMAAMchurch on Thursday, addressing the needs of young people of&nbsp;...",
     "search": {
@@ -69,22 +31,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.reddit.com/r/gradadmissions/comments/1yohw4s/anyone_with_experience_applying_for_a_phd_at/": {
     "title": "Anyone with experience applying for a PhD at PolyU through the Hong Kong PhD ... - Reddit",
     "snippet": "Anyone with experience applying for a PhD at PolyU through the Hong Kong PhD Fellowship Scheme (HKPFS?? Social Sciences. Hello everyone,. I am an ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-20",
     "rss_html": "Anyone with experience applying for a PhD at PolyU through the Hong Kong <b>PhD Fellowship</b> Scheme (HKPFS?? Social Sciences. Hello everyone,. I am an&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.youtube.com/watch?v=k1IcMbb3lkk": {
     "title": "19 de diciembre de 2026 - YouTube",
     "snippet": "Go to channel The Youth Fellowship HTAC Ikate · 18th of December 2026 || Camp 2026 || Empowered, Equipped & Preserved || Day 1 || Evening Session.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-20",
     "rss_html": "Go to channel The <b>Youth Fellowship</b> HTAC Ikate &middot; 18th of December 2026 || Camp 2026 || Empowered, Equipped &amp; Preserved || Day 1 || Evening Session.",
     "search": {
@@ -93,12 +55,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.youtube.com/watch?v=0YL4WDbAjX0": {
     "title": "Youth Fellowship | Sis. Prashanthi | Dec-19-2026 | Live | Telugu | God's Grace Church - YouTube",
     "snippet": "Youth Fellowship | Sis. Prashanthi | Dec-19-2026 | Live | Telugu | God's Grace Church | Sec-bad. @Rayeespaul-AhmedHussain-j5s No likes 1 waiting. more.",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-20",
     "rss_html": "<b>Youth Fellowship</b> | Sis. Prashanthi | Dec-19-2026 | Live | Telugu | God's Grace Church | Sec-bad. @Rayeespaul-AhmedHussain-j5s No likes 1 waiting. more.",
     "search": {
@@ -107,22 +69,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www.ukr.net/ru/news/details/sport/52569908.html": {
     "title": "Несподівана \"бронза\" ОІ-2012 для українських легкоатлеток. Читайте на UKR.NET",
     "snippet": "Наші дівчата отримають матеріальну винагороду, також їм буде виплачуватися щомісячна президентська стипендія . Тим часом відразу четверо українців ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-20",
     "rss_html": "Наші дівчата отримають матеріальну винагороду, також їм буде виплачуватися щомісячна президентська <b>стипендія</b>. Тим часом відразу четверо <b>українців</b>&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/": {
     "title": "20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
     "snippet": "[December 2026] Women’s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women’s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can help... [Read More] The post 20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000 first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-20",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\" rel=\"nofollow\" title=\"20+ Grants for Women&#8217;s Rights, Leadership &#038; Gender Equality  – Up to USD 50,000\"><img alt=\"Nominations open for TIAW World of Difference Award\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/Women-2-1-1-1-1-1-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>[December 2026] Women&#8217;s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women&#8217;s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can help...&#160;<a href=\"https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\">20+ Grants for Women’s Rights, Leadership & Gender Equality  – Up to USD 50,000</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -131,46 +93,204 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://atomgrants.com/grant/usa-pulses-research-grant-opportunity/similar-grants": {
     "title": "USA Pulses Research Grant Opportunity",
     "snippet": "USA Pulses Research Grant Opportunity supports researchers and innovators in crop, nutrition, food processing, and market research to deliver ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-20",
     "rss_html": "USA Pulses <b>Research Grant</b> Opportunity supports researchers and innovators in crop, nutrition, food processing, and market research to deliver&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://glasstire.com/2026/12/19/review-the-border-comes-to-south-san-antonio-with-intimidad-cotidiana-at-presa-house-gallery/": {
     "title": "Review: \"Intimidad Cotidiana\" at Presa House Gallery, San Antonio | Glasstire",
     "snippet": "This winter, Presa House Gallery wrapped up its 10th year with Intimidad Cotidiana, a group exhibition showcasing four young artists ... An open call ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-20",
     "rss_html": "This winter, Presa House Gallery wrapped up its 10th year with Intimidad Cotidiana, a group <b>exhibition</b> showcasing four young <b>artists</b> ... An <b>open call</b>&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 1
-  },
-  "https://bfa.com/home/photo/6528116?event_id=16952&by_line=Joe%20Schildhorn/BFA.com&people=alina-cho&page=1": {
-    "title": "Steven Kolb, Alina Cho at Genesis House x CFDA AAPI Design & Innovation Grant Celebration / id",
-    "snippet": "Alina Cho at Genesis House x CFDA AAPI Design & Innovation Grant Celebration ... Copyright Owner: © BFA 2026. Image ID: 6528116. Steven Kolb, Alina Cho ...",
-    "attempts": 1,
-    "added": "2026-12-20",
-    "rss_html": "Alina Cho at Genesis House x CFDA AAPI Design &amp; <b>Innovation Grant</b> Celebration ... Copyright Owner: © BFA 2026. Image ID: 6528116. Steven Kolb, Alina Cho&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.applykite.com/positions/fully-funded-phd-fellowship-in-biomaterials-bioinks-and-biofabrication-of-intestinal-3d-models-b8c6ufwoft": {
     "title": "Fully Funded PhD Fellowship in Biomaterials - ApplyKite",
     "snippet": "PhD position in Chemistry at Basque Center for Macromolecular Design and Engineering, POLYMAT Fundazioa. The PhD fellowship is fully funded.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-20",
     "rss_html": "PhD position in Chemistry at Basque Center for Macromolecular Design and Engineering, POLYMAT Fundazioa. The <b>PhD fellowship</b> is fully funded.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
+    "source_attempts": 2
+  },
+  "https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/": {
+    "title": "20+ Small Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
+    "snippet": "[December 2026] Women’s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women’s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can help... [Read More] The post 20+ Small Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000 first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\" rel=\"nofollow\" title=\"20+ Small Grants for Women&#8217;s Rights, Leadership &#038; Gender Equality  – Up to USD 50,000\"><img alt=\"Nominations open for TIAW World of Difference Award\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/Women-2-1-1-1-1-1-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>[December 2026] Women&#8217;s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women&#8217;s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can help...&#160;<a href=\"https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/\">20+ Small Grants for Women’s Rights, Leadership & Gender Equality  – Up to USD 50,000</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.opencallartist.com/o/87cf8c33-5941-4122-972b-edb8b2de34a5/uudised": {
+    "title": "Uudised - Call for Artists - OpenCall | Artist",
+    "snippet": "It does not describe an open call for artists in the form of an ... 17.04.2025 – ERR, Aktuaalne kaamera: annual exhibition of the glass artists ' ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "It does not describe an <b>open call</b> for <b>artists</b> in the form of an ... 17.04.2025 – ERR, Aktuaalne kaamera: annual <b>exhibition</b> of the glass <b>artists</b>'&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=VJWnAyswosc": {
+    "title": "December 19, 2026 - YouTube",
+    "snippet": "Choices for families ; Ruth Weds Francis || In Celebration Of Love. Kingdom Seekers Youth Fellowship Nakuru ; Never Boil Your Collard Greens Again. Try ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "Choices for families ; Ruth Weds Francis || In Celebration Of Love. Kingdom Seekers <b>Youth Fellowship</b> Nakuru ; Never Boil Your Collard Greens Again. Try&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=XaKT9Fyieeg": {
+    "title": "20 December 2026 - YouTube",
+    "snippet": "... Empowered, Equipped & Preserved || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 54 views · 3:34:22. Go to channel Oskiio315 · redo.",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... Empowered, Equipped &amp; Preserved || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 54 views &middot; 3:34:22. Go to channel Oskiio315 &middot; redo.",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=XJK5ZhdqhJA": {
+    "title": "ماشاءاللہ ماشاءاللہ بہت خوب صورت منظر ❤️ - YouTube",
+    "snippet": "Go to channel Kingdom Seekers Youth Fellowship Nakuru · Ruth Weds Francis || In Celebration Of Love. Kingdom Seekers Youth Fellowship Nakuru. New. 5.9 ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "Go to channel Kingdom Seekers <b>Youth Fellowship</b> Nakuru &middot; Ruth Weds Francis || In Celebration Of Love. Kingdom Seekers <b>Youth Fellowship</b> Nakuru. New. 5.9&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=pV3V1Li4FSc": {
+    "title": "akun baru dari statisfingliaa - YouTube",
+    "snippet": "@SatisfyingLiaa 1 like 1 view 6 min ago. more. Subscribe. Comments. Comment... 1:12:35. Go to channel The Youth Fellowship HTAC Ikate ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "@SatisfyingLiaa 1 like 1 view 6 min ago. more. Subscribe. Comments. Comment... 1:12:35. Go to channel The <b>Youth Fellowship</b> HTAC Ikate&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=xibgdZHJzLw": {
+    "title": "20 Aralık 2026 - YouTube",
+    "snippet": "... Equipped & Preserved || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 55 views · 13:47. Go to channel The Bear Essentials · Can ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... Equipped &amp; Preserved || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 55 views &middot; 13:47. Go to channel The Bear Essentials &middot; Can&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=xFudG-iGqNI": {
+    "title": "#freefirelovers - YouTube",
+    "snippet": "@PiYUShKumar-r5o3x 7 likes 148 views 11 min ago. more. Subscribe. Comments. 1. Comment... 1:12:35 · Go to channel The Youth Fellowship ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "@PiYUShKumar-r5o3x 7 likes 148 views 11 min ago. more. Subscribe. Comments. 1. Comment... 1:12:35 &middot; Go to channel The <b>Youth Fellowship</b>&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=CpnKHoGHUb0": {
+    "title": "20 December 2026 - YouTube",
+    "snippet": "... || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 55 views · 9:56 · Go to channel I Fix Hearts, an Ovadia Heart Health Company ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 55 views &middot; 9:56 &middot; Go to channel I Fix Hearts, an Ovadia Heart Health Company&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=27--VSq72kY": {
+    "title": "POV kurir ojol, seharian narik demi keluarga #ojol #pov #relate - YouTube",
+    "snippet": "... Equipped & Preserved || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 55 views · 16:51 · Go to channel ANATOLY · The Janitor made ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... Equipped &amp; Preserved || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 55 views &middot; 16:51 &middot; Go to channel ANATOLY &middot; The Janitor made&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=8Uvgkt1i5fY": {
+    "title": "던파 헨돈마이어 PC방 자판기, 2008년 12월 4일 칸나가 열었다 #shorts - YouTube",
+    "snippet": "... Empowered, Equipped & Preserved || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 55 views · 47:34 · Go to channel 생존연구소 · The ' ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... Empowered, Equipped &amp; Preserved || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 55 views &middot; 47:34 &middot; Go to channel 생존연구소 &middot; The '&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.youtube.com/watch?v=lI9JyvgVKco": {
+    "title": "free fire game play short video - YouTube",
+    "snippet": "... Equipped & Preserved || Day 1 || Evening Session. The Youth Fellowship HTAC Ikate. New. 55 views · 31:36. Go to channel Real Engineering · Why Solar ...",
+    "attempts": 1,
+    "added": "2026-12-20",
+    "rss_html": "... Equipped &amp; Preserved || Day 1 || Evening Session. The <b>Youth Fellowship</b> HTAC Ikate. New. 55 views &middot; 31:36. Go to channel Real Engineering &middot; Why Solar&nbsp;...",
+    "search": {
+      "at": "2026-12-20",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
     "source_attempts": 1
   }
 }
