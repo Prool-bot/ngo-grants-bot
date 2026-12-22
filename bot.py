@@ -4391,6 +4391,75 @@ def run_ukr_ngo(posted_links: set, posted_titles: set, posted_keywords: list) ->
           f"{excluded} відфільтровано за заголовком, {nosrc} без першоджерела")
 
 
+EAP_FELLOW_URL = "https://eapcivilsociety.eu/news/fellowships-news"
+EAP_FELLOW_MAX_PER_RUN = 3
+_EAP_CALL_RE = re.compile(r"\b(call for|open call|apply|applications?|deadline|now open|fellowship 20\d\d)\b", re.I)
+_EAP_NOT_CALL_RE = re.compile(r"\b(recording|info session|webinar|story|stories|meet |interview|alumni|reflections?|highlights?)\b", re.I)
+
+
+def run_eap_fellowships(posted_links: set, posted_titles: set, posted_keywords: list) -> None:
+    """eapcivilsociety.eu/news/fellowships-news — новини стипендійної програми ЄС для країн
+    Східного партнерства (вкл. Україну). Більшість матеріалів — історії стипендіатів, тому
+    беремо лише записи, схожі на відкритий конкурс. Першоджерело: зовнішнє посилання зі
+    сторінки, інакше сама сторінка оператора програми (вона перша сторона), якщо там є дедлайн."""
+    page = fetch_html(EAP_FELLOW_URL)
+    if not page:
+        print("[EAP fellowships] Не вдалось завантажити список")
+        return
+    best = {}
+    for a in page.find_all("a", href=True):
+        h = a["href"]
+        if "/news/fellowships-news/" not in h or not h.endswith(".html"):
+            continue
+        full = h if h.startswith("http") else "https://eapcivilsociety.eu" + h
+        t = a.get_text(" ", strip=True)
+        if len(t) > len(best.get(full, "")):
+            best[full] = t
+    print(f"[EAP fellowships] Знайдено {len(best)} записів")
+    done = 0
+    for link, title in best.items():
+        if link in posted_links:
+            continue
+        if done >= EAP_FELLOW_MAX_PER_RUN:
+            break
+        if len(title) < 15 or _EAP_NOT_CALL_RE.search(title) or is_excluded(title):
+            save_posted_link(link)
+            posted_links.add(link)
+            continue
+        detail = fetch_html(link)
+        description = collect_paragraphs(detail, min_len=40) if detail else ""
+        if not _EAP_CALL_RE.search(f"{title} {description}"):
+            save_posted_link(link)
+            posted_links.add(link)
+            continue
+        done += 1
+        source_url, source_label = (find_original_source_link(
+            detail, extra_skip_domains=("eapcivilsociety.eu",)) if detail else (None, None))
+        if source_url and (is_site_root(source_url) or is_weak_source_url(source_url)):
+            source_url = None
+        if not source_url:
+            if not re.search(r"deadline|apply by|application", description, re.I):
+                print(f"[EAP fellowships] Skipped (без дедлайну/джерела): {title[:60]}")
+                save_posted_link(link)
+                posted_links.add(link)
+                continue
+            source_url, source_label = link, "EaP Civil Society Facility"
+        try:
+            resp = build_and_send("🎓", title, source_url, description or title,
+                                   source_label or "EaP Civil Society Facility",
+                                   posted_titles, posted_keywords, posted_links,
+                                   strict_fallback=False, template_fallback=True)
+            if resp.status_code == 200:
+                save_posted_link(link)
+                posted_links.add(link)
+                if source_url != link:
+                    save_posted_link(source_url)
+                    posted_links.add(source_url)
+        except Exception as e:
+            print(f"[EAP fellowships] ERROR {link}: {e}")
+    print(f"[EAP fellowships] Підсумок: {done} оброблено")
+
+
 def run_cascade_funding(posted_links: set, posted_titles: set, posted_keywords: list) -> None:
     """cascadefunding.eu — агрегатор відкритих конкурсів каскадного
     (sub-grant) фінансування в ЄС. Сторінка конкурсу /open-call/<slug>/ має
@@ -5050,6 +5119,7 @@ def main():
                       posted_titles, posted_keywords, strict_fallback=True)
     run_granthub(posted_links, posted_titles, posted_keywords)
     run_ukr_ngo(posted_links, posted_titles, posted_keywords)
+    run_eap_fellowships(posted_links, posted_titles, posted_keywords)
     run_cascade_funding(posted_links, posted_titles, posted_keywords)
     run_eu_funding_portal(posted_links, posted_titles, posted_keywords)
     run_donor_pages(posted_links, posted_titles, posted_keywords)
