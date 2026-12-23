@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 149,
+    "attempts": 150,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,59 +12,17 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 122,
+    "attempts": 123,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
     "source_status": "retry",
     "source_attempts": 0
   },
-  "https://www.pressreader.com/uae/the-national-news/20261222/281767046356821": {
-    "title": "Emirati artist to create sculpture inspired by President | The National - News - PressReader",
-    "snippet": "Al Mehairi, who is represented by Dubai gallery Carbon 12, was selected after an international open call launched in June. Artists ... exhibition , Art ...",
-    "attempts": 10,
-    "added": "2026-12-23",
-    "rss_html": "Al Mehairi, who is represented by Dubai gallery Carbon 12, was selected after an international <b>open call</b> launched in June. <b>Artists</b> ... <b>exhibition</b>, Art&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www.advertiser.ie/news/alumni-artists-of-atu-galway-get-brussels-showcase/": {
-    "title": "Alumni artists of ATU Galway get Brussels showcase - Advertiser.ie",
-    "snippet": "The Open call and final selection of artists for exhibition is curated by Louise Manifold, Baise Drummond and Seamus McGuinness. MEP Maria Walsh ...",
-    "attempts": 10,
-    "added": "2026-12-23",
-    "rss_html": "The <b>Open call</b> and final selection of <b>artists</b> for <b>exhibition</b> is curated by Louise Manifold, Baise Drummond and Seamus McGuinness. MEP Maria Walsh&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://myrgorod.rayon.in.ua/topics/1122301-veterani-na-voleibolnomu-maidanciku-iak-poltavshhina-razom-iz-misijeiu-jes-rozbudovuje-veteranskii-sport": {
-    "title": "як Полтавщина разом із місією ЄС розбудовує ветеранський спорт - Район.Миргород",
-    "snippet": "Три дні ветерани спілкувалися, змагалися й обмінювалися досвідом. Змаганняіз волейболу сидячи. Лютий 2026 року. Крім того, представники «Міцних духом ...",
-    "attempts": 10,
-    "added": "2026-12-23",
-    "rss_html": "Три дні <b>ветерани</b> спілкувалися, змагалися й обмінювалися досвідом. Змаганняіз волейболу сидячи. Лютий 2026 року. Крім того, представники «Міцних духом&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://mc.today/uk/novi-mozhlivosti-dlya-veteraniv-ta-veteranok-majzhe-9-z-10-pratsivnikiv-organiv-vladi-gotovi-dopomagati-kolegam-veteranam-pratsevlashtuvatis/": {
-    "title": "Нові можливості для ветеранів та ветеранок: майже 9 з 10 працівників органів влади ...",
-    "snippet": "В органах влади України розпочалася перша програма стажування для ветеранів та ветеранок війни. Ініціатива покликана підтримати Захисників і ...",
-    "attempts": 10,
-    "added": "2026-12-23",
-    "rss_html": "В органах влади <b>України</b> розпочалася перша <b>програма</b> стажування для <b>ветеранів</b> та ветеранок війни. Ініціатива покликана підтримати Захисників і&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
   "https://www.opencallartist.com/o/1e26a099-db3a-4a98-9f6f-e91fa35a7601/western-fed-exhibition-san-diego-watercolor-society": {
     "title": "Western Fed Exhibition . San Diego Watercolor Society - Call for Artists · Apply by Mar 30, 2027",
     "snippet": "Is this one for you? It's an open call for artists in any medium. 2,960 more like it are open right now. 5 questions score every open call against ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-23",
     "rss_html": "Is this one for you? It's an <b>open call</b> for <b>artists</b> in any medium. 2,960 more like it are open right now. 5 questions score every <b>open call</b> against&nbsp;...",
     "search": {
@@ -73,13 +31,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.instagram.com/p/DhQU85ojfyD/": {
     "title": "Calling all former youth fellowship members and counselors! Join us tomorrow at 5:30 p.m. ...",
     "snippet": "Calling all former youth fellowship members and counselors! Join us tomorrow at 5:30 p.m. for a special evening of memories, laughter and ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-23",
     "rss_html": "Calling all former <b>youth fellowship</b> members and counselors! Join us tomorrow at 5:30 p.m. for a special evening of memories, laughter and&nbsp;...",
     "search": {
@@ -88,22 +46,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://yoolconnect.com/opportunities/unfpa-somalia-youth-fellowship-soyo": {
     "title": "Somalia Youth Fellowship Programme (SOYO) Cohort | YoolConnect",
     "snippet": "The Somalia Youth Fellowship Programme (SOYO) is a flagship youth empowerment initiative designed to bridge the gap between university graduation ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-23",
     "rss_html": "The Somalia <b>Youth Fellowship</b> Programme (SOYO) is a flagship youth empowerment initiative designed to bridge the gap between university graduation&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www.youtube.com/shorts/6rNQzlM05Vc": {
     "title": "Join our Youth Fellowship this Wednesday on Zoom. Meeting ID: 824 6493 3195 - YouTube",
     "snippet": "Join our Youth Fellowship this Wednesday on Zoom. Meeting ID: 824 6493 3195 • • • #youth #jesus #fyp #christian #biblestudy.",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-23",
     "rss_html": "Join our <b>Youth Fellowship</b> this Wednesday on Zoom. Meeting ID: 824 6493 3195 • • • #youth #jesus #fyp #christian #biblestudy.",
     "search": {
@@ -112,12 +70,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -127,58 +85,58 @@
   "https://eppms.kgumsb.edu.bt/grants/apply": {
     "title": "Research Grant Application - KGUMSB Portal - eppms",
     "snippet": "Options from Research Grant / Collaboration Settings. Select all that apply. Administrative support and financial management. Technical support and ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "Options from <b>Research Grant</b> / Collaboration Settings. Select all that apply. Administrative support and financial management. Technical support and&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://seenews.com/news/bulgaria-launches-88-mln-euro-eu-funded-innovation-grant-programme-1307352": {
     "title": "Bulgaria launches 88 mln euro EU-funded innovation grant programme - SeeNews",
     "snippet": "Image by Gerd Altmann from Pixabay. Bulgaria launches 88 mln euro EU-funded innovation grant programme. Candidates ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "Image by Gerd Altmann from Pixabay. Bulgaria launches 88 mln euro EU-funded <b>innovation grant</b> programme. Candidates&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://sigarra.up.pt/fmup/en/noticias_geral.noticias_cont?p_id=F-76117240/BOLS-FMUP-26-21%20-%20Notice.pdf": {
     "title": "call for the award of 1 (one) research grant (bi), within the scope of the project - Sigarra",
     "snippet": "A call for applications is open for the award of 1 (one) research grant (BI), intended for holders of a Master's degree.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "A call for applications is open for the award of 1 (one) <b>research grant</b> (BI), intended for holders of a Master's degree.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www.antigojournal.com/news/nicolet-addresses-healthcare-worker-shortage/article_7bc24ea2-358c-4227-9780-40e286ae7d8e.html": {
     "title": "Nicolet addresses healthcare worker shortage | News | antigojournal.com",
     "snippet": "Innovation Grant : Healthcare Employment, Access, and Rural Transformation (WIG:HEART) program. Grant-funded work will focus on increasing ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "<b>Innovation Grant</b>: Healthcare Employment, Access, and Rural Transformation (WIG:HEART) program. Grant-funded work will focus on increasing&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.sciencedirect.com/science/article/pii/S1557308726003513": {
     "title": "OADN Foundation Corner Advancing clinical confidence through simulation-based boot camps",
     "snippet": "OADN Foundation Corner. Advancing clinical confidence through simulation-based boot camps: An OADN Foundation research grant in action.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "OADN Foundation Corner. Advancing clinical confidence through simulation-based boot camps: An OADN Foundation <b>research grant</b> in action.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://emprego.com/jobs/research-grant-ref-101286805-1097b5a5-618f-4711-ba2d-20ae58206987": {
     "title": "Research Grant , Ref.: 101286805 at University of Aveiro | emprego.com",
     "snippet": "Six-month research grant under the IMPACT project at CICECO, University of Aveiro, developing ionic liquid and deep eutectic solvent formulations ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "Six-month <b>research grant</b> under the IMPACT project at CICECO, University of Aveiro, developing ionic liquid and deep eutectic solvent formulations&nbsp;...",
     "search": {
@@ -187,14 +145,53 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.opencallartist.com/o/9253ab8c-46aa-473d-adc3-9de5b47da564/prisma-art-prize-21st-edition": {
     "title": "Prisma Art Prize – 21st Edition - Artist Residency · Apply by Apr 2, 2027 · OpenCall",
     "snippet": "Key dates. Submission deadline: 2 April 2027; Group exhibition at ... OPEN CALL FOR ARTISTS -IN-RESIDENCE 2027 | Rolling applications for Jan ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-23",
     "rss_html": "Key dates. Submission deadline: 2 April 2027; Group <b>exhibition</b> at ... <b>OPEN CALL</b> FOR <b>ARTISTS</b>-IN-RESIDENCE 2027 | Rolling applications for Jan&nbsp;...",
+    "search": {
+      "at": "2026-12-23",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 7,
+    "review_notified": true
+  },
+  "https://www.youtube.com/shorts/3Oa_uy_Y36o": {
+    "title": "Inside a $500,000 NSF Research Grant - YouTube",
+    "snippet": "Inside a $500,000 NSF Research Grant ... This content isn't available. Skip video.",
+    "attempts": 6,
+    "added": "2026-12-23",
+    "rss_html": "Inside a $500,000 NSF <b>Research Grant</b> ... This content isn't available. Skip video.",
+    "search": {
+      "at": "2026-12-23",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 6
+  },
+  "https://app.joinhandshake.com/public/jobs/12273232": {
+    "title": "Pediatrics Clinical Research Grant Manager | East Carolina University - Handshake",
+    "snippet": "East Carolina University is looking for Pediatrics Clinical Research Grant Manager in Greenville, North Carolina. See this and similar jobs on ...",
+    "attempts": 6,
+    "added": "2026-12-23",
+    "rss_html": "East Carolina University is looking for Pediatrics Clinical <b>Research Grant</b> Manager in Greenville, North Carolina. See this and similar jobs on&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 6
+  },
+  "https://www.opencallartist.com/o/88b4a6d4-cd97-4295-9593-be44ca641774/homegrown-a-multimedia-gallery": {
+    "title": "Homegrown: A Multimedia Gallery - Call for Artists · Apply by Jan 10, 2027 - OpenCall | Artist",
+    "snippet": "? Open call Five-day public exhibition opening and the opportunity to sell work (artist receives 90% of ...",
+    "attempts": 6,
+    "added": "2026-12-23",
+    "rss_html": "?<b>Open call</b> Five-day public <b>exhibition</b> opening and the opportunity to sell work (artist receives 90% of&nbsp;...",
     "search": {
       "at": "2026-12-23",
       "url": null
@@ -204,36 +201,36 @@
     "source_attempts": 6,
     "review_notified": true
   },
-  "https://www.youtube.com/shorts/3Oa_uy_Y36o": {
-    "title": "Inside a $500,000 NSF Research Grant - YouTube",
-    "snippet": "Inside a $500,000 NSF Research Grant ... This content isn't available. Skip video.",
-    "attempts": 5,
+  "https://www.indeed.com/viewjob?jk=34550bae0d15bacc": {
+    "title": "Research Grant Developer (Hybrid) - Golden, CO 80401 - Indeed.com",
+    "snippet": "Apply for the Research Grant Developer (Hybrid) job in Golden, CO! Learn more about the job description, salary, and job details to see if you ...",
+    "attempts": 6,
     "added": "2026-12-23",
-    "rss_html": "Inside a $500,000 NSF <b>Research Grant</b> ... This content isn't available. Skip video.",
+    "rss_html": "Apply for the <b>Research Grant</b> Developer (Hybrid) job in Golden, CO! Learn more about the job description, salary, and job details to see if you&nbsp;...",
     "search": {
       "at": "2026-12-23",
       "url": null
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
-  "https://app.joinhandshake.com/public/jobs/12273232": {
-    "title": "Pediatrics Clinical Research Grant Manager | East Carolina University - Handshake",
-    "snippet": "East Carolina University is looking for Pediatrics Clinical Research Grant Manager in Greenville, North Carolina. See this and similar jobs on ...",
+  "https://caliber.az/post/granty-razdora-belorusskaya-oppoziciya-protiv-samoj-sebya": {
+    "title": "Гранты раздора: белорусская оппозиция против самой себя - Аналитика Лиманского",
+    "snippet": "Гранты раздора: белорусская оппозиция против самой себя Аналитика Лиманского ... Однако выяснилось, что владелец фирмы, мигрант из Украины , не платил ...",
     "attempts": 5,
     "added": "2026-12-23",
-    "rss_html": "East Carolina University is looking for Pediatrics Clinical <b>Research Grant</b> Manager in Greenville, North Carolina. See this and similar jobs on&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
+    "rss_html": "<b>Гранты</b> раздора: белорусская оппозиция против самой себя Аналитика Лиманского ... Однако выяснилось, что владелец фирмы, мигрант из <b>Украины</b>, не платил&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
     "source_attempts": 5
   },
-  "https://www.opencallartist.com/o/88b4a6d4-cd97-4295-9593-be44ca641774/homegrown-a-multimedia-gallery": {
-    "title": "Homegrown: A Multimedia Gallery - Call for Artists · Apply by Jan 10, 2027 - OpenCall | Artist",
-    "snippet": "? Open call Five-day public exhibition opening and the opportunity to sell work (artist receives 90% of ...",
+  "https://www.instagram.com/p/DhTM5IihMft/": {
+    "title": "GOD I S A WOMAN INTERNATIONAL OPEN CALL FOR GOD IS A WOMAN ... - Instagram",
+    "snippet": "Share the work that shows how you see the world, and selected pieces join our virtual exhibition . Open call for women & non-binary artists . Theme: The ...",
     "attempts": 5,
     "added": "2026-12-23",
-    "rss_html": "?<b>Open call</b> Five-day public <b>exhibition</b> opening and the opportunity to sell work (artist receives 90% of&nbsp;...",
+    "rss_html": "Share the work that shows how you see the world, and selected pieces join our virtual <b>exhibition</b>. <b>Open call</b> for women &amp; non-binary <b>artists</b>. Theme: The&nbsp;...",
     "search": {
       "at": "2026-12-23",
       "url": null
@@ -243,46 +240,57 @@
     "source_attempts": 5,
     "review_notified": true
   },
-  "https://www.indeed.com/viewjob?jk=34550bae0d15bacc": {
-    "title": "Research Grant Developer (Hybrid) - Golden, CO 80401 - Indeed.com",
-    "snippet": "Apply for the Research Grant Developer (Hybrid) job in Golden, CO! Learn more about the job description, salary, and job details to see if you ...",
+  "https://www.loksatta.com/career/barc-ddfs-2027-phd-fellowship-apply-online-eligibility-stipend-zws-70-6342813/": {
+    "title": "BARC DDFS 2027: बीएआरसीमध्ये ८० हजार फेलोशिपसह पीएच.डी. संधी; अर्ज कसा करावा?",
+    "snippet": "... PhD Fellowship notification for engineering postgraduates | Bhabha Atomic Research Centre Mumbai DDFS बीएआरसी डीडीएफएस २०२७ ...",
     "attempts": 5,
     "added": "2026-12-23",
-    "rss_html": "Apply for the <b>Research Grant</b> Developer (Hybrid) job in Golden, CO! Learn more about the job description, salary, and job details to see if you&nbsp;...",
+    "rss_html": "... <b>PhD Fellowship</b> notification for engineering postgraduates | Bhabha Atomic Research Centre Mumbai DDFS बीएआरसी डीडीएफएस २०२७&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 5
+  },
+  "https://news.hofstra.edu/event/the-center-for-race-culture-and-social-justice-2026-faculty-summer-research-grant-recipient-public-lecture/": {
+    "title": "The Center for “Race,” Culture and Social Justice 2026 Faculty Summer Research Grant ...",
+    "snippet": "Hofstra Event Calendar · The Center for “Race,” Culture and Social Justice 2026 Faculty Summer Research Grant Recipient Public Lecture.",
+    "attempts": 5,
+    "added": "2026-12-23",
+    "rss_html": "Hofstra Event Calendar &middot; The Center for “Race,” Culture and Social Justice 2026 Faculty Summer <b>Research Grant</b> Recipient Public Lecture.",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 5
+  },
+  "https://www.academicjobs.com/university-jobs/research-grant-rd-activities-to-be-carried-out-by-students-enrolled-in-an-integrated-masters-masters-doctoral-or-non-academic-degree-course-vila-real-vila-real/1052482": {
+    "title": "Research Grant — R&D activities to be carried out by students enrolled in an ... - AcademicJobs",
+    "snippet": "University of Trás-os-Montes and Alto Douro is hiring: Research Grant — R&D activities to be carried out by students enrolled in an integrated ...",
+    "attempts": 4,
+    "added": "2026-12-23",
+    "rss_html": "University of Trás-os-Montes and Alto Douro is hiring: <b>Research Grant</b> — R&amp;D activities to be carried out by students enrolled in an integrated&nbsp;...",
     "search": {
       "at": "2026-12-23",
       "url": null
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
-  },
-  "https://www.medscape.com/viewarticle/h3-k27m-diffuse-midline-glioma-update-sno-2026-2026a1001a9q": {
-    "title": "Recent Studies on H3 K27M-Mutant Diffuse Midline Glioma - Medscape",
-    "snippet": "... research grant from: Jazz Pharmaceuticals. December 23, 2026. 0. Add to Email Alerts. H3 K27M-mutant diffuse midline glioma (DMG) is a highly ...",
-    "attempts": 5,
-    "added": "2026-12-23",
-    "rss_html": "... <b>research grant</b> from: Jazz Pharmaceuticals. December 23, 2026. 0. Add to Email Alerts. H3 K27M-mutant diffuse midline glioma (DMG) is a highly&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 5
-  },
-  "https://caliber.az/post/granty-razdora-belorusskaya-oppoziciya-protiv-samoj-sebya": {
-    "title": "Гранты раздора: белорусская оппозиция против самой себя - Аналитика Лиманского",
-    "snippet": "Гранты раздора: белорусская оппозиция против самой себя Аналитика Лиманского ... Однако выяснилось, что владелец фирмы, мигрант из Украины , не платил ...",
-    "attempts": 4,
-    "added": "2026-12-23",
-    "rss_html": "<b>Гранты</b> раздора: белорусская оппозиция против самой себя Аналитика Лиманского ... Однако выяснилось, что владелец фирмы, мигрант из <b>Украины</b>, не платил&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
     "source_attempts": 4
   },
-  "https://www.instagram.com/p/DhTM5IihMft/": {
-    "title": "GOD I S A WOMAN INTERNATIONAL OPEN CALL FOR GOD IS A WOMAN ... - Instagram",
-    "snippet": "Share the work that shows how you see the world, and selected pieces join our virtual exhibition . Open call for women & non-binary artists . Theme: The ...",
+  "https://www.nationalgallery.ie/what-we-do/press-room/press-releases/national-gallery-ireland-unveils-2027-exhibition-programme": {
+    "title": "National Gallery of Ireland unveils 2027 Exhibition Programme",
+    "snippet": "Following the annual open call for entries, a shortlist of portraits will be selected by two separate judging panels. Both competitions culminate ...",
     "attempts": 4,
     "added": "2026-12-23",
-    "rss_html": "Share the work that shows how you see the world, and selected pieces join our virtual <b>exhibition</b>. <b>Open call</b> for women &amp; non-binary <b>artists</b>. Theme: The&nbsp;...",
+    "rss_html": "Following the annual <b>open call</b> for entries, a shortlist of portraits will be selected by two separate judging panels. Both competitions culminate&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 4,
+    "review_notified": true
+  },
+  "https://www.facebook.com/ArroyoArtsCollective/posts/god-i-s-a-woman-international-open-call-for-god-is-a-woman-international-open-ca/1674269741406038/": {
+    "title": "Arroyo Arts Collective - Facebook",
+    "snippet": "Open call for female and non-binary artists for 'Reclamation' exhibition . Artinfoland. 3y · Public · ✨ OPEN CALL FOR ART! ✨ We are excited to ...",
+    "attempts": 4,
+    "added": "2026-12-23",
+    "rss_html": "<b>Open call</b> for female and non-binary <b>artists</b> for 'Reclamation' <b>exhibition</b>. Artinfoland. 3y · Public &middot; ✨<b>OPEN CALL</b> FOR ART! ✨ We are excited to&nbsp;...",
     "search": {
       "at": "2026-12-23",
       "url": null
@@ -292,90 +300,30 @@
     "source_attempts": 4,
     "review_notified": true
   },
-  "https://www.loksatta.com/career/barc-ddfs-2027-phd-fellowship-apply-online-eligibility-stipend-zws-70-6342813/": {
-    "title": "BARC DDFS 2027: बीएआरसीमध्ये ८० हजार फेलोशिपसह पीएच.डी. संधी; अर्ज कसा करावा?",
-    "snippet": "... PhD Fellowship notification for engineering postgraduates | Bhabha Atomic Research Centre Mumbai DDFS बीएआरसी डीडीएफएस २०२७ ...",
-    "attempts": 4,
-    "added": "2026-12-23",
-    "rss_html": "... <b>PhD Fellowship</b> notification for engineering postgraduates | Bhabha Atomic Research Centre Mumbai DDFS बीएआरसी डीडीएफएस २०२७&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 4
-  },
-  "https://news.hofstra.edu/event/the-center-for-race-culture-and-social-justice-2026-faculty-summer-research-grant-recipient-public-lecture/": {
-    "title": "The Center for “Race,” Culture and Social Justice 2026 Faculty Summer Research Grant ...",
-    "snippet": "Hofstra Event Calendar · The Center for “Race,” Culture and Social Justice 2026 Faculty Summer Research Grant Recipient Public Lecture.",
-    "attempts": 4,
-    "added": "2026-12-23",
-    "rss_html": "Hofstra Event Calendar &middot; The Center for “Race,” Culture and Social Justice 2026 Faculty Summer <b>Research Grant</b> Recipient Public Lecture.",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 4
-  },
-  "https://www.academicjobs.com/university-jobs/research-grant-rd-activities-to-be-carried-out-by-students-enrolled-in-an-integrated-masters-masters-doctoral-or-non-academic-degree-course-vila-real-vila-real/1052482": {
-    "title": "Research Grant — R&D activities to be carried out by students enrolled in an ... - AcademicJobs",
-    "snippet": "University of Trás-os-Montes and Alto Douro is hiring: Research Grant — R&D activities to be carried out by students enrolled in an integrated ...",
-    "attempts": 3,
-    "added": "2026-12-23",
-    "rss_html": "University of Trás-os-Montes and Alto Douro is hiring: <b>Research Grant</b> — R&amp;D activities to be carried out by students enrolled in an integrated&nbsp;...",
-    "search": {
-      "at": "2026-12-23",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 3
-  },
-  "https://www.nationalgallery.ie/what-we-do/press-room/press-releases/national-gallery-ireland-unveils-2027-exhibition-programme": {
-    "title": "National Gallery of Ireland unveils 2027 Exhibition Programme",
-    "snippet": "Following the annual open call for entries, a shortlist of portraits will be selected by two separate judging panels. Both competitions culminate ...",
-    "attempts": 3,
-    "added": "2026-12-23",
-    "rss_html": "Following the annual <b>open call</b> for entries, a shortlist of portraits will be selected by two separate judging panels. Both competitions culminate&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 3,
-    "review_notified": true
-  },
-  "https://www.facebook.com/ArroyoArtsCollective/posts/god-i-s-a-woman-international-open-call-for-god-is-a-woman-international-open-ca/1674269741406038/": {
-    "title": "Arroyo Arts Collective - Facebook",
-    "snippet": "Open call for female and non-binary artists for 'Reclamation' exhibition . Artinfoland. 3y · Public · ✨ OPEN CALL FOR ART! ✨ We are excited to ...",
-    "attempts": 3,
-    "added": "2026-12-23",
-    "rss_html": "<b>Open call</b> for female and non-binary <b>artists</b> for 'Reclamation' <b>exhibition</b>. Artinfoland. 3y · Public &middot; ✨<b>OPEN CALL</b> FOR ART! ✨ We are excited to&nbsp;...",
-    "search": {
-      "at": "2026-12-23",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 3,
-    "review_notified": true
-  },
   "https://nbnews.com.ua/suspilstvo/2026/12/23/derzhava-vydilyaye-veteranam-do-33-280-gryven-na-navchannya-yak-otrymaty-vaucher/": {
     "title": "Держава виділяє ветеранам до 33 280 гривень на навчання: як отримати ваучер",
     "snippet": "Державна програма дозволяє ветеранам здобути нову професію, пройти перепідготовку, підвищити кваліфікацію або продовжити освіту за обраною ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-23",
     "rss_html": "Державна <b>програма</b> дозволяє <b>ветеранам</b> здобути нову професію, пройти перепідготовку, підвищити кваліфікацію або продовжити освіту за обраною&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://nikvesti.com/ru/news/business/328373-istoricheskuyu-tramvaynuyu-podstantsiyu-nikolaeve-planiruyut-otkryt": {
     "title": "Историческую трамвайную подстанцию в Николаеве планируют открыть летом 2027 года",
     "snippet": "В Николаеве привлекли более 8,5 миллиона гривен гранта на восстановление исторического здания первой трамвайной подстанции на улице Соборной.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-23",
     "rss_html": "В Николаеве привлекли более 8,5 миллиона гривен <b>гранта</b> на восстановление исторического здания первой трамвайной подстанции на улице Соборной.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.scientifyresearch.org/grant/epsrc-standard-research-grant-engineering-physical-sciences-uk/": {
     "title": "EPSRC Standard Research Grant UK - ScientifyResearch",
     "snippet": "EPSRC standard research grant funds UK researchers pursuing discovery-led engineering, physical sciences, mathematics and ICT research.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-23",
     "rss_html": "EPSRC standard <b>research grant</b> funds UK researchers pursuing discovery-led engineering, physical sciences, mathematics and ICT research.",
     "search": {
@@ -384,16 +332,30 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://open.spotify.com/intl-pl/album/0mTpHVpwYf7eR8K1AxUcbR": {
     "title": "Album wykonawcy National United Methodist Youth Fellowship in the Philippines | Spotify",
     "snippet": "Epainos: God Beyond – słuchaj w Spotify. National United Methodist Youth Fellowship in the Philippines · Album · 2024 · 10 utworów.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-23",
     "rss_html": "Epainos: God Beyond – słuchaj w Spotify. National United Methodist <b>Youth Fellowship</b> in the Philippines · Album · 2024 · 10 utworów.",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3
+  },
+  "https://m.youtube.com/watch?v=wzii5vvc6qM": {
+    "title": "Samadhanam (Dance Cover) By Praising Youth Fellowship | Christmas Carol Service 2026",
+    "snippet": "... Youth Fellowship #PraiseEvangelicalChurch #YouthForChrist. ... Samadhanam (Dance Cover) By Praising Youth Fellowship | Christmas Carol Service 2026.",
+    "attempts": 1,
+    "added": "2026-12-23",
+    "rss_html": "... <b>Youth Fellowship</b> #PraiseEvangelicalChurch #YouthForChrist. ... Samadhanam (Dance Cover) By Praising <b>Youth Fellowship</b> | Christmas Carol Service 2026.",
+    "search": {
+      "at": "2026-12-23",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
   }
 }
