@@ -454,7 +454,8 @@ _DIGEST_REPOST_MARKERS = (
 # Чати штучного інтелекту (ukr.ngo має кнопку «Запитати Grok», допис 4718) — не джерела.
 KNOWN_AGGREGATOR_DOMAINS = tuple(KNOWN_AGGREGATOR_DOMAINS) + (
     "grok.com", "chatgpt.com", "chat.openai.com", "claude.ai", "perplexity.ai",
-    "gemini.google.com", "copilot.microsoft.com")
+    "gemini.google.com", "copilot.microsoft.com",
+    "artjobs.com", "opportuning.art", "emprego.com", "applykite.com")
 
 # Домени, які самі по собі НІКОЛИ не є сторінкою конкретного гранту — це
 # папка/диск із файлами, яку бот не вміє надійно розібрати на окремі
@@ -1257,6 +1258,13 @@ def is_academic_or_pool_item(title: str, description: str, link: str) -> str:
         return ""
     if _TALENT_POOL_RE.search(title):
         return "кадрова база/вакансії, не грант"
+    _h0 = (urlparse(link).hostname or "").lower()
+    _em = re.match(r"^([a-z0-9-]+)\.usembassy\.gov$", _h0)
+    if _em and _em.group(1) != "ua":
+        return "програма посольства США в іншій країні"
+    if re.search(r"\b(master'?s?|bachelor'?s?|undergraduate|graduate)\s+(students?|scholarship|fellowship|programme|program)\b|"
+                 r"\b(магістр\w*|бакалавр\w*)\b.{0,40}\b(стипенд|студент)", text, re.IGNORECASE):
+        return "стипендія для студентів університету"
     if _ACADEMIC_POSITION_RE.search(f"{title} {description[:600]}"):
         return "позиція/стипендія для дослідників при університеті"
     host = (urlparse(link).hostname or "").lower()
@@ -1465,6 +1473,8 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
                              + list(ai.get("audience") or []) + list(ai.get("eligible_categories") or [])
                              + list(ai.get("key_conditions") or []))
             _why = is_academic_or_pool_item(final_title, _blob, link)
+            if not _why and not deadline:
+                _why = "без дедлайну і без згадки України"
             if _why:
                 print(f"[{source_label}] Skipped (після AI: {_why}, Україна не названа): {final_title[:60]}")
                 return _SkippedIrrelevant()
