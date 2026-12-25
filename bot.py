@@ -455,7 +455,8 @@ _DIGEST_REPOST_MARKERS = (
 KNOWN_AGGREGATOR_DOMAINS = tuple(KNOWN_AGGREGATOR_DOMAINS) + (
     "grok.com", "chatgpt.com", "chat.openai.com", "claude.ai", "perplexity.ai",
     "gemini.google.com", "copilot.microsoft.com",
-    "artjobs.com", "opportuning.art", "emprego.com", "applykite.com")
+    "artjobs.com", "opportuning.art", "emprego.com", "applykite.com",
+    "netlify.app", "boostgrants", "gurt.org.ua")
 
 # Домени, які самі по собі НІКОЛИ не є сторінкою конкретного гранту — це
 # папка/диск із файлами, яку бот не вміє надійно розібрати на окремі
@@ -3809,7 +3810,7 @@ def is_weak_source_url(url: str) -> bool:
     path_q = (p.path + "?" + p.query).lower()
     if re.search(r"(/forms?/|/apply[-_]?form|/application[-_]?form|responsepage\.aspx|/viewform|/submit[-_]?form)", path_q):
         return True
-    if "/accounts/login" in p.path.lower() or "kobotoolbox" in host:
+    if re.search(r"/(accounts/)?(log-?in|sign-?in)/?$", p.path.lower()) or "kobotoolbox" in host:
         return True
     if re.match(r"forms?\d*\.", host):
         return True
