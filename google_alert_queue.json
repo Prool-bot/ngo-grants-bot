@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 234,
+    "attempts": 235,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 207,
+    "attempts": 208,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,7 +22,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 92,
+    "attempts": 93,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -32,27 +32,27 @@
   "https://researchimpactacademy.com/research-grant-consulting/": {
     "title": "Research Grant Consulting and Reviews",
     "snippet": "Research grant consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-27",
     "rss_html": "<b>Research grant</b> consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 4
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 1
   },
   "https://careers.ashg.org/jobs/22839491/research-grant-specialist-i-heart-institute-makkar-team": {
     "title": "Research Grant Specialist I - Heart Institute - Makkar Team in Los Angeles, CA for Cedars ...",
     "snippet": "Exciting opportunity in Los Angeles, CA for Cedars-Sinai Medical Center as a Research Grant Specialist I - Heart Institute - Makkar Team.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-27",
     "rss_html": "Exciting opportunity in Los Angeles, CA for Cedars-Sinai Medical Center as a <b>Research Grant</b> Specialist I - Heart Institute - Makkar Team.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://bronx.com/bronx-veteran-gonzalo-duran-takes-fight-against-gi-bill-housing-discrimination/": {
     "title": "Bronx Veteran Gonzalo Duran Takes Fight Against GI Bill Housing Discrimination",
     "snippet": "... Exhibition · Reverse Reverse // Bring It Back Bring It Back: A Virtual Teen Art Exhibition Open Call . Bronck / May 1 ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-27",
     "rss_html": "... <b>Exhibition</b> &middot; Reverse Reverse // Bring It Back Bring It Back: A Virtual Teen Art <b>Exhibition Open Call</b>. Bronck / May 1&nbsp;...",
     "search": {
@@ -61,23 +61,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://ikcpc.org/announcements_edu/?pageid=3&mod=document&uid=739": {
     "title": "Youth Fellowship - 성약장로교회",
     "snippet": "Youth Fellowship 이 3월 1일 오후 1시 반부터 Stars & Strikes에서 있습니다.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-27",
     "rss_html": "<b>Youth Fellowship</b>이 3월 1일 오후 1시 반부터 Stars &amp; Strikes에서 있습니다.",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 4
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 1
   },
   "https://www.applykite.com/scholarships/lindhs-law-firm-research-grant-4w44bt1sc1": {
     "title": "Lindhés Law firm Grants 2027 - ApplyKite",
     "snippet": "One-off research grant of up to €2700. Open to PhD and Postdoc applicants in Nursing. Deadline: 1 Mar 2027.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-27",
     "rss_html": "One-off <b>research grant</b> of up to €2700. Open to PhD and Postdoc applicants in Nursing. Deadline: 1 Mar 2027.",
     "search": {
@@ -86,12 +86,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.youtube.com/shorts/E6mMCCuq5sg": {
     "title": "What If You Were Left Behind ?? | CSI ST. LUKES CHURCH Santhoshapuram - YouTube",
     "snippet": "This video was made as part of the ETERNAL 2K26 competition, in which our youth fellowship participated.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-27",
     "rss_html": "This video was made as part of the ETERNAL 2K26 competition, in which our <b>youth fellowship</b> participated.",
     "search": {
@@ -100,22 +100,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
-  },
-  "https://see.mv/111639": {
-    "title": "MMBC accepts 62 media grant applications, opens window for complaints - See.mv",
-    "snippet": "A total of 69 media outlets submitted applications for financial assistance under the government's 2026 media grant programme, of which 62 have now ...",
-    "attempts": 4,
-    "added": "2026-12-27",
-    "rss_html": "A total of 69 media outlets submitted applications for financial assistance under the government's 2026 <b>media grant</b> programme, of which 62 have now&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 4
+    "source_attempts": 6
   },
   "https://www.youtube.com/shorts/YtRq-5kGMOI": {
     "title": "Local nonprofit helping teens find their voices, advocate for their communities - YouTube",
     "snippet": "... Youth fellowship program, which they said has helped them find their voices and learn to advocate for themselves and their communities.",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-27",
     "rss_html": "... <b>Youth fellowship</b> program, which they said has helped them find their voices and learn to advocate for themselves and their communities.",
     "search": {
@@ -124,6 +114,6 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   }
 }
