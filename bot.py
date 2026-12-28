@@ -456,7 +456,7 @@ KNOWN_AGGREGATOR_DOMAINS = tuple(KNOWN_AGGREGATOR_DOMAINS) + (
     "grok.com", "chatgpt.com", "chat.openai.com", "claude.ai", "perplexity.ai",
     "gemini.google.com", "copilot.microsoft.com",
     "artjobs.com", "opportuning.art", "emprego.com", "applykite.com",
-    "netlify.app", "boostgrants", "gurt.org.ua", "grants-ua.com")
+    "netlify.app", "boostgrants", "gurt.org.ua", "grants-ua.com", "moma.co.uk")
 
 # Домени, які самі по собі НІКОЛИ не є сторінкою конкретного гранту — це
 # папка/диск із файлами, яку бот не вміє надійно розібрати на окремі
@@ -1442,7 +1442,8 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
     if not source_label.startswith("EU Funding"):
         _digest_title = re.search(
             r"^\W*(\d+|два|три|чотири|п.ять|шість|сім|вісім|дев.ять|десять)\s+(міжнародн\w+\s+)?(фонд|гранти|грантов|програм|конкурс|можливост)|"
-            r"\b(збірка|перелік|добірка|підбірка|дайджест|топ-?\d+)\b", final_title, re.IGNORECASE)
+            r"\b(збірка|перелік|добірка|підбірка|дайджест|топ-?\d+)\b|та\s+інші\s+(можливост|гранти|програми)", final_title, re.IGNORECASE)
+        _paren_named = [f for f in (ai.get("funding") or []) if re.search(r"\([A-Z][^)]{3,}\)", f)]
         _named3 = [f for f in (ai.get("funding") or [])
                    if re.search(r"\d", f) and re.search(r"\b(Fund|Grants?|Programme|Program|Foundation)\b|Фонд|Програм", f)]
         # Порожній допис (4727 «Збірка грантів…»): жодної суми, аудиторії чи умов — нічого опублікувати
@@ -1451,9 +1452,14 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
         if not any(_content):
             print(f"[{source_label}] Skipped (порожній допис: немає фінансування/аудиторії/умов): {final_title[:60]}")
             return _SkippedIrrelevant()
-        if _digest_title or len(_named3) >= 3:
+        if _digest_title or len(_named3) >= 3 or len(_paren_named) >= 4:
             print(f"[{source_label}] Skipped (дайджест/добірка кількох фондів, не одне оголошення): {final_title[:60]}")
             return _SkippedIrrelevant()
+    _rawc = f"{title} {description} {final_title} " + " ".join(ai.get("funding") or [])
+    if (re.search(r"\b(руфі\w*|рупі\w*|найр\w*|rufiyaa|MVR|INR|PKR|NGN|KES|BDT|LKR|NPR|GHS|UGX|taka|naira)\b", _rawc, re.IGNORECASE)
+            and not re.search(r"\bUkrain|Україн", _rawc, re.IGNORECASE)):
+        print(f"[{source_label}] Skipped (місцева валюта іншої країни, Україна не названа): {final_title[:60]}")
+        return _SkippedIrrelevant()
     _ur = ai.get("ukraine_relevance") or ""
     if _ur and re.search(r"(до\s+яко\w+\s+належить\s+Україна|Україна\s+(є\s+)?(член|належить)|"
                          r"Україн\w*\s+як\s+(асоційован|член))", _ur, re.IGNORECASE):
