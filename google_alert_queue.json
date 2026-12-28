@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 263,
+    "attempts": 264,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 236,
+    "attempts": 237,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,7 +22,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 121,
+    "attempts": 122,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -32,147 +32,37 @@
   "https://researchimpactacademy.com/research-grant-consulting/": {
     "title": "Research Grant Consulting and Reviews",
     "snippet": "Research grant consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour ...",
-    "attempts": 35,
+    "attempts": 36,
     "added": "2026-12-27",
     "rss_html": "<b>Research grant</b> consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://ikcpc.org/announcements_edu/?pageid=3&mod=document&uid=739": {
     "title": "Youth Fellowship - 성약장로교회",
     "snippet": "Youth Fellowship 이 3월 1일 오후 1시 반부터 Stars & Strikes에서 있습니다.",
-    "attempts": 34,
+    "attempts": 35,
     "added": "2026-12-27",
     "rss_html": "<b>Youth Fellowship</b>이 3월 1일 오후 1시 반부터 Stars &amp; Strikes에서 있습니다.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
-  },
-  "https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/": {
-    "title": "Call for Applications: CaixaImpulse Innovation Programme 2027",
-    "snippet": "The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET. The post Call for Applications: CaixaImpulse Innovation Programme 2027 first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\" rel=\"nofollow\" title=\"Call for Applications: CaixaImpulse Innovation Programme 2027\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/innovation-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\">Call for Applications: CaixaImpulse Innovation Programme 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
+    "source_attempts": 3
   },
   "https://atomgrants.com/grant/parker-b-francis-respiratory-research-grant-arcf": {
     "title": "Parker B. Francis Respiratory Research Grant 2026 - Atom Grants",
     "snippet": "Parker B. Francis Respiratory Research Grant supports investigators studying respiratory care and related topics, supplementing other research ...",
-    "attempts": 10,
+    "attempts": 11,
     "added": "2026-12-28",
     "rss_html": "Parker B. Francis Respiratory <b>Research Grant</b> supports investigators studying respiratory care and related topics, supplementing other research&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 4
-  },
-  "https://petra.gov.jo/en/news/technical-glitch-resolved-at-comprehensive-government-service-centers": {
-    "title": "Technical Glitch Resolved at Comprehensive Government Service Centers",
-    "snippet": "... Research Grant . 27/12/2026 | 21:12:01 · Technical Glitch Resolved at Comprehensive Government Service Centers. 27/12/2026 | 20:24:01. More Of Business ...",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "... <b>Research Grant</b>. 27/12/2026 | 21:12:01 &middot; Technical Glitch Resolved at Comprehensive Government Service Centers. 27/12/2026 | 20:24:01. More Of Business&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/": {
-    "title": "Request for Applications: Alfanar Funding and Support for Local Organisations",
-    "snippet": "Alfanar is currently inviting applications from local organizations in Egypt, Jordan, and Lebanon for funding and tailored support aimed at enhancing business growth, job creation, and improving community livelihoods. This initiative is part of Alfanar's broader effort to expand its impact across the Arab region in 2027. Interested organizations must apply by 22 January 2027. The post Request for Applications: Alfanar Funding and Support for Local Organisations first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/\" rel=\"nofollow\" title=\"Request for Applications: Alfanar Funding and Support for Local Organisations\"><img alt=\"Torn label reading EMPLOYMENT placed on a gray jigsaw puzzle surface\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/employement-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Alfanar is currently inviting applications from local organizations in Egypt, Jordan, and Lebanon for funding and tailored support aimed at enhancing business growth, job creation, and improving community livelihoods. This initiative is part of Alfanar's broader effort to expand its impact across the Arab region in 2027. Interested organizations must apply by 22 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/\">Request for Applications: Alfanar Funding and Support for Local Organisations</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www.bssnews.net/news/461073": {
-    "title": "96 research projects approved at undergraduate level at RUET | News",
-    "snippet": "In the 2026-27 fiscal year, 96 research projects of final-year undergraduate students have been approved from the research grant allocated by the ...",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "In the 2026-27 fiscal year, 96 research projects of final-year undergraduate students have been approved from the <b>research grant</b> allocated by the&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/": {
-    "title": "CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)",
-    "snippet": "The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for mid-career university faculty, researchers, and professionals. Offered by the U.S. Department of State, this program aims to enhance understanding of American society and institutions through three distinct themes: Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until January 12, 2027. The post CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/\" rel=\"nofollow\" title=\"CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)\"><img alt=\"FIC Startup Award for Innovations and Entrepreneurships in the Cybersecurity Sector\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/06/Cyber-security-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for mid-career university faculty, researchers, and professionals. Offered by the U.S. Department of State, this program aims to enhance understanding of American society and institutions through three distinct themes: Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until January 12, 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/\">CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work/": {
-    "title": "Open Call for African Women Artists to Showcase Their Work",
-    "snippet": "The African Women in Art Award is an esteemed visual art competition designed to celebrate and promote the outstanding talents of women visual artists from Africa. Organized by Her Voice Art Gallery, this award offers artists an international platform to showcase their work, gain recognition, and explore new opportunities. The application deadline is 15 January 2025. The post Open Call for African Women Artists to Showcase Their Work first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "... <b>Artists</b> / <b>Open Call</b> for African Women <b>Artists</b> to Showcase Their Work ... <b>Exhibition</b> Opportunities: Winning <b>artists</b> will have their works&nbsp;...",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/": {
-    "title": "Applications Invited for Replication Studies Programme (Netherlands)",
-    "snippet": "The Replicatiestudies 2027 initiative by Open Science NL offers funding to researchers for replicating significant scientific studies. This opportunity aims to enhance scientific transparency and understanding by revisiting pivotal research. Applications are open until 9 March 2027, 14:00 CET. The post Applications Invited for Replication Studies Programme (Netherlands) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/\" rel=\"nofollow\" title=\"Applications Invited for Replication Studies Programme (Netherlands)\"><img alt=\"Letters spell &#039;SCIENCE&#039; using wooden tile blocks scattered on a bright blue surface.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/SCIENCE-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Replicatiestudies 2027 initiative by Open Science NL offers funding to researchers for replicating significant scientific studies. This opportunity aims to enhance scientific transparency and understanding by revisiting pivotal research. Applications are open until 9 March 2027, 14:00 CET.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/\">Applications Invited for Replication Studies Programme (Netherlands)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/": {
-    "title": "Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)",
-    "snippet": "The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for foreign university faculty and scholars from Moldova to deepen their understanding of American society and institutions. Sponsored by the U.S. Government, this five-week program will take place in summer 2027 at various U.S. academic institutions. Applications close on 10 January 2027. The post Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/\" rel=\"nofollow\" title=\"Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/03/scholarship-4-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for foreign university faculty and scholars from Moldova to deepen their understanding of American society and institutions. Sponsored by the U.S. Government, this five-week program will take place in summer 2027 at various U.S. academic institutions. Applications close on 10 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/\">Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/": {
     "title": "Submit Applications for Study of the U.S. Institutes (North Macedonia)",
     "snippet": "The Study of the U.S. Institutes (SUSIs) are prestigious educational exchange programs sponsored by the U.S. Department of State's Bureau of Educational and Cultural Affairs (ECA). These programs aim to enhance the understanding of U.S. culture, society, and institutions among educators and scholars from North Macedonia. The U.S. Embassy in North Macedonia manages the application process. The deadline for applications is 10 January 2027. The post Submit Applications for Study of the U.S. Institutes (North Macedonia) first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/\" rel=\"nofollow\" title=\"Submit Applications for Study of the U.S. Institutes (North Macedonia)\"><img alt=\"Spencer Foundation launches Small Research Grants on Education Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/education-3-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) are prestigious educational exchange programs sponsored by the U.S. Department of State's Bureau of Educational and Cultural Affairs (ECA). These programs aim to enhance the understanding of U.S. culture, society, and institutions among educators and scholars from North Macedonia. The U.S. Embassy in North Macedonia manages the application process. The deadline for applications is 10 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/\">Submit Applications for Study of the U.S. Institutes (North Macedonia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -181,13 +71,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/": {
     "title": "Applications Invited for SUSI Scholars Programme",
     "snippet": "The U.S. Mission in New Zealand invites scholars from New Zealand, the Cook Islands, and Niue to apply for the Study of the U.S. Institutes (SUSI) 2027 exchange program. This opportunity offers a fully funded, five-week academic residency at U.S. universities, focusing on critical themes such as Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until 15 January 2027. The post Applications Invited for SUSI Scholars Programme first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/\" rel=\"nofollow\" title=\"Applications Invited for SUSI Scholars Programme\"><img alt=\"2022 Australia Awards Scholarship in Samoa\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/02/scholarship-4-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The U.S. Mission in New Zealand invites scholars from New Zealand, the Cook Islands, and Niue to apply for the Study of the U.S. Institutes (SUSI) 2027 exchange program. This opportunity offers a fully funded, five-week academic residency at U.S. universities, focusing on critical themes such as Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until 15 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/\">Applications Invited for SUSI Scholars Programme</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -196,13 +86,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/": {
     "title": "Submissions Open for Next Generation Women Leaders in Europe",
     "snippet": "The Next Generation Women Leaders (NGWL) event is a prestigious, three-day, in-person experience hosted by McKinsey & Company, dedicated to developing leadership skills among ambitious women across Europe. Scheduled for 15-17 April 2027 in France, this fully-funded event aims to connect participants with a network of inspiring women leaders and provide them with the tools to advance their personal and professional growth. Applications are due by 22 February 2027. The post Submissions Open for Next Generation Women Leaders in Europe first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/\" rel=\"nofollow\" title=\"Submissions Open for Next Generation Women Leaders in Europe\"><img alt=\"Apply for USDA International Climate Hub Collaboration – United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/12/women-12-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Next Generation Women Leaders (NGWL) event is a prestigious, three-day, in-person experience hosted by McKinsey &#038; Company, dedicated to developing leadership skills among ambitious women across Europe. Scheduled for 15-17 April 2027 in France, this fully-funded event aims to connect participants with a network of inspiring women leaders and provide them with the tools to advance their personal and professional growth. Applications are due by 22 February 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/\">Submissions Open for Next Generation Women Leaders in Europe</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -211,14 +101,53 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/": {
     "title": "Call for Applications: Africa Climate Mobility Program",
     "snippet": "The Africa Climate Mobility Academy invites emerging African researchers to participate in a research training and mentoring programme exploring the relationship between climate change, human mobility and sustainable development. Jointly organised by the Climate Mobility African Research Network and the North African Migration Academic Network, with support from the International Organization for Migration (IOM), the... [Read More] The post Call for Applications: Africa Climate Mobility Program first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\" rel=\"nofollow\" title=\"Call for Applications: Africa Climate Mobility Program\"><img alt=\"Call for LOIs: MADIO Biodiversity Hotspot Large Grants Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/11/climate-change-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Africa Climate Mobility Academy invites emerging African researchers to participate in a research training and mentoring programme exploring the relationship between climate change, human mobility and sustainable development. Jointly organised by the Climate Mobility African Research Network and the North African Migration Academic Network, with support from the International Organization for Migration (IOM), the...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\">Call for Applications: Africa Climate Mobility Program</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 10,
+    "review_notified": true
+  },
+  "https://pozitciya.com.ua/227254-kompensatsiya-na-zhytlo-dlya-veteraniv-u-2026-rotsi-khto-otrymaye-dodatkove-finansuvannya.html": {
+    "title": "Компенсація на житло для ветеранів у 2026 році: хто отримає додаткове фінансування",
+    "snippet": "Про це 25 грудня повідомив прем'єр-міністр України Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для ветеранів з ...",
+    "attempts": 9,
+    "added": "2026-12-28",
+    "rss_html": "Про це 25 грудня повідомив прем'єр-міністр <b>України</b> Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для <b>ветеранів</b> з&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 4
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/": {
+    "title": "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda",
+    "snippet": "The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly... [Read More] The post Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda first appeared on fundsforNGOs .",
+    "attempts": 9,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\" rel=\"nofollow\" title=\"Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda\"><img alt=\"Refugee Leadership Alliance Grant Program 2024\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/02/refugee-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 9
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/": {
+    "title": "Apply Now: Virtual Media Workshop on Methane Reporting",
+    "snippet": "The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a... [Read More] The post Apply Now: Virtual Media Workshop on Methane Reporting first appeared on fundsforNGOs .",
+    "attempts": 9,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\" rel=\"nofollow\" title=\"Apply Now: Virtual Media Workshop on Methane Reporting\"><img alt=\"Apply for Environmental Grants Program in the United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/environment-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">Apply Now: Virtual Media Workshop on Methane Reporting</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
       "at": "2026-12-28",
       "url": null
@@ -228,36 +157,12 @@
     "source_attempts": 9,
     "review_notified": true
   },
-  "https://pozitciya.com.ua/227254-kompensatsiya-na-zhytlo-dlya-veteraniv-u-2026-rotsi-khto-otrymaye-dodatkove-finansuvannya.html": {
-    "title": "Компенсація на житло для ветеранів у 2026 році: хто отримає додаткове фінансування",
-    "snippet": "Про це 25 грудня повідомив прем'єр-міністр України Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для ветеранів з ...",
+  "https://www.opencallartist.com/o/9f76a81f-64c3-4b01-91e4-d8b0614a5879/tag-the-artists-gallery-artist-call-being-seen": {
+    "title": "TAG/The Artists Gallery | Artist Call: Being Seen - Call for Artists · Apply by Jan 10, 2027",
+    "snippet": "Open call Prizes include 1,000 euros and exhibition opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. Artists aged 14 to 35 submit ...",
     "attempts": 8,
     "added": "2026-12-28",
-    "rss_html": "Про це 25 грудня повідомив прем'єр-міністр <b>України</b> Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для <b>ветеранів</b> з&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 3
-  },
-  "https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/": {
-    "title": "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda",
-    "snippet": "The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly... [Read More] The post Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda first appeared on fundsforNGOs .",
-    "attempts": 8,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\" rel=\"nofollow\" title=\"Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda\"><img alt=\"Refugee Leadership Alliance Grant Program 2024\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/02/refugee-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 8
-  },
-  "https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/": {
-    "title": "Apply Now: Virtual Media Workshop on Methane Reporting",
-    "snippet": "The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a... [Read More] The post Apply Now: Virtual Media Workshop on Methane Reporting first appeared on fundsforNGOs .",
-    "attempts": 8,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\" rel=\"nofollow\" title=\"Apply Now: Virtual Media Workshop on Methane Reporting\"><img alt=\"Apply for Environmental Grants Program in the United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/environment-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">Apply Now: Virtual Media Workshop on Methane Reporting</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "rss_html": "<b>Open call</b> Prizes include 1,000 euros and <b>exhibition</b> opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. <b>Artists</b> aged 14 to 35 submit&nbsp;...",
     "search": {
       "at": "2026-12-28",
       "url": null
@@ -267,25 +172,10 @@
     "source_attempts": 8,
     "review_notified": true
   },
-  "https://www.opencallartist.com/o/9f76a81f-64c3-4b01-91e4-d8b0614a5879/tag-the-artists-gallery-artist-call-being-seen": {
-    "title": "TAG/The Artists Gallery | Artist Call: Being Seen - Call for Artists · Apply by Jan 10, 2027",
-    "snippet": "Open call Prizes include 1,000 euros and exhibition opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. Artists aged 14 to 35 submit ...",
-    "attempts": 7,
-    "added": "2026-12-28",
-    "rss_html": "<b>Open call</b> Prizes include 1,000 euros and <b>exhibition</b> opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. <b>Artists</b> aged 14 to 35 submit&nbsp;...",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 7,
-    "review_notified": true
-  },
   "https://www.xhbt.org/open-calls/gallery-mumo-open-call-future-artist-with-mumo": {
     "title": "Gallery MUMO 2027 Artist Open Call : Exhibitions to 2029 | XHBT®",
     "snippet": "Gallery MUMO Open Call : FUTURE ARTIST WITH MUMO. Gallery MUMO invites artists to apply for its 2027 to 2029 exhibition program, across painting and ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "Gallery MUMO <b>Open Call</b>: FUTURE ARTIST WITH MUMO. Gallery MUMO invites <b>artists</b> to apply for its 2027 to 2029 <b>exhibition</b> program, across painting and&nbsp;...",
     "search": {
@@ -294,55 +184,55 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www.northwalesevents.com/event/whats-your-wales-open-call-photography-exhibition-at-oriel-colwyn/": {
     "title": "What's Your Wales? Open Call Photography Exhibition at Oriel Colwyn",
     "snippet": "Runs Saturday 12 December 2026 to Sunday 31 January 2027 at Oriel Colwyn, Colwyn Bay. A new open call photography exhibition at Oriel Colwyn ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "Runs Saturday 12 December 2026 to Sunday 31 January 2027 at Oriel Colwyn, Colwyn Bay. A new <b>open call</b> photography <b>exhibition</b> at Oriel Colwyn&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://loeildelaphotographie.com/en/best-of-september-2026-martin-parr-foundation-dark-tales-british-documentary-photography-and-the-gothic/": {
     "title": "Best of September 2026 : Martin Parr Foundation : Dark Tales - The Eye of Photography",
     "snippet": "Some artists in the exhibition firmly work within this tradition ... Open Call : The La Cense Endowment Fund, established in 2018 by William ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "Some <b>artists</b> in the <b>exhibition</b> firmly work within this tradition ... <b>Open Call</b>: The La Cense Endowment Fund, established in 2018 by William&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://madisonreporter.com/university-of-wisconsin-system-gets-249-699-federal-nuclear-energy-research-grant": {
     "title": "University of Wisconsin System gets $249,699 federal nuclear energy research grant",
     "snippet": "University of Wisconsin System gets $249,699 federal nuclear energy research grant . University of Wisconsin System, based in Madison, received a ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "University of Wisconsin System gets $249,699 federal nuclear energy <b>research grant</b>. University of Wisconsin System, based in Madison, received a&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://loeildelaphotographie.com/en/fondation-henri-cartier-bresson-martine-franck-images-presse-et-luttes-feministes/": {
     "title": "Fondation Henri Cartier-Bresson : Martine Franck : Images, presse et luttes féministes",
     "snippet": "Curator · The exhibition · Martine Franck (1938–2012) · Angèle Ferrere · The Martine Franck Curatorial Research Grant · Publication · Martine Franck : ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "Curator &middot; The exhibition &middot; Martine Franck (1938–2012) &middot; Angèle Ferrere &middot; The Martine Franck Curatorial <b>Research Grant</b> &middot; Publication &middot; Martine Franck :&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www.instagram.com/reel/DhdmisSNHpl/": {
     "title": "TIMESTAMP × RISE ART OPEN CALL I APPLICATIONS EXTENDED to JANUARY 15, 2027 ...",
     "snippet": "Time is running out to apply for the Rise Art × Timestamp collaborative open call , inviting artists based in New England and New York to bring their ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-28",
     "rss_html": "Time is running out to apply for the Rise Art × Timestamp collaborative <b>open call</b>, inviting <b>artists</b> based in New England and New York to bring their&nbsp;...",
     "search": {
@@ -351,43 +241,43 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www.wvnews.com/mountainstatesman/news/2024-01-17-sm-bethany-hornbeck": {
     "title": "Hornbeck elected chair of governing board — The Mountain Statesman - WV News",
     "snippet": "In October, Apis Creative secured a National Institutes of Health Small Business Innovative Research grant of $259,610 to develop a digital ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-28",
     "rss_html": "In October, Apis Creative secured a National Institutes of Health Small Business Innovative <b>Research grant</b> of $259,610 to develop a digital&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://gorod.dp.ua/news/267889": {
     "title": "У Дніпрі провели форум, присвячений працевлаштуванню ветеранів",
     "snippet": "Допомога тим, хто повертається з фронту до мирного життя, - вкрай актуальне питання для сучасної України . Адже не кожен з захисників країни в ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Допомога тим, хто повертається з фронту до мирного життя, - вкрай актуальне питання для сучасної <b>України</b>. Адже не кожен з захисників країни в&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://kg.ua/news/kremenchuk-ta-regioni/773-nevpiznani-tila-zagiblih-ta-412-mln-grn-potrebi-na-zhitlo-dlya": {
     "title": "773 невпізнані тіла загиблих та 412 млн грн потреби на житло для ветеранів : цифри ...",
     "snippet": "Станом на 21 грудня 2026 року статус ветеранів війни та членів сімей загиблих Захисників і Захисниць України на Полтавщині встановлено 80 330 ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Станом на 21 грудня 2026 року статус <b>ветеранів</b> війни та членів сімей загиблих Захисників і Захисниць <b>України</b> на Полтавщині встановлено 80 330&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.instagram.com/p/DhfOFjxMQ_N/": {
     "title": "Станом на 21 грудня 2026 року статус ветеранів війни та членів сімей загиблих ... - Instagram",
     "snippet": "Підтримка Захисників і Захисниць України , ветеранів та родин полеглих ... Програма підтримки ветеранів війни та родин загиблих на 2027–2031 роки",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Підтримка Захисників і Захисниць <b>України</b>, <b>ветеранів</b> та родин полеглих ... <b>Програма</b> підтримки <b>ветеранів</b> війни та родин загиблих на 2027–2031 роки",
     "search": {
@@ -396,22 +286,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://loda.gov.ua/news/186956": {
     "title": "Львівщина отримає додатково понад 84 млн грн на придбання житла для ветеранів та ...",
     "snippet": "24 грудня Кабінет Міністрів України ухвалив рішення про спрямування майже 965 млн грн на виплату житлових компенсацій ще 370 ветеранам з ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "24 грудня Кабінет Міністрів <b>України</b> ухвалив рішення про спрямування майже 965 млн грн на виплату житлових компенсацій ще 370 <b>ветеранам</b> з&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.instagram.com/p/DhfMyL9NRMT/": {
     "title": "CHRIST I AM KAMAU INVISIBLE MY WORD VISIBLE JESUS YAHWEH on Instagram",
     "snippet": "Photo by Bible Based National Youth Fellowship on December 17, 2026. May be a.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Photo by Bible Based National <b>Youth Fellowship</b> on December 17, 2026. May be a.",
     "search": {
@@ -420,12 +310,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.youtube.com/watch?v=W448AV6p7MA": {
     "title": "#bmw #operskie # гранта #mersedes #тюнинг #lada #priora #bpan #тонировка - YouTube",
     "snippet": "Go to channel TactiScope · For the First Time Ever, a Ukrainian F-16 Shot Down Putin's Best Fighter — Here's How. TactiScope. New. 142K views.",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-28",
     "rss_html": "Go to channel TactiScope &middot; For the First Time Ever, a Ukrainian F-16 Shot Down Putin's Best Fighter — Here's How. TactiScope. New. 142K views.",
     "search": {
@@ -434,12 +324,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/": {
     "title": "AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding",
     "snippet": "Understanding the Landscape of AI Funding for Nonprofits The integration of Artificial Intelligence (AI) into the social sector is no longer a futuristic concept but a present-day reality, offering unprecedented opportunities for NGOs to enhance their impact. However, navigating the landscape of AI grants can seem daunting for beginners. This guide aims to demystify the... [Read More] The post AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding first appeared on fundsforNGOs .",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\" rel=\"nofollow\" title=\"AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding\"><img alt=\"Photo AI grants for NGOs funding guide\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-75-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of AI Funding for Nonprofits The integration of Artificial Intelligence (AI) into the social sector is no longer a futuristic concept but a present-day reality, offering unprecedented opportunities for NGOs to enhance their impact. However, navigating the landscape of AI grants can seem daunting for beginners. This guide aims to demystify the...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\">AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -448,12 +338,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/": {
     "title": "International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide",
     "snippet": "Understanding the Landscape of International Climate Grants for NGOs Navigating the world of international climate finance can feel daunting for non-governmental organizations (NGOs) venturing into grant applications. For 2027, the landscape is characterized by a growing emphasis on tangible impact, community-driven solutions, and resilience-building. This guide aims to demystify the process, providing a clear roadmap... [Read More] The post International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide first appeared on fundsforNGOs .",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\" rel=\"nofollow\" title=\"International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide\"><img alt=\"Photo International Climate Grants NGOs 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-76-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of International Climate Grants for NGOs Navigating the world of international climate finance can feel daunting for non-governmental organizations (NGOs) venturing into grant applications. For 2027, the landscape is characterized by a growing emphasis on tangible impact, community-driven solutions, and resilience-building. This guide aims to demystify the process, providing a clear roadmap...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\">International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -462,12 +352,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/": {
     "title": "Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide",
     "snippet": "Navigating the Humanitarian Funding Landscape in 2027: A Beginner’s Compass The global humanitarian landscape in 2027 presents both significant needs and evolving funding streams for non-governmental organizations (NGOs). As the international community grapples with persistent crises and emerging challenges, understanding the nuances of humanitarian finance is paramount for effective program delivery. For beginners entering this... [Read More] The post Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide first appeared on fundsforNGOs .",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\" rel=\"nofollow\" title=\"Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide\"><img alt=\"Photo Humanitarian NGO funding 2027 guide\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-77-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Humanitarian Funding Landscape in 2027: A Beginner&#8217;s Compass The global humanitarian landscape in 2027 presents both significant needs and evolving funding streams for non-governmental organizations (NGOs). As the international community grapples with persistent crises and emerging challenges, understanding the nuances of humanitarian finance is paramount for effective program delivery. For beginners entering this...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\">Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -476,12 +366,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/": {
     "title": "How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience",
     "snippet": "Navigating the Shifting Sands: A Beginner’s Guide to NGO Financial Resilience in 2027 The landscape of non-profit funding is in constant flux, and 2027 presents a particularly nuanced challenge for non-governmental organizations (NGOs) worldwide. As international aid budgets face reductions and donor priorities evolve, many organizations, especially those at the grassroots level, are experiencing increased... [Read More] The post How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience first appeared on fundsforNGOs .",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "<p>Navigating the Shifting Sands: A Beginner&#8217;s Guide to NGO Financial Resilience in 2027 The landscape of non-profit funding is in constant flux, and 2027 presents a particularly nuanced challenge for non-governmental organizations (NGOs) worldwide. As international aid budgets face reductions and donor priorities evolve, many organizations, especially those at the grassroots level, are experiencing increased...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/\">How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -490,32 +380,32 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://dyvys.info/2026/12/28/veteranam-zi-lvivshhyny-vydilyat-ponad-80-miljoniv-gryven-na-zhytlo/": {
     "title": "Ветеранам зі Львівщини виділять понад 80 мільйонів гривень на житло - Дивись.info",
     "snippet": "... ветеранів та 163 родин полеглих воїнів. Також житло для захисників працює обласна програма . За нею придбали 18 квартир у 2026-му, а в наступному ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "... <b>ветеранів</b> та 163 родин полеглих воїнів. Також житло для захисників працює обласна <b>програма</b>. За нею придбали 18 квартир у 2026-му, а в наступному&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://hsc.gov.ua/2026/12/28/robota-dlya-veteraniv-ta-veteranok-pidsumki-2026-roku/": {
     "title": "Робота для ветеранів та ветеранок: підсумки 2026 року | Головний сервісний центр ...",
     "snippet": "Загалом сьогодні в нашій команді по всій Україні працює 202 ветерани . ... програма для всіх ветеранів , яка передбачає: професійну підготовку та ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "Загалом сьогодні в нашій команді по всій <b>Україні</b> працює 202 <b>ветерани</b>. ... <b>програма</b> для всіх <b>ветеранів</b>, яка передбачає: професійну підготовку та&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.youtube.com/playlist?list=PLPn_Vm04ZACc": {
     "title": "YOUTH FELLOWSHIP LINE UP - YouTube",
     "snippet": "YOUTH FELLOWSHIP LINE UP · That's What We Came Here For · I Give You Glory (Live) · Liyab (feat. Paolo Sisi) · Umaapaw na Kagalakan · Times of Refreshing ( ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<b>YOUTH FELLOWSHIP</b> LINE UP &middot; That's What We Came Here For &middot; I Give You Glory (Live) &middot; Liyab (feat. Paolo Sisi) &middot; Umaapaw na Kagalakan &middot; Times of Refreshing (&nbsp;...",
     "search": {
@@ -524,12 +414,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-supporting-children-affected-by-conflict-a-complete-beginners-guide/": {
     "title": "Grants for NGOs Supporting Children Affected by Conflict: A Complete Beginner’s Guide",
     "snippet": "Navigating the Landscape: Understanding Grant Opportunities for Children in Crisis For non-governmental organizations (NGOs) dedicated to protecting and supporting children impacted by conflict and humanitarian crises, securing adequate funding is paramount. This guide is designed for beginners, offering a clear roadmap to understanding and accessing the vital grants that fuel this critical work. We will... [Read More] The post Grants for NGOs Supporting Children Affected by Conflict: A Complete Beginner’s Guide first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-supporting-children-affected-by-conflict-a-complete-beginners-guide/\" rel=\"nofollow\" title=\"Grants for NGOs Supporting Children Affected by Conflict: A Complete Beginner’s Guide\"><img alt=\"Photo NGO grants children conflict support guide\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-82-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Landscape: Understanding Grant Opportunities for Children in Crisis For non-governmental organizations (NGOs) dedicated to protecting and supporting children impacted by conflict and humanitarian crises, securing adequate funding is paramount. This guide is designed for beginners, offering a clear roadmap to understanding and accessing the vital grants that fuel this critical work. We will...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-supporting-children-affected-by-conflict-a-complete-beginners-guide/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-supporting-children-affected-by-conflict-a-complete-beginners-guide/\">Grants for NGOs Supporting Children Affected by Conflict: A Complete Beginner’s Guide</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -538,22 +428,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://atomgrants.com/grant/ase-foundation-echo-report-recommendations-severe-valvular-heart-disease": {
     "title": "Impact of Echo Report Recommendations for Severe Valvular Heart Disease Research Grant",
     "snippet": "Impact of Echo Report Recommendations for Severe Valvular Heart Disease Research Grant supports ASE members studying how echocardiography report…",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "Impact of Echo Report Recommendations for Severe Valvular Heart Disease <b>Research Grant</b> supports ASE members studying how echocardiography report…",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-in-south-asia-international-grants-regional-challenges-and-ngo-fundraising-strategies/": {
     "title": "Funding for Children Affected by Conflict in South Asia: International Grants, Regional Challenges and NGO Fundraising Strategies",
     "snippet": "Navigating the Funding Landscape for Children in South Asian Crises The impact of conflict, displacement, and humanitarian emergencies on children in South Asia is profound and persistent. These vulnerable populations require sustained and flexible funding to access essential services, including child protection, education, psychosocial support, healthcare, and rehabilitation. For Non-Governmental Organizations (NGOs) working on the... [Read More] The post Funding for Children Affected by Conflict in South Asia: International Grants, Regional Challenges and NGO Fundraising Strategies first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-in-south-asia-international-grants-regional-challenges-and-ngo-fundraising-strategies/\" rel=\"nofollow\" title=\"Funding for Children Affected by Conflict in South Asia: International Grants, Regional Challenges and NGO Fundraising Strategies\"><img alt=\"Photo South Asia conflict children funding grants NGOs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"201\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-83-300x201.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Children in South Asian Crises The impact of conflict, displacement, and humanitarian emergencies on children in South Asia is profound and persistent. These vulnerable populations require sustained and flexible funding to access essential services, including child protection, education, psychosocial support, healthcare, and rehabilitation. For Non-Governmental Organizations (NGOs) working on the...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-in-south-asia-international-grants-regional-challenges-and-ngo-fundraising-strategies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-in-south-asia-international-grants-regional-challenges-and-ngo-fundraising-strategies/\">Funding for Children Affected by Conflict in South Asia: International Grants, Regional Challenges and NGO Fundraising Strategies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -562,12 +452,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies/": {
     "title": "International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies",
     "snippet": "Shifting Sands: Navigating International Funding for African Child Protection in Conflict Zones The plight of children in conflict-affected regions across Africa demands sustained and innovative humanitarian support. For Non-Governmental Organizations (NGOs) on the ground, understanding the evolving landscape of international donor priorities, identifying viable funding opportunities, and crafting compelling fundraising strategies are paramount. Current trends... [Read More] The post International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies/\" rel=\"nofollow\" title=\"International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies\"><img alt=\"Photo African NGOs child conflict grants funding strategies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"214\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-84-300x214.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Shifting Sands: Navigating International Funding for African Child Protection in Conflict Zones The plight of children in conflict-affected regions across Africa demands sustained and innovative humanitarian support. For Non-Governmental Organizations (NGOs) on the ground, understanding the evolving landscape of international donor priorities, identifying viable funding opportunities, and crafting compelling fundraising strategies are paramount. Current trends...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies/\">International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -576,12 +466,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-international-donors-and-foundations-supporting-children-in-conflict-affected-areas/": {
     "title": "30 International Donors and Foundations Supporting Children in Conflict-Affected Areas",
     "snippet": "Strategic Funding Avenues for Child Protection in Conflict Zones The devastating impact of armed conflict and humanitarian crises on children is a global imperative that requires sustained and strategic philanthropic support. Protecting vulnerable children, ensuring their access to education and psychosocial well-being, and safeguarding their rights amidst chaos are paramount. This article delves into the... [Read More] The post 30 International Donors and Foundations Supporting Children in Conflict-Affected Areas first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-international-donors-and-foundations-supporting-children-in-conflict-affected-areas/\" rel=\"nofollow\" title=\"30 International Donors and Foundations Supporting Children in Conflict-Affected Areas\"><img alt=\"Photo International donors supporting children conflict zones\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-85-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Strategic Funding Avenues for Child Protection in Conflict Zones The devastating impact of armed conflict and humanitarian crises on children is a global imperative that requires sustained and strategic philanthropic support. Protecting vulnerable children, ensuring their access to education and psychosocial well-being, and safeguarding their rights amidst chaos are paramount. This article delves into the...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-international-donors-and-foundations-supporting-children-in-conflict-affected-areas/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-international-donors-and-foundations-supporting-children-in-conflict-affected-areas/\">30 International Donors and Foundations Supporting Children in Conflict-Affected Areas</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -590,12 +480,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/understanding-the-global-funding-landscape-for-children-affected-by-armed-conflict/": {
     "title": "Understanding the Global Funding Landscape for Children Affected by Armed Conflict",
     "snippet": "The Precarious State of Funding for Children in Armed Conflict The global landscape of funding for children affected by armed conflict is characterized by immense need and a persistent, alarming deficit. While significant appeals are launched annually by major international bodies and foundations, the reality on the ground for millions of children remains one of... [Read More] The post Understanding the Global Funding Landscape for Children Affected by Armed Conflict first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/understanding-the-global-funding-landscape-for-children-affected-by-armed-conflict/\" rel=\"nofollow\" title=\"Understanding the Global Funding Landscape for Children Affected by Armed Conflict\"><img alt=\"Photo children armed conflict funding global map\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-87-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Precarious State of Funding for Children in Armed Conflict The global landscape of funding for children affected by armed conflict is characterized by immense need and a persistent, alarming deficit. While significant appeals are launched annually by major international bodies and foundations, the reality on the ground for millions of children remains one of...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/understanding-the-global-funding-landscape-for-children-affected-by-armed-conflict/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/understanding-the-global-funding-landscape-for-children-affected-by-armed-conflict/\">Understanding the Global Funding Landscape for Children Affected by Armed Conflict</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -604,12 +494,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children/": {
     "title": "How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children",
     "snippet": "Navigating the Funding Landscape for Refugee and Displaced Children in South Africa South Africa, a nation with a history of welcoming refugees and asylum seekers, faces the ongoing challenge of supporting vulnerable populations, particularly children affected by conflict and displacement. Non-governmental organizations (NGOs) on the ground play a critical role in providing essential services, from... [Read More] The post How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children/\" rel=\"nofollow\" title=\"How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children\"><img alt=\"Photo South African NGOs refugee funding support\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"236\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-88-300x236.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Refugee and Displaced Children in South Africa South Africa, a nation with a history of welcoming refugees and asylum seekers, faces the ongoing challenge of supporting vulnerable populations, particularly children affected by conflict and displacement. Non-governmental organizations (NGOs) on the ground play a critical role in providing essential services, from...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children/\">How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -618,12 +508,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.applykite.com/positions/phd-fellowship-in-materials-electrochemistry-for-batteries-and-green-nitrogen-reduction-5x26o4lvis": {
     "title": "PhD Fellowship in Materials Electrochemistry | Stavanger - ApplyKite",
     "snippet": "PhD Fellowship in Materials Electrochemistry for Batteries and Green Nitrogen Reduction University of Stavanger in Norway. Degree Level. PhD. Field ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<b>PhD Fellowship</b> in Materials Electrochemistry for Batteries and Green Nitrogen Reduction University of Stavanger in Norway. Degree Level. PhD. Field&nbsp;...",
     "search": {
@@ -632,12 +522,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-uganda-supporting-refugee-and-conflict-affected-children-funding-opportunities-for-education-protection-and-psychosocial-support/": {
     "title": "Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support",
     "snippet": "Navigating Funding Landscapes for Child Protection and Education in Uganda’s Humanitarian Response Uganda continues to host one of the largest refugee populations globally, alongside a significant number of internally displaced persons and communities affected by localized conflicts. For Non-Governmental Organizations (NGOs) working on the front lines, securing sustainable funding is paramount to delivering life-saving services... [Read More] The post Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-uganda-supporting-refugee-and-conflict-affected-children-funding-opportunities-for-education-protection-and-psychosocial-support/\" rel=\"nofollow\" title=\"Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support\"><img alt=\"Photo Uganda NGO grants refugee children support\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-89-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating Funding Landscapes for Child Protection and Education in Uganda&#8217;s Humanitarian Response Uganda continues to host one of the largest refugee populations globally, alongside a significant number of internally displaced persons and communities affected by localized conflicts. For Non-Governmental Organizations (NGOs) working on the front lines, securing sustainable funding is paramount to delivering life-saving services...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-uganda-supporting-refugee-and-conflict-affected-children-funding-opportunities-for-education-protection-and-psychosocial-support/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-uganda-supporting-refugee-and-conflict-affected-children-funding-opportunities-for-education-protection-and-psychosocial-support/\">Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -646,12 +536,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-child-protection-grant-readiness-checklist-everything-ngos-need-before-applying/": {
     "title": "The Child Protection Grant Readiness Checklist: Everything NGOs Need Before Applying",
     "snippet": "Foundational Requirements for Child Protection Grant Applications Securing funding for child protection initiatives requires meticulous preparation and a deep understanding of donor expectations. As NGOs increasingly tackle complex humanitarian crises affecting children, demonstrating readiness is paramount. This article delves into the essential elements that humanitarian organizations, particularly those focused on child protection, must have in... [Read More] The post The Child Protection Grant Readiness Checklist: Everything NGOs Need Before Applying first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-child-protection-grant-readiness-checklist-everything-ngos-need-before-applying/\" rel=\"nofollow\" title=\"The Child Protection Grant Readiness Checklist: Everything NGOs Need Before Applying\"><img alt=\"Photo Child Protection Grant Checklist NGOs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-90-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Foundational Requirements for Child Protection Grant Applications Securing funding for child protection initiatives requires meticulous preparation and a deep understanding of donor expectations. As NGOs increasingly tackle complex humanitarian crises affecting children, demonstrating readiness is paramount. This article delves into the essential elements that humanitarian organizations, particularly those focused on child protection, must have in...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-child-protection-grant-readiness-checklist-everything-ngos-need-before-applying/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-child-protection-grant-readiness-checklist-everything-ngos-need-before-applying/\">The Child Protection Grant Readiness Checklist: Everything NGOs Need Before Applying</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -660,22 +550,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.developmentaid.org/grants/view/1858374/apply-now-royal-belgian-dermatology-and-partners-nextgen-research-grant-belgium": {
     "title": "Apply Now: Royal Belgian Dermatology and Partners NextGen Research Grant (Belgium ...",
     "snippet": "Apply Now: Royal Belgian Dermatology and Partners NextGen Research Grant (Belgium)The Royal Belgian Dermatology & Partners NextGen Research Grant ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "Apply Now: Royal Belgian Dermatology and Partners NextGen <b>Research Grant</b> (Belgium)The Royal Belgian Dermatology &amp; Partners NextGen <b>Research Grant</b>&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-project-ideas-for-supporting-conflict-affected-children-that-could-attract-international-funding/": {
     "title": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding",
     "snippet": "Projecting Hope: 15 Innovative Ideas to Support Conflict-Affected Children and Secure International Funding Children caught in the crossfire of conflict and displacement face an immediate and profound threat to their well-being, development, and future. Their resilience is remarkable, but it is heavily dependent on the timely and effective support provided by humanitarian actors. For NGOs... [Read More] The post 15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-project-ideas-for-supporting-conflict-affected-children-that-could-attract-international-funding/\" rel=\"nofollow\" title=\"15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding\"><img alt=\"Photo conflict-affected-children-projects-international-funding\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-91-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Projecting Hope: 15 Innovative Ideas to Support Conflict-Affected Children and Secure International Funding Children caught in the crossfire of conflict and displacement face an immediate and profound threat to their well-being, development, and future. Their resilience is remarkable, but it is heavily dependent on the timely and effective support provided by humanitarian actors. For NGOs...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-project-ideas-for-supporting-conflict-affected-children-that-could-attract-international-funding/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-project-ideas-for-supporting-conflict-affected-children-that-could-attract-international-funding/\">15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -684,12 +574,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://x.com/Kiet_edu/status/2137504810803110127/photo/1": {
     "title": "KIET on X: \"₹22.20 Lakh DRDO Research Grant ! KIET congratulates Dr. Gaurav Dubey ...",
     "snippet": "22.20 Lakh DRDO Research Grant ! KIET congratulates Dr. Gaurav Dubey, Professor, CSE, on securing a ₹22.20 lakh research project sanctioned by ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "22.20 Lakh DRDO <b>Research Grant</b>! KIET congratulates Dr. Gaurav Dubey, Professor, CSE, on securing a ₹22.20 lakh research project sanctioned by&nbsp;...",
     "search": {
@@ -698,12 +588,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ngos-funding-cheat-sheet-for-children-affected-by-conflict-donors-eligibility-and-application-strategies/": {
     "title": "The NGO’s Funding Cheat Sheet for Children Affected by Conflict: Donors, Eligibility and Application Strategies",
     "snippet": "Understanding the Global Donor Landscape for Children in Crisis The landscape of international funding for children affected by conflict and humanitarian crises is dynamic, shaped by evolving global challenges and donor priorities. For Non-Governmental Organizations (NGOs) working on the front lines, navigating this complex terrain requires a strategic understanding of who is funding what, their... [Read More] The post The NGO’s Funding Cheat Sheet for Children Affected by Conflict: Donors, Eligibility and Application Strategies first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ngos-funding-cheat-sheet-for-children-affected-by-conflict-donors-eligibility-and-application-strategies/\" rel=\"nofollow\" title=\"The NGO’s Funding Cheat Sheet for Children Affected by Conflict: Donors, Eligibility and Application Strategies\"><img alt=\"Photo NGO funding children conflict donors eligibility application strategies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-92-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Global Donor Landscape for Children in Crisis The landscape of international funding for children affected by conflict and humanitarian crises is dynamic, shaped by evolving global challenges and donor priorities. For Non-Governmental Organizations (NGOs) working on the front lines, navigating this complex terrain requires a strategic understanding of who is funding what, their...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ngos-funding-cheat-sheet-for-children-affected-by-conflict-donors-eligibility-and-application-strategies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ngos-funding-cheat-sheet-for-children-affected-by-conflict-donors-eligibility-and-application-strategies/\">The NGO’s Funding Cheat Sheet for Children Affected by Conflict: Donors, Eligibility and Application Strategies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -712,22 +602,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://dekalbtimes.com/northern-illinois-university-gets-10-000-federal-nuclear-energy-research-grant": {
     "title": "Northern Illinois University gets $10000 federal nuclear energy research grant",
     "snippet": "Northern Illinois University gets $10,000 federal nuclear energy research grant . Northern Illinois University, based in Dekalb, received a $10,000 ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "Northern Illinois University gets $10,000 federal nuclear energy <b>research grant</b>. Northern Illinois University, based in Dekalb, received a $10,000&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-kenyan-ngos-supporting-refugee-and-conflict-affected-children-donors-and-grant-application-strategies/": {
     "title": "Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies",
     "snippet": "Key Funding Avenues for Child Protection and Education in Kenya International donors, UN agencies, and foundations are actively channeling resources towards supporting children affected by conflict and displacement in Kenya. For Non-Governmental Organizations (NGOs) operating within the country, understanding these funding streams and tailoring proposals to meet donor priorities is crucial for securing vital grants.... [Read More] The post Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-kenyan-ngos-supporting-refugee-and-conflict-affected-children-donors-and-grant-application-strategies/\" rel=\"nofollow\" title=\"Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies\"><img alt=\"Photo Kenyan NGOs refugee children funding grants\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-93-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Key Funding Avenues for Child Protection and Education in Kenya International donors, UN agencies, and foundations are actively channeling resources towards supporting children affected by conflict and displacement in Kenya. For Non-Governmental Organizations (NGOs) operating within the country, understanding these funding streams and tailoring proposals to meet donor priorities is crucial for securing vital grants....&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-kenyan-ngos-supporting-refugee-and-conflict-affected-children-donors-and-grant-application-strategies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-kenyan-ngos-supporting-refugee-and-conflict-affected-children-donors-and-grant-application-strategies/\">Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -736,22 +626,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.afterschoolafrica.com/124952/ucl-research-excellence-scholarship/": {
     "title": "University College London (UCL) Research Excellence Scholarship 2027/28 in the UK (Up ...",
     "snippet": "Social Sciences; Arts and Humanities. Type: Fully Funded Doctoral Scholarship (Home/Overseas Fees + Stipend + £1,200/yr Research Grant — ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "Social Sciences; Arts and Humanities. Type: Fully Funded Doctoral Scholarship (Home/Overseas Fees + Stipend + £1,200/yr <b>Research Grant</b> —&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grants-for-children-affected-by-armed-conflict-displacement-and-insecurity/": {
     "title": "How Nigerian NGOs Can Secure Grants for Children Affected by Armed Conflict, Displacement and Insecurity",
     "snippet": "Navigating the Funding Landscape for Child Protection in Nigeria Nigerian NGOs working to safeguard children affected by armed conflict, displacement, and insecurity face a complex but navigable funding landscape. Recent humanitarian needs assessments and donor priorities clearly indicate a demand for robust child protection programs, particularly in the Northeast and other conflict-affected regions. Understanding these... [Read More] The post How Nigerian NGOs Can Secure Grants for Children Affected by Armed Conflict, Displacement and Insecurity first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grants-for-children-affected-by-armed-conflict-displacement-and-insecurity/\" rel=\"nofollow\" title=\"How Nigerian NGOs Can Secure Grants for Children Affected by Armed Conflict, Displacement and Insecurity\"><img alt=\"Photo Nigerian NGOs grants children armed conflict displacement\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"199\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-94-300x199.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Child Protection in Nigeria Nigerian NGOs working to safeguard children affected by armed conflict, displacement, and insecurity face a complex but navigable funding landscape. Recent humanitarian needs assessments and donor priorities clearly indicate a demand for robust child protection programs, particularly in the Northeast and other conflict-affected regions. Understanding these...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grants-for-children-affected-by-armed-conflict-displacement-and-insecurity/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grants-for-children-affected-by-armed-conflict-displacement-and-insecurity/\">How Nigerian NGOs Can Secure Grants for Children Affected by Armed Conflict, Displacement and Insecurity</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -760,12 +650,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-fundraising-strategies-to-help-ngos-survive-international-aid-cuts-in-2027/": {
     "title": "15 Fundraising Strategies to Help NGOs Survive International Aid Cuts in 2027",
     "snippet": "Navigating the Shifting Sands: 15 Fundraising Strategies for NGOs Facing International Aid Cuts in 2027 The landscape of international aid is undergoing a significant recalibration, with projected reductions in government and institutional funding creating a palpable sense of urgency for non-governmental organizations worldwide. As we look towards 2027, the imperative for financial sustainability and adaptive... [Read More] The post 15 Fundraising Strategies to Help NGOs Survive International Aid Cuts in 2027 first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-fundraising-strategies-to-help-ngos-survive-international-aid-cuts-in-2027/\" rel=\"nofollow\" title=\"15 Fundraising Strategies to Help NGOs Survive International Aid Cuts in 2027\"><img alt=\"Photo NGO fundraising strategies 2027 aid cuts\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-95-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Shifting Sands: 15 Fundraising Strategies for NGOs Facing International Aid Cuts in 2027 The landscape of international aid is undergoing a significant recalibration, with projected reductions in government and institutional funding creating a palpable sense of urgency for non-governmental organizations worldwide. As we look towards 2027, the imperative for financial sustainability and adaptive...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-fundraising-strategies-to-help-ngos-survive-international-aid-cuts-in-2027/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-fundraising-strategies-to-help-ngos-survive-international-aid-cuts-in-2027/\">15 Fundraising Strategies to Help NGOs Survive International Aid Cuts in 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -774,12 +664,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-compelling-grant-proposal-for-supporting-children-in-conflict-affected-communities/": {
     "title": "How to Write a Compelling Grant Proposal for Supporting Children in Conflict-Affected Communities",
     "snippet": "Understanding the Landscape: Donor Priorities for Children in Conflict Supporting children in conflict-affected communities requires a deep understanding of the current humanitarian landscape, including the priorities of major international donors and UN agencies. As of late 2026, the scale of need remains immense, with UNICEF’s 2026 Humanitarian Action for Children appeal highlighting the critical requirement... [Read More] The post How to Write a Compelling Grant Proposal for Supporting Children in Conflict-Affected Communities first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-compelling-grant-proposal-for-supporting-children-in-conflict-affected-communities/\" rel=\"nofollow\" title=\"How to Write a Compelling Grant Proposal for Supporting Children in Conflict-Affected Communities\"><img alt=\"Photo grant proposal writing children conflict zones\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-96-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape: Donor Priorities for Children in Conflict Supporting children in conflict-affected communities requires a deep understanding of the current humanitarian landscape, including the priorities of major international donors and UN agencies. As of late 2026, the scale of need remains immense, with UNICEF&#8217;s 2026 Humanitarian Action for Children appeal highlighting the critical requirement...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-compelling-grant-proposal-for-supporting-children-in-conflict-affected-communities/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-compelling-grant-proposal-for-supporting-children-in-conflict-affected-communities/\">How to Write a Compelling Grant Proposal for Supporting Children in Conflict-Affected Communities</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -788,12 +678,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-india-supporting-conflict-affected-children-international-donors-csr-funding-and-child-protection-strategies/": {
     "title": "Grants for NGOs in India Supporting Conflict-Affected Children: International Donors, CSR Funding and Child Protection Strategies",
     "snippet": "Navigating the Funding Landscape for Child Protection in India The ongoing challenges faced by children in India, particularly those affected by conflict and displacement, necessitate robust and sustained support. Non-governmental organizations (NGOs) are at the forefront of delivering critical services, from immediate relief to long-term rehabilitation. Securing adequate funding is paramount to their success. This... [Read More] The post Grants for NGOs in India Supporting Conflict-Affected Children: International Donors, CSR Funding and Child Protection Strategies first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-india-supporting-conflict-affected-children-international-donors-csr-funding-and-child-protection-strategies/\" rel=\"nofollow\" title=\"Grants for NGOs in India Supporting Conflict-Affected Children: International Donors, CSR Funding and Child Protection Strategies\"><img alt=\"Photo NGO grants India conflict-affected children funding\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-97-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Child Protection in India The ongoing challenges faced by children in India, particularly those affected by conflict and displacement, necessitate robust and sustained support. Non-governmental organizations (NGOs) are at the forefront of delivering critical services, from immediate relief to long-term rehabilitation. Securing adequate funding is paramount to their success. This...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-india-supporting-conflict-affected-children-international-donors-csr-funding-and-child-protection-strategies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-india-supporting-conflict-affected-children-international-donors-csr-funding-and-child-protection-strategies/\">Grants for NGOs in India Supporting Conflict-Affected Children: International Donors, CSR Funding and Child Protection Strategies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -802,12 +692,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-20-frequently-asked-questions-answered/": {
     "title": "Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered",
     "snippet": "Understanding the Landscape of Funding for Children Affected by Conflict The realities of conflict profoundly impact the lives of children, disrupting their safety, education, health, and overall well-being. Humanitarian organizations tirelessly work to provide essential services and protection to these vulnerable populations. However, the effectiveness of these interventions is intrinsically linked to the availability of... [Read More] The post Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-20-frequently-asked-questions-answered/\" rel=\"nofollow\" title=\"Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered\"><img alt=\"Photo children conflict funding FAQs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"201\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-99-300x201.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of Funding for Children Affected by Conflict The realities of conflict profoundly impact the lives of children, disrupting their safety, education, health, and overall well-being. Humanitarian organizations tirelessly work to provide essential services and protection to these vulnerable populations. However, the effectiveness of these interventions is intrinsically linked to the availability of...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-20-frequently-asked-questions-answered/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-20-frequently-asked-questions-answered/\">Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -816,12 +706,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-secured-funding-to-support-children-in-conflict-zones-real-world-case-studies-and-lessons/": {
     "title": "How NGOs Secured Funding to Support Children in Conflict Zones: Real-World Case Studies and Lessons",
     "snippet": "Leveraging Strategic Partnerships and Flexible Funding for Child Protection in Conflict Children in conflict zones face an escalating array of threats, from direct violence and displacement to the erosion of essential services like education, healthcare, and psychosocial support. For Non-Governmental Organizations (NGOs) striving to protect these vulnerable populations, securing consistent and adequate funding remains a... [Read More] The post How NGOs Secured Funding to Support Children in Conflict Zones: Real-World Case Studies and Lessons first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-secured-funding-to-support-children-in-conflict-zones-real-world-case-studies-and-lessons/\" rel=\"nofollow\" title=\"How NGOs Secured Funding to Support Children in Conflict Zones: Real-World Case Studies and Lessons\"><img alt=\"Photo NGO funding children conflict zones case studies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-100-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Leveraging Strategic Partnerships and Flexible Funding for Child Protection in Conflict Children in conflict zones face an escalating array of threats, from direct violence and displacement to the erosion of essential services like education, healthcare, and psychosocial support. For Non-Governmental Organizations (NGOs) striving to protect these vulnerable populations, securing consistent and adequate funding remains a...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-secured-funding-to-support-children-in-conflict-zones-real-world-case-studies-and-lessons/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-secured-funding-to-support-children-in-conflict-zones-real-world-case-studies-and-lessons/\">How NGOs Secured Funding to Support Children in Conflict Zones: Real-World Case Studies and Lessons</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -830,12 +720,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-international-grants-to-support-displaced-refugee-and-conflict-affected-children/": {
     "title": "How Grassroots NGOs Can Access International Grants to Support Displaced, Refugee and Conflict-Affected Children",
     "snippet": "Navigating the Landscape of International Funding for Children in Crisis The plight of children caught in conflict, displacement, and humanitarian crises is a global challenge demanding urgent and sustained support. For grassroots non-governmental organizations (NGOs) working directly on the frontlines, accessing the necessary international funding can feel like an insurmountable hurdle. Yet, with strategic research,... [Read More] The post How Grassroots NGOs Can Access International Grants to Support Displaced, Refugee and Conflict-Affected Children first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-international-grants-to-support-displaced-refugee-and-conflict-affected-children/\" rel=\"nofollow\" title=\"How Grassroots NGOs Can Access International Grants to Support Displaced, Refugee and Conflict-Affected Children\"><img alt=\"Photo grassroots NGOs international grants displaced refugee children\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-101-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Landscape of International Funding for Children in Crisis The plight of children caught in conflict, displacement, and humanitarian crises is a global challenge demanding urgent and sustained support. For grassroots non-governmental organizations (NGOs) working directly on the frontlines, accessing the necessary international funding can feel like an insurmountable hurdle. Yet, with strategic research,...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-international-grants-to-support-displaced-refugee-and-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-international-grants-to-support-displaced-refugee-and-conflict-affected-children/\">How Grassroots NGOs Can Access International Grants to Support Displaced, Refugee and Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -844,12 +734,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-emergency-relief-how-ngos-can-secure-funding-for-education-mental-health-and-rehabilitation-of-conflict-affected-children/": {
     "title": "Beyond Emergency Relief: How NGOs Can Secure Funding for Education, Mental Health and Rehabilitation of Conflict-Affected Children",
     "snippet": "Navigating the Funding Landscape for Children Affected by Conflict The immediate aftermath of conflict and displacement often sees a surge of funding for emergency relief. However, as the dust settles, a more complex and sustained challenge emerges: how to secure long-term funding for the critical, yet often under-resourced, areas of education, mental health, and rehabilitation... [Read More] The post Beyond Emergency Relief: How NGOs Can Secure Funding for Education, Mental Health and Rehabilitation of Conflict-Affected Children first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-emergency-relief-how-ngos-can-secure-funding-for-education-mental-health-and-rehabilitation-of-conflict-affected-children/\" rel=\"nofollow\" title=\"Beyond Emergency Relief: How NGOs Can Secure Funding for Education, Mental Health and Rehabilitation of Conflict-Affected Children\"><img alt=\"Photo NGO funding education mental health conflict children\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-102-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Children Affected by Conflict The immediate aftermath of conflict and displacement often sees a surge of funding for emergency relief. However, as the dust settles, a more complex and sustained challenge emerges: how to secure long-term funding for the critical, yet often under-resourced, areas of education, mental health, and rehabilitation...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-emergency-relief-how-ngos-can-secure-funding-for-education-mental-health-and-rehabilitation-of-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-emergency-relief-how-ngos-can-secure-funding-for-education-mental-health-and-rehabilitation-of-conflict-affected-children/\">Beyond Emergency Relief: How NGOs Can Secure Funding for Education, Mental Health and Rehabilitation of Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -858,12 +748,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-emerging-donor-priorities-for-supporting-conflict-affected-children/": {
     "title": "10 Emerging Donor Priorities for Supporting Conflict-Affected Children",
     "snippet": "Flexible, Multi-Year Funding: A Call for Sustained Support The landscape of humanitarian aid for children affected by conflict is undergoing a crucial shift, with a growing recognition of the need for sustained, predictable funding. In 2027, UNICEF’s appeal launch underscored this urgency, calling on donors to protect investments in essential children’s services even amidst tightening... [Read More] The post 10 Emerging Donor Priorities for Supporting Conflict-Affected Children first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-emerging-donor-priorities-for-supporting-conflict-affected-children/\" rel=\"nofollow\" title=\"10 Emerging Donor Priorities for Supporting Conflict-Affected Children\"><img alt=\"Photo conflict-affected children aid priorities\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"238\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-103-300x238.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Flexible, Multi-Year Funding: A Call for Sustained Support The landscape of humanitarian aid for children affected by conflict is undergoing a crucial shift, with a growing recognition of the need for sustained, predictable funding. In 2027, UNICEF’s appeal launch underscored this urgency, calling on donors to protect investments in essential children&#8217;s services even amidst tightening...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-emerging-donor-priorities-for-supporting-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-emerging-donor-priorities-for-supporting-conflict-affected-children/\">10 Emerging Donor Priorities for Supporting Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -872,12 +762,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-access-un-funding-for-child-protection-education-in-emergencies-and-humanitarian-assistance/": {
     "title": "How NGOs Can Access UN Funding for Child Protection, Education in Emergencies and Humanitarian Assistance",
     "snippet": "Navigating UN Funding Streams for Child Protection and Education in Emergencies Non-governmental organizations (NGOs) play a pivotal role in delivering life-saving assistance and specialized support to children affected by conflict, displacement, and broader humanitarian crises. A significant portion of this vital work is made possible through partnerships with United Nations (UN) agencies. Understanding the pathways... [Read More] The post How NGOs Can Access UN Funding for Child Protection, Education in Emergencies and Humanitarian Assistance first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-access-un-funding-for-child-protection-education-in-emergencies-and-humanitarian-assistance/\" rel=\"nofollow\" title=\"How NGOs Can Access UN Funding for Child Protection, Education in Emergencies and Humanitarian Assistance\"><img alt=\"Photo NGO UN funding child protection education emergencies humanitarian assistance\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"181\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-104-300x181.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating UN Funding Streams for Child Protection and Education in Emergencies Non-governmental organizations (NGOs) play a pivotal role in delivering life-saving assistance and specialized support to children affected by conflict, displacement, and broader humanitarian crises. A significant portion of this vital work is made possible through partnerships with United Nations (UN) agencies. Understanding the pathways...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-access-un-funding-for-child-protection-education-in-emergencies-and-humanitarian-assistance/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-access-un-funding-for-child-protection-education-in-emergencies-and-humanitarian-assistance/\">How NGOs Can Access UN Funding for Child Protection, Education in Emergencies and Humanitarian Assistance</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -886,12 +776,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/cat/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/": {
     "title": "How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children",
     "snippet": "Anchoring Your Fundraising Strategy in Humanitarian Realities Developing a robust 12-month fundraising strategy for programmes supporting conflict-affected children requires a deep understanding of the current humanitarian landscape. As of late 2026, the operational environment is characterized by unprecedented needs driven by protracted conflicts, escalating climate shocks, and recurring disease outbreaks. These complex challenges are unfortunately... [Read More] The post How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<p>Anchoring Your Fundraising Strategy in Humanitarian Realities Developing a robust 12-month fundraising strategy for programmes supporting conflict-affected children requires a deep understanding of the current humanitarian landscape. As of late 2026, the operational environment is characterized by unprecedented needs driven by protracted conflicts, escalating climate shocks, and recurring disease outbreaks. These complex challenges are unfortunately...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/\">How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -900,14 +790,98 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-common-mistakes-ngos-make-when-applying-for-child-protection-and-humanitarian-grants/": {
     "title": "10 Common Mistakes NGOs Make When Applying for Child Protection and Humanitarian Grants",
     "snippet": "The Pitfalls of Grant Seeking: Navigating Common Application Errors in Child Protection and Humanitarian Aid Securing funding for critical child protection and humanitarian initiatives is a perennial challenge for non-governmental organizations (NGOs). While dedication and impactful programming are foundational, the grant application process itself presents a complex maze where even minor missteps can lead to... [Read More] The post 10 Common Mistakes NGOs Make When Applying for Child Protection and Humanitarian Grants first appeared on fundsforNGOs .",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-common-mistakes-ngos-make-when-applying-for-child-protection-and-humanitarian-grants/\" rel=\"nofollow\" title=\"10 Common Mistakes NGOs Make When Applying for Child Protection and Humanitarian Grants\"><img alt=\"Photo NGO child protection humanitarian grant mistakes\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"186\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-106-300x186.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Pitfalls of Grant Seeking: Navigating Common Application Errors in Child Protection and Humanitarian Aid Securing funding for critical child protection and humanitarian initiatives is a perennial challenge for non-governmental organizations (NGOs). While dedication and impactful programming are foundational, the grant application process itself presents a complex maze where even minor missteps can lead to...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-common-mistakes-ngos-make-when-applying-for-child-protection-and-humanitarian-grants/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-common-mistakes-ngos-make-when-applying-for-child-protection-and-humanitarian-grants/\">10 Common Mistakes NGOs Make When Applying for Child Protection and Humanitarian Grants</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/": {
+    "title": "How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children",
+    "snippet": "Anchoring Your Fundraising Strategy in Humanitarian Realities Developing a robust 12-month fundraising strategy for programmes supporting conflict-affected children requires a deep understanding of the current humanitarian landscape. As of late 2026, the operational environment is characterized by unprecedented needs driven by protracted conflicts, escalating climate shocks, and recurring disease outbreaks. These complex challenges are unfortunately... [Read More] The post How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/\" rel=\"nofollow\" title=\"How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children\"><img alt=\"Photo 12-month fundraising strategy conflict-affected children programs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-105-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Anchoring Your Fundraising Strategy in Humanitarian Realities Developing a robust 12-month fundraising strategy for programmes supporting conflict-affected children requires a deep understanding of the current humanitarian landscape. As of late 2026, the operational environment is characterized by unprecedented needs driven by protracted conflicts, escalating climate shocks, and recurring disease outbreaks. These complex challenges are unfortunately...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-develop-a-12-month-fundraising-strategy-for-programmes-supporting-conflict-affected-children/\">How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-every-ngo-should-start-exploring-ai-funding-opportunities/": {
+    "title": "Why Every NGO Should Start Exploring AI Funding Opportunities",
+    "snippet": "The Imperative for NGOs to Embrace AI Funding Exploration The landscape of nonprofit operations and service delivery is undergoing a profound transformation, driven by rapid advancements in Artificial Intelligence (AI). For non-governmental organizations (NGOs) seeking to maximize their impact and navigate the complexities of the modern philanthropic and technological environment, exploring AI funding opportunities is... [Read More] The post Why Every NGO Should Start Exploring AI Funding Opportunities first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-every-ngo-should-start-exploring-ai-funding-opportunities/\" rel=\"nofollow\" title=\"Why Every NGO Should Start Exploring AI Funding Opportunities\"><img alt=\"Photo NGO AI funding opportunities\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-107-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Imperative for NGOs to Embrace AI Funding Exploration The landscape of nonprofit operations and service delivery is undergoing a profound transformation, driven by rapid advancements in Artificial Intelligence (AI). For non-governmental organizations (NGOs) seeking to maximize their impact and navigate the complexities of the modern philanthropic and technological environment, exploring AI funding opportunities is...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-every-ngo-should-start-exploring-ai-funding-opportunities/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-every-ngo-should-start-exploring-ai-funding-opportunities/\">Why Every NGO Should Start Exploring AI Funding Opportunities</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-climate-grants-for-your-ngo-in-2027/": {
+    "title": "How to Find and Secure International Climate Grants for Your NGO in 2027",
+    "snippet": "Navigating the Landscape of International Climate Finance for NGOs in 2027 The year 2027 presents a dynamic funding environment for non-governmental organizations (NGOs) focused on climate action. Securing international climate grants requires a strategic approach, combining an understanding of current funding trends, meticulous research, and a well-crafted application. This guide, tailored for NGOs seeking to... [Read More] The post How to Find and Secure International Climate Grants for Your NGO in 2027 first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-climate-grants-for-your-ngo-in-2027/\" rel=\"nofollow\" title=\"How to Find and Secure International Climate Grants for Your NGO in 2027\"><img alt=\"Photo international climate grants NGO 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-108-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Landscape of International Climate Finance for NGOs in 2027 The year 2027 presents a dynamic funding environment for non-governmental organizations (NGOs) focused on climate action. Securing international climate grants requires a strategic approach, combining an understanding of current funding trends, meticulous research, and a well-crafted application. This guide, tailored for NGOs seeking to...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-climate-grants-for-your-ngo-in-2027/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-climate-grants-for-your-ngo-in-2027/\">How to Find and Secure International Climate Grants for Your NGO in 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-humanitarian-grants-for-your-ngo-in-2027/": {
+    "title": "How to Find and Secure International Humanitarian Grants for Your NGO in 2027",
+    "snippet": "Navigating the Humanitarian Funding Landscape in 2027 Securing international humanitarian grants in 2027 requires a strategic approach, combining an understanding of donor priorities with robust organizational preparedness. The global humanitarian landscape is characterized by persistent and evolving crises, demanding swift and effective responses. For Non-Governmental Organizations (NGOs) aiming to access vital funding, a clear roadmap... [Read More] The post How to Find and Secure International Humanitarian Grants for Your NGO in 2027 first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-humanitarian-grants-for-your-ngo-in-2027/\" rel=\"nofollow\" title=\"How to Find and Secure International Humanitarian Grants for Your NGO in 2027\"><img alt=\"Photo international humanitarian grants NGO 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-109-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Humanitarian Funding Landscape in 2027 Securing international humanitarian grants in 2027 requires a strategic approach, combining an understanding of donor priorities with robust organizational preparedness. The global humanitarian landscape is characterized by persistent and evolving crises, demanding swift and effective responses. For Non-Governmental Organizations (NGOs) aiming to access vital funding, a clear roadmap...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-humanitarian-grants-for-your-ngo-in-2027/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-and-secure-international-humanitarian-grants-for-your-ngo-in-2027/\">How to Find and Secure International Humanitarian Grants for Your NGO in 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-new-donors-when-your-ngo-loses-its-major-funding-sources/": {
+    "title": "How to Find New Donors When Your NGO Loses Its Major Funding Sources",
+    "snippet": "Navigating the Storm: Rebuilding Your Donor Base After Losing Major Funding The sudden loss of a significant funding source can feel like an existential threat to any NGO. For smaller and grassroots organizations, this impact can be even more profound, potentially jeopardizing critical programs and services. However, this challenge also presents an opportunity for strategic... [Read More] The post How to Find New Donors When Your NGO Loses Its Major Funding Sources first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-new-donors-when-your-ngo-loses-its-major-funding-sources/\" rel=\"nofollow\" title=\"How to Find New Donors When Your NGO Loses Its Major Funding Sources\"><img alt=\"Photo NGO new donor acquisition strategies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-110-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Storm: Rebuilding Your Donor Base After Losing Major Funding The sudden loss of a significant funding source can feel like an existential threat to any NGO. For smaller and grassroots organizations, this impact can be even more profound, potentially jeopardizing critical programs and services. However, this challenge also presents an opportunity for strategic...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-new-donors-when-your-ngo-loses-its-major-funding-sources/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-new-donors-when-your-ngo-loses-its-major-funding-sources/\">How to Find New Donors When Your NGO Loses Its Major Funding Sources</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/cat/corporate-partnerships-for-child-education-a-complete-beginners-guide-for-ngos/": {
+    "title": "Corporate Partnerships for Child Education: A Complete Beginner’s Guide for NGOs",
+    "snippet": "Understanding the Landscape of Corporate Engagement for Child Education For non-governmental organizations (NGOs) dedicated to improving child education, forging strategic partnerships with corporations can unlock significant resources, expertise, and reach. These collaborations, often driven by Corporate Social Responsibility (CSR) mandates and a desire for meaningful impact, are no longer limited to simple monetary donations. Today’s... [Read More] The post Corporate Partnerships for Child Education: A Complete Beginner’s Guide for NGOs first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<p>Understanding the Landscape of Corporate Engagement for Child Education For non-governmental organizations (NGOs) dedicated to improving child education, forging strategic partnerships with corporations can unlock significant resources, expertise, and reach. These collaborations, often driven by Corporate Social Responsibility (CSR) mandates and a desire for meaningful impact, are no longer limited to simple monetary donations. Today&#8217;s...&#160;<a href=\"https://www2.fundsforngos.org/cat/corporate-partnerships-for-child-education-a-complete-beginners-guide-for-ngos/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/corporate-partnerships-for-child-education-a-complete-beginners-guide-for-ngos/\">Corporate Partnerships for Child Education: A Complete Beginner’s Guide for NGOs</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
       "at": "2026-12-28",
       "url": null
