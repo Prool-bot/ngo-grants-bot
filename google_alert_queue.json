@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 261,
+    "attempts": 262,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 234,
+    "attempts": 235,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,7 +22,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 119,
+    "attempts": 120,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -32,102 +32,27 @@
   "https://researchimpactacademy.com/research-grant-consulting/": {
     "title": "Research Grant Consulting and Reviews",
     "snippet": "Research grant consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour ...",
-    "attempts": 33,
+    "attempts": 34,
     "added": "2026-12-27",
     "rss_html": "<b>Research grant</b> consulting for researchers and institutions: expert review and editing for NHMRC, ARC, MRFF and other grants, plus a one-hour&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 2
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
   },
   "https://ikcpc.org/announcements_edu/?pageid=3&mod=document&uid=739": {
     "title": "Youth Fellowship - 성약장로교회",
     "snippet": "Youth Fellowship 이 3월 1일 오후 1시 반부터 Stars & Strikes에서 있습니다.",
-    "attempts": 32,
+    "attempts": 33,
     "added": "2026-12-27",
     "rss_html": "<b>Youth Fellowship</b>이 3월 1일 오후 1시 반부터 Stars &amp; Strikes에서 있습니다.",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 2
-  },
-  "https://www2.fundsforngos.org/fellowships/applications-open-mercatus-fellowship-for-political-economy/": {
-    "title": "Applications Open: Mercatus Fellowship for Political Economy",
-    "snippet": "The Mercatus Fellowship offers a comprehensive year-long program for individuals interested in exploring political economy through the lens of key thinkers and schools of thought. Offered by the Mercatus Center, this fellowship aims to cultivate a deeper understanding of how people cooperate, solve problems, and create prosperity. Applications for the 2027–2028 academic year are now open, with an early deadline on 31 January 2027 and a final deadline on 31 March 2027. The post Applications Open: Mercatus Fellowship for Political Economy first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-open-mercatus-fellowship-for-political-economy/\" rel=\"nofollow\" title=\"Applications Open: Mercatus Fellowship for Political Economy\"><img alt=\"Call for Submissions: Canon Foundation Research Fellowships\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/research-10-1-1-1-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Mercatus Fellowship offers a comprehensive year-long program for individuals interested in exploring political economy through the lens of key thinkers and schools of thought. Offered by the Mercatus Center, this fellowship aims to cultivate a deeper understanding of how people cooperate, solve problems, and create prosperity. Applications for the 2027–2028 academic year are now open, with an early deadline on 31 January 2027 and a final deadline on 31 March 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-open-mercatus-fellowship-for-political-economy/\">Applications Open: Mercatus Fellowship for Political Economy</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/call-for-proposals-kic-organising-ecosystems-for-the-circular-economy-netherlands/": {
-    "title": "Call for Proposals: KIC Organising ecosystems for the circular economy (Netherlands)",
-    "snippet": "The Dutch Research Council (NWO) invites interdisciplinary consortia to apply for the \"KIC - Organising Ecosystems for the Circular Economy\" program. This initiative aims to enhance learning and adaptive collaboration within and between circular ecosystems to facilitate growth and upscaling. Interested applicants should submit their proposals by 8 June 2027. The post Call for Proposals: KIC Organising ecosystems for the circular economy (Netherlands) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-kic-organising-ecosystems-for-the-circular-economy-netherlands/\" rel=\"nofollow\" title=\"Call for Proposals: KIC Organising ecosystems for the circular economy (Netherlands)\"><img alt=\"Brass key with a peace-sign bow lies on a white page printed with the word &#039;Education&#039; in cursive, symbolizing education as a key to peace.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/08/education-and-sports-for-children-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Dutch Research Council (NWO) invites interdisciplinary consortia to apply for the \"KIC - Organising Ecosystems for the Circular Economy\" program. This initiative aims to enhance learning and adaptive collaboration within and between circular ecosystems to facilitate growth and upscaling. Interested applicants should submit their proposals by 8 June 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-kic-organising-ecosystems-for-the-circular-economy-netherlands/\">Call for Proposals: KIC Organising ecosystems for the circular economy (Netherlands)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/community-development-2/call-for-applications-small-grants-program-liberia/": {
-    "title": "Call for Applications: Small Grants Program (Liberia)",
-    "snippet": "The Friends of Liberia (FOL) Small Grants Program offers funding of up to $3,000 USD for Liberian nonprofits and NGOs to support community development projects. This initiative aims to empower local communities to address diverse areas such as education, healthcare, economic development, and environmental sustainability. Applications are currently open, and interested organizations should submit their proposals via the provided application form. The post Call for Applications: Small Grants Program (Liberia) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/community-development-2/call-for-applications-small-grants-program-liberia/\" rel=\"nofollow\" title=\"Call for Applications: Small Grants Program (Liberia)\"><img alt=\"Label reading &#039;Grants&#039; on a filing cabinet drawer with blank index tabs nearby.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/grant-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Friends of Liberia (FOL) Small Grants Program offers funding of up to $3,000 USD for Liberian nonprofits and NGOs to support community development projects. This initiative aims to empower local communities to address diverse areas such as education, healthcare, economic development, and environmental sustainability. Applications are currently open, and interested organizations should submit their proposals via the provided application form.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/community-development-2/call-for-applications-small-grants-program-liberia/\">Call for Applications: Small Grants Program (Liberia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/apply-now-teledoc-campus-documentary-development-program-netherlands/": {
-    "title": "Apply Now: Teledoc Campus Documentary Development Program (Netherlands)",
-    "snippet": "The Teledoc Campus program, offered by the Netherlands Film Fund (Filmfonds), supports emerging filmmakers in the Netherlands by funding short documentaries. This opportunity is designed to help filmmakers bring their creative visions to life while gaining valuable industry experience. The application deadline and further details are available on the Filmfonds website. The post Apply Now: Teledoc Campus Documentary Development Program (Netherlands) first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-teledoc-campus-documentary-development-program-netherlands/\" rel=\"nofollow\" title=\"Apply Now: Teledoc Campus Documentary Development Program (Netherlands)\"><img alt=\"Submissions open for Technical Assistance Preparation of SNAPs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/film-1-300x200.png\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Teledoc Campus program, offered by the Netherlands Film Fund (Filmfonds), supports emerging filmmakers in the Netherlands by funding short documentaries. This opportunity is designed to help filmmakers bring their creative visions to life while gaining valuable industry experience. The application deadline and further details are available on the Filmfonds website.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-teledoc-campus-documentary-development-program-netherlands/\">Apply Now: Teledoc Campus Documentary Development Program (Netherlands)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
-  },
-  "https://www2.fundsforngos.org/fellowships/nominations-open-for-loreal-paris-women-for-worth-award/": {
-    "title": "Nominations Open for L’Oréal Paris Women for Worth Award",
-    "snippet": "The L'Oréal Paris Women for Worth Award 2027 is a prestigious initiative recognizing inspiring leaders who are making significant strides in empowering women and promoting social progress. Organized by L'Oréal Australia Pty Ltd, this award targets individuals leading not-for-profit programs that address key challenges faced by women today. Applications are open from 10 November to 31 December 2026. The post Nominations Open for L’Oréal Paris Women for Worth Award first appeared on fundsforNGOs .",
-    "attempts": 10,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/nominations-open-for-loreal-paris-women-for-worth-award/\" rel=\"nofollow\" title=\"Nominations Open for L&#8217;Oréal Paris Women for Worth Award\"><img alt=\"RFPs: To Enhance Capacities and Access to Resources for Women’s Active Engagement in Peaceful Development &amp; Social Cohesion between Communities on both banks of the Nistru River in Moldova\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/01/women-4-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The L'Oréal Paris Women for Worth Award 2027 is a prestigious initiative recognizing inspiring leaders who are making significant strides in empowering women and promoting social progress. Organized by L'Oréal Australia Pty Ltd, this award targets individuals leading not-for-profit programs that address key challenges faced by women today. Applications are open from 10 November to 31 December 2026.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/nominations-open-for-loreal-paris-women-for-worth-award/\">Nominations Open for L’Oréal Paris Women for Worth Award</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10,
-    "review_notified": true
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-young-farmers-learning-award-grant/": {
     "title": "Call for Applications: Young Farmers Learning Award Grant",
     "snippet": "The Young Farmers Learning Award, organized by the Livelihoods Foundation, celebrates education programs that equip young farmers with the skills necessary for productive, sustainable, and fair agriculture. This global initiative aims to recognize programs that are already making a tangible impact. Applications are open until 28 February 2027. The post Call for Applications: Young Farmers Learning Award Grant first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-young-farmers-learning-award-grant/\" rel=\"nofollow\" title=\"Call for Applications: Young Farmers Learning Award Grant\"><img alt=\"UNDP Call for Proposals: Community Livelihood Projects in Botswana\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/09/livelihood-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Young Farmers Learning Award, organized by the Livelihoods Foundation, celebrates education programs that equip young farmers with the skills necessary for productive, sustainable, and fair agriculture. This global initiative aims to recognize programs that are already making a tangible impact. Applications are open until 28 February 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-young-farmers-learning-award-grant/\">Call for Applications: Young Farmers Learning Award Grant</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -136,13 +61,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/call-for-proposals-gef-small-grants-programme-op8-bhutan/": {
     "title": "Call for Proposals: GEF Small Grants Programme OP8 (Bhutan)",
     "snippet": "The Global Environment Facility (GEF) Small Grants Programme, managed by the United Nations Development Programme (UNDP) in collaboration with the Royal Government of Bhutan, is inviting proposals for its Operational Phase 8 (OP8), Part 2. This initiative seeks community-led projects that address biodiversity, climate change, and sustainable livelihoods within the GEF focal areas. Interested organizations must submit their proposals by 31 January 2027. The post Call for Proposals: GEF Small Grants Programme OP8 (Bhutan) first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-gef-small-grants-programme-op8-bhutan/\" rel=\"nofollow\" title=\"Call for Proposals: GEF Small Grants Programme OP8 (Bhutan)\"><img alt=\"Embassy of the Slovak Republic in Ukraine announces Small Grants Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/05/Grant-3-1-1-1-1-1-1-1-1-1-1-1-1-1-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Global Environment Facility (GEF) Small Grants Programme, managed by the United Nations Development Programme (UNDP) in collaboration with the Royal Government of Bhutan, is inviting proposals for its Operational Phase 8 (OP8), Part 2. This initiative seeks community-led projects that address biodiversity, climate change, and sustainable livelihoods within the GEF focal areas. Interested organizations must submit their proposals by 31 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-gef-small-grants-programme-op8-bhutan/\">Call for Proposals: GEF Small Grants Programme OP8 (Bhutan)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -151,13 +76,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/call-for-submissions-of-cities-and-regions-good-practices-on-high-quality-architecture-and-built-environment/": {
     "title": "Call for Submissions of Cities and Regions Good Practices on High-Quality Architecture and Built Environment",
     "snippet": "The European Commission, under the Creative Europe programme, invites submissions from cities and regions showcasing good practices in high-quality architecture and the built environment. This opportunity aims to highlight exemplary initiatives across Europe, offering selected submissions a chance to be featured in an online catalogue. The deadline for submissions is 22 January 2027. The post Call for Submissions of Cities and Regions Good Practices on High-Quality Architecture and Built Environment first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-submissions-of-cities-and-regions-good-practices-on-high-quality-architecture-and-built-environment/\" rel=\"nofollow\" title=\"Call for Submissions of Cities and Regions Good Practices on High-Quality Architecture and Built Environment\"><img alt=\"Apply for Architectural Heritage Fund – England (UK)\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"201\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/08/Heritage-Conservation-300x201.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The European Commission, under the Creative Europe programme, invites submissions from cities and regions showcasing good practices in high-quality architecture and the built environment. This opportunity aims to highlight exemplary initiatives across Europe, offering selected submissions a chance to be featured in an online catalogue. The deadline for submissions is 22 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-submissions-of-cities-and-regions-good-practices-on-high-quality-architecture-and-built-environment/\">Call for Submissions of Cities and Regions Good Practices on High-Quality Architecture and Built Environment</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -166,14 +91,29 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/fellowships/call-for-nominations-unesco-prize-for-global-citizenship-education/": {
     "title": "Call for Nominations: UNESCO Prize for Global Citizenship Education",
     "snippet": "The UNESCO Prize for Global Citizenship Education recognizes outstanding efforts in promoting Global Citizenship Education (GCED) worldwide. With support from the Republic of Korea, this biennial prize awards $50,000 to leading initiatives in two categories: youth-led organizations and general entities. Applications for the 2027 edition are open until 23 March 2027. The post Call for Nominations: UNESCO Prize for Global Citizenship Education first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-nominations-unesco-prize-for-global-citizenship-education/\" rel=\"nofollow\" title=\"Call for Nominations: UNESCO Prize for Global Citizenship Education\"><img alt=\"Close-up of the word &#039;Education&#039; printed in bold on a curved white surface.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/05/education-and-sports-for-children-2-1-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The UNESCO Prize for Global Citizenship Education recognizes outstanding efforts in promoting Global Citizenship Education (GCED) worldwide. With support from the Republic of Korea, this biennial prize awards $50,000 to leading initiatives in two categories: youth-led organizations and general entities. Applications for the 2027 edition are open until 23 March 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-nominations-unesco-prize-for-global-citizenship-education/\">Call for Nominations: UNESCO Prize for Global Citizenship Education</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 10,
+    "review_notified": true
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/": {
+    "title": "Call for Applications: CaixaImpulse Innovation Programme 2027",
+    "snippet": "The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET. The post Call for Applications: CaixaImpulse Innovation Programme 2027 first appeared on fundsforNGOs .",
+    "attempts": 9,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\" rel=\"nofollow\" title=\"Call for Applications: CaixaImpulse Innovation Programme 2027\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/innovation-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\">Call for Applications: CaixaImpulse Innovation Programme 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
       "at": "2026-12-28",
       "url": null
@@ -183,45 +123,30 @@
     "source_attempts": 9,
     "review_notified": true
   },
-  "https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/": {
-    "title": "Call for Applications: CaixaImpulse Innovation Programme 2027",
-    "snippet": "The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET. The post Call for Applications: CaixaImpulse Innovation Programme 2027 first appeared on fundsforNGOs .",
-    "attempts": 8,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\" rel=\"nofollow\" title=\"Call for Applications: CaixaImpulse Innovation Programme 2027\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/innovation-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The CaixaImpulse Health Innovation Call is an initiative by the \"la Caixa\" Foundation aimed at fostering the transfer of scientific knowledge to society by supporting innovative biomedical projects. This opportunity offers financial and non-financial resources to projects in life sciences and human health, helping them validate their assets and advance towards market entry. The deadline for applications is 18 February 2027, at 2 pm CET.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-caixaimpulse-innovation-programme-2027/\">Call for Applications: CaixaImpulse Innovation Programme 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 8,
-    "review_notified": true
-  },
   "https://atomgrants.com/grant/parker-b-francis-respiratory-research-grant-arcf": {
     "title": "Parker B. Francis Respiratory Research Grant 2026 - Atom Grants",
     "snippet": "Parker B. Francis Respiratory Research Grant supports investigators studying respiratory care and related topics, supplementing other research ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "Parker B. Francis Respiratory <b>Research Grant</b> supports investigators studying respiratory care and related topics, supplementing other research&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://petra.gov.jo/en/news/technical-glitch-resolved-at-comprehensive-government-service-centers": {
     "title": "Technical Glitch Resolved at Comprehensive Government Service Centers",
     "snippet": "... Research Grant . 27/12/2026 | 21:12:01 · Technical Glitch Resolved at Comprehensive Government Service Centers. 27/12/2026 | 20:24:01. More Of Business ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "... <b>Research Grant</b>. 27/12/2026 | 21:12:01 &middot; Technical Glitch Resolved at Comprehensive Government Service Centers. 27/12/2026 | 20:24:01. More Of Business&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/": {
     "title": "Request for Applications: Alfanar Funding and Support for Local Organisations",
     "snippet": "Alfanar is currently inviting applications from local organizations in Egypt, Jordan, and Lebanon for funding and tailored support aimed at enhancing business growth, job creation, and improving community livelihoods. This initiative is part of Alfanar's broader effort to expand its impact across the Arab region in 2027. Interested organizations must apply by 22 January 2027. The post Request for Applications: Alfanar Funding and Support for Local Organisations first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/\" rel=\"nofollow\" title=\"Request for Applications: Alfanar Funding and Support for Local Organisations\"><img alt=\"Torn label reading EMPLOYMENT placed on a gray jigsaw puzzle surface\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/employement-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Alfanar is currently inviting applications from local organizations in Egypt, Jordan, and Lebanon for funding and tailored support aimed at enhancing business growth, job creation, and improving community livelihoods. This initiative is part of Alfanar's broader effort to expand its impact across the Arab region in 2027. Interested organizations must apply by 22 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations/\">Request for Applications: Alfanar Funding and Support for Local Organisations</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -230,23 +155,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www.bssnews.net/news/461073": {
     "title": "96 research projects approved at undergraduate level at RUET | News",
     "snippet": "In the 2026-27 fiscal year, 96 research projects of final-year undergraduate students have been approved from the research grant allocated by the ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "In the 2026-27 fiscal year, 96 research projects of final-year undergraduate students have been approved from the <b>research grant</b> allocated by the&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/": {
     "title": "CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)",
     "snippet": "The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for mid-career university faculty, researchers, and professionals. Offered by the U.S. Department of State, this program aims to enhance understanding of American society and institutions through three distinct themes: Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until January 12, 2027. The post CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy) first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/\" rel=\"nofollow\" title=\"CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)\"><img alt=\"FIC Startup Award for Innovations and Entrepreneurships in the Cybersecurity Sector\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/06/Cyber-security-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for mid-career university faculty, researchers, and professionals. Offered by the U.S. Department of State, this program aims to enhance understanding of American society and institutions through three distinct themes: Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until January 12, 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-study-of-the-u-s-institutes-susis-for-scholars-italy/\">CFPs: Study of the U.S. Institutes (SUSIs) for Scholars (Italy)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -255,13 +180,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work/": {
     "title": "Open Call for African Women Artists to Showcase Their Work",
     "snippet": "The African Women in Art Award is an esteemed visual art competition designed to celebrate and promote the outstanding talents of women visual artists from Africa. Organized by Her Voice Art Gallery, this award offers artists an international platform to showcase their work, gain recognition, and explore new opportunities. The application deadline is 15 January 2025. The post Open Call for African Women Artists to Showcase Their Work first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "... <b>Artists</b> / <b>Open Call</b> for African Women <b>Artists</b> to Showcase Their Work ... <b>Exhibition</b> Opportunities: Winning <b>artists</b> will have their works&nbsp;...",
     "search": {
@@ -270,13 +195,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/": {
     "title": "Applications Invited for Replication Studies Programme (Netherlands)",
     "snippet": "The Replicatiestudies 2027 initiative by Open Science NL offers funding to researchers for replicating significant scientific studies. This opportunity aims to enhance scientific transparency and understanding by revisiting pivotal research. Applications are open until 9 March 2027, 14:00 CET. The post Applications Invited for Replication Studies Programme (Netherlands) first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/\" rel=\"nofollow\" title=\"Applications Invited for Replication Studies Programme (Netherlands)\"><img alt=\"Letters spell &#039;SCIENCE&#039; using wooden tile blocks scattered on a bright blue surface.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/SCIENCE-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Replicatiestudies 2027 initiative by Open Science NL offers funding to researchers for replicating significant scientific studies. This opportunity aims to enhance scientific transparency and understanding by revisiting pivotal research. Applications are open until 9 March 2027, 14:00 CET.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-replication-studies-programme-netherlands/\">Applications Invited for Replication Studies Programme (Netherlands)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -285,13 +210,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/": {
     "title": "Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)",
     "snippet": "The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for foreign university faculty and scholars from Moldova to deepen their understanding of American society and institutions. Sponsored by the U.S. Government, this five-week program will take place in summer 2027 at various U.S. academic institutions. Applications close on 10 January 2027. The post Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova) first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/\" rel=\"nofollow\" title=\"Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/03/scholarship-4-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) for Scholars is an intensive academic program designed for foreign university faculty and scholars from Moldova to deepen their understanding of American society and institutions. Sponsored by the U.S. Government, this five-week program will take place in summer 2027 at various U.S. academic institutions. Applications close on 10 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/\">Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -300,13 +225,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/": {
     "title": "Submit Applications for Study of the U.S. Institutes (North Macedonia)",
     "snippet": "The Study of the U.S. Institutes (SUSIs) are prestigious educational exchange programs sponsored by the U.S. Department of State's Bureau of Educational and Cultural Affairs (ECA). These programs aim to enhance the understanding of U.S. culture, society, and institutions among educators and scholars from North Macedonia. The U.S. Embassy in North Macedonia manages the application process. The deadline for applications is 10 January 2027. The post Submit Applications for Study of the U.S. Institutes (North Macedonia) first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/\" rel=\"nofollow\" title=\"Submit Applications for Study of the U.S. Institutes (North Macedonia)\"><img alt=\"Spencer Foundation launches Small Research Grants on Education Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/education-3-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Study of the U.S. Institutes (SUSIs) are prestigious educational exchange programs sponsored by the U.S. Department of State's Bureau of Educational and Cultural Affairs (ECA). These programs aim to enhance the understanding of U.S. culture, society, and institutions among educators and scholars from North Macedonia. The U.S. Embassy in North Macedonia manages the application process. The deadline for applications is 10 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/submit-applications-for-study-of-the-u-s-institutes-north-macedonia/\">Submit Applications for Study of the U.S. Institutes (North Macedonia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -315,13 +240,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/": {
     "title": "Applications Invited for SUSI Scholars Programme",
     "snippet": "The U.S. Mission in New Zealand invites scholars from New Zealand, the Cook Islands, and Niue to apply for the Study of the U.S. Institutes (SUSI) 2027 exchange program. This opportunity offers a fully funded, five-week academic residency at U.S. universities, focusing on critical themes such as Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until 15 January 2027. The post Applications Invited for SUSI Scholars Programme first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/\" rel=\"nofollow\" title=\"Applications Invited for SUSI Scholars Programme\"><img alt=\"2022 Australia Awards Scholarship in Samoa\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/02/scholarship-4-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The U.S. Mission in New Zealand invites scholars from New Zealand, the Cook Islands, and Niue to apply for the Study of the U.S. Institutes (SUSI) 2027 exchange program. This opportunity offers a fully funded, five-week academic residency at U.S. universities, focusing on critical themes such as Critical Minerals, Digital Transformation, and Business and Economics. Applications are open until 15 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-susi-scholars-programme/\">Applications Invited for SUSI Scholars Programme</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -330,13 +255,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/": {
     "title": "Submissions Open for Next Generation Women Leaders in Europe",
     "snippet": "The Next Generation Women Leaders (NGWL) event is a prestigious, three-day, in-person experience hosted by McKinsey & Company, dedicated to developing leadership skills among ambitious women across Europe. Scheduled for 15-17 April 2027 in France, this fully-funded event aims to connect participants with a network of inspiring women leaders and provide them with the tools to advance their personal and professional growth. Applications are due by 22 February 2027. The post Submissions Open for Next Generation Women Leaders in Europe first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/\" rel=\"nofollow\" title=\"Submissions Open for Next Generation Women Leaders in Europe\"><img alt=\"Apply for USDA International Climate Hub Collaboration – United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/12/women-12-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Next Generation Women Leaders (NGWL) event is a prestigious, three-day, in-person experience hosted by McKinsey &#038; Company, dedicated to developing leadership skills among ambitious women across Europe. Scheduled for 15-17 April 2027 in France, this fully-funded event aims to connect participants with a network of inspiring women leaders and provide them with the tools to advance their personal and professional growth. Applications are due by 22 February 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-next-generation-women-leaders-in-europe/\">Submissions Open for Next Generation Women Leaders in Europe</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -345,14 +270,53 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/": {
     "title": "Call for Applications: Africa Climate Mobility Program",
     "snippet": "The Africa Climate Mobility Academy invites emerging African researchers to participate in a research training and mentoring programme exploring the relationship between climate change, human mobility and sustainable development. Jointly organised by the Climate Mobility African Research Network and the North African Migration Academic Network, with support from the International Organization for Migration (IOM), the... [Read More] The post Call for Applications: Africa Climate Mobility Program first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-28",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\" rel=\"nofollow\" title=\"Call for Applications: Africa Climate Mobility Program\"><img alt=\"Call for LOIs: MADIO Biodiversity Hotspot Large Grants Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/11/climate-change-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Africa Climate Mobility Academy invites emerging African researchers to participate in a research training and mentoring programme exploring the relationship between climate change, human mobility and sustainable development. Jointly organised by the Climate Mobility African Research Network and the North African Migration Academic Network, with support from the International Organization for Migration (IOM), the...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/\">Call for Applications: Africa Climate Mobility Program</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 8,
+    "review_notified": true
+  },
+  "https://pozitciya.com.ua/227254-kompensatsiya-na-zhytlo-dlya-veteraniv-u-2026-rotsi-khto-otrymaye-dodatkove-finansuvannya.html": {
+    "title": "Компенсація на житло для ветеранів у 2026 році: хто отримає додаткове фінансування",
+    "snippet": "Про це 25 грудня повідомив прем'єр-міністр України Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для ветеранів з ...",
+    "attempts": 7,
+    "added": "2026-12-28",
+    "rss_html": "Про це 25 грудня повідомив прем'єр-міністр <b>України</b> Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для <b>ветеранів</b> з&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 2
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/": {
+    "title": "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda",
+    "snippet": "The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly... [Read More] The post Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda first appeared on fundsforNGOs .",
+    "attempts": 7,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\" rel=\"nofollow\" title=\"Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda\"><img alt=\"Refugee Leadership Alliance Grant Program 2024\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/02/refugee-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 7
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/": {
+    "title": "Apply Now: Virtual Media Workshop on Methane Reporting",
+    "snippet": "The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a... [Read More] The post Apply Now: Virtual Media Workshop on Methane Reporting first appeared on fundsforNGOs .",
+    "attempts": 7,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\" rel=\"nofollow\" title=\"Apply Now: Virtual Media Workshop on Methane Reporting\"><img alt=\"Apply for Environmental Grants Program in the United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/environment-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">Apply Now: Virtual Media Workshop on Methane Reporting</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
       "at": "2026-12-28",
       "url": null
@@ -362,36 +326,12 @@
     "source_attempts": 7,
     "review_notified": true
   },
-  "https://pozitciya.com.ua/227254-kompensatsiya-na-zhytlo-dlya-veteraniv-u-2026-rotsi-khto-otrymaye-dodatkove-finansuvannya.html": {
-    "title": "Компенсація на житло для ветеранів у 2026 році: хто отримає додаткове фінансування",
-    "snippet": "Про це 25 грудня повідомив прем'єр-міністр України Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для ветеранів з ...",
+  "https://www.opencallartist.com/o/9f76a81f-64c3-4b01-91e4-d8b0614a5879/tag-the-artists-gallery-artist-call-being-seen": {
+    "title": "TAG/The Artists Gallery | Artist Call: Being Seen - Call for Artists · Apply by Jan 10, 2027",
+    "snippet": "Open call Prizes include 1,000 euros and exhibition opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. Artists aged 14 to 35 submit ...",
     "attempts": 6,
     "added": "2026-12-28",
-    "rss_html": "Про це 25 грудня повідомив прем'єр-міністр <b>України</b> Сергій Корецький. Хто може отримати компенсацію на житло. Кошти передбачені для <b>ветеранів</b> з&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 1
-  },
-  "https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/": {
-    "title": "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda",
-    "snippet": "The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly... [Read More] The post Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda first appeared on fundsforNGOs .",
-    "attempts": 6,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\" rel=\"nofollow\" title=\"Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda\"><img alt=\"Refugee Leadership Alliance Grant Program 2024\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/02/refugee-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda. The partnership aims to optimise humanitarian logistics operations, including transport, fleet and fuel management, workshop operations, warehousing and inventory management, to improve assistance delivery to forcibly...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/\">Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 6
-  },
-  "https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/": {
-    "title": "Apply Now: Virtual Media Workshop on Methane Reporting",
-    "snippet": "The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a... [Read More] The post Apply Now: Virtual Media Workshop on Methane Reporting first appeared on fundsforNGOs .",
-    "attempts": 6,
-    "added": "2026-12-28",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\" rel=\"nofollow\" title=\"Apply Now: Virtual Media Workshop on Methane Reporting\"><img alt=\"Apply for Environmental Grants Program in the United States\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/environment-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting. The three-day workshop aims to strengthen participants’ understanding of methane emissions, climate change and potential mitigation solutions while supporting informed environmental media coverage. Opportunity at a...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-virtual-media-workshop-on-methane-reporting/\">Apply Now: Virtual Media Workshop on Methane Reporting</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "rss_html": "<b>Open call</b> Prizes include 1,000 euros and <b>exhibition</b> opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. <b>Artists</b> aged 14 to 35 submit&nbsp;...",
     "search": {
       "at": "2026-12-28",
       "url": null
@@ -401,25 +341,10 @@
     "source_attempts": 6,
     "review_notified": true
   },
-  "https://www.opencallartist.com/o/9f76a81f-64c3-4b01-91e4-d8b0614a5879/tag-the-artists-gallery-artist-call-being-seen": {
-    "title": "TAG/The Artists Gallery | Artist Call: Being Seen - Call for Artists · Apply by Jan 10, 2027",
-    "snippet": "Open call Prizes include 1,000 euros and exhibition opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. Artists aged 14 to 35 submit ...",
-    "attempts": 5,
-    "added": "2026-12-28",
-    "rss_html": "<b>Open call</b> Prizes include 1,000 euros and <b>exhibition</b> opportunities. Concurso Nuevos Creadores 2026: Pintura y Escultura. <b>Artists</b> aged 14 to 35 submit&nbsp;...",
-    "search": {
-      "at": "2026-12-28",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 5,
-    "review_notified": true
-  },
   "https://www.xhbt.org/open-calls/gallery-mumo-open-call-future-artist-with-mumo": {
     "title": "Gallery MUMO 2027 Artist Open Call : Exhibitions to 2029 | XHBT®",
     "snippet": "Gallery MUMO Open Call : FUTURE ARTIST WITH MUMO. Gallery MUMO invites artists to apply for its 2027 to 2029 exhibition program, across painting and ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Gallery MUMO <b>Open Call</b>: FUTURE ARTIST WITH MUMO. Gallery MUMO invites <b>artists</b> to apply for its 2027 to 2029 <b>exhibition</b> program, across painting and&nbsp;...",
     "search": {
@@ -428,54 +353,55 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://www.northwalesevents.com/event/whats-your-wales-open-call-photography-exhibition-at-oriel-colwyn/": {
     "title": "What's Your Wales? Open Call Photography Exhibition at Oriel Colwyn",
     "snippet": "Runs Saturday 12 December 2026 to Sunday 31 January 2027 at Oriel Colwyn, Colwyn Bay. A new open call photography exhibition at Oriel Colwyn ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Runs Saturday 12 December 2026 to Sunday 31 January 2027 at Oriel Colwyn, Colwyn Bay. A new <b>open call</b> photography <b>exhibition</b> at Oriel Colwyn&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://loeildelaphotographie.com/en/best-of-september-2026-martin-parr-foundation-dark-tales-british-documentary-photography-and-the-gothic/": {
     "title": "Best of September 2026 : Martin Parr Foundation : Dark Tales - The Eye of Photography",
     "snippet": "Some artists in the exhibition firmly work within this tradition ... Open Call : The La Cense Endowment Fund, established in 2018 by William ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Some <b>artists</b> in the <b>exhibition</b> firmly work within this tradition ... <b>Open Call</b>: The La Cense Endowment Fund, established in 2018 by William&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://madisonreporter.com/university-of-wisconsin-system-gets-249-699-federal-nuclear-energy-research-grant": {
     "title": "University of Wisconsin System gets $249,699 federal nuclear energy research grant",
     "snippet": "University of Wisconsin System gets $249,699 federal nuclear energy research grant . University of Wisconsin System, based in Madison, received a ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "University of Wisconsin System gets $249,699 federal nuclear energy <b>research grant</b>. University of Wisconsin System, based in Madison, received a&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://loeildelaphotographie.com/en/fondation-henri-cartier-bresson-martine-franck-images-presse-et-luttes-feministes/": {
     "title": "Fondation Henri Cartier-Bresson : Martine Franck : Images, presse et luttes féministes",
     "snippet": "Curator · The exhibition · Martine Franck (1938–2012) · Angèle Ferrere · The Martine Franck Curatorial Research Grant · Publication · Martine Franck : ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-28",
     "rss_html": "Curator &middot; The exhibition &middot; Martine Franck (1938–2012) &middot; Angèle Ferrere &middot; The Martine Franck Curatorial <b>Research Grant</b> &middot; Publication &middot; Martine Franck :&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.instagram.com/reel/DhdmisSNHpl/": {
     "title": "TIMESTAMP × RISE ART OPEN CALL I APPLICATIONS EXTENDED to JANUARY 15, 2027 ...",
     "snippet": "Time is running out to apply for the Rise Art × Timestamp collaborative open call , inviting artists based in New England and New York to bring their ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-28",
     "rss_html": "Time is running out to apply for the Rise Art × Timestamp collaborative <b>open call</b>, inviting <b>artists</b> based in New England and New York to bring their&nbsp;...",
     "search": {
@@ -484,53 +410,53 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www.wvnews.com/mountainstatesman/news/2024-01-17-sm-bethany-hornbeck": {
     "title": "Hornbeck elected chair of governing board — The Mountain Statesman - WV News",
     "snippet": "In October, Apis Creative secured a National Institutes of Health Small Business Innovative Research grant of $259,610 to develop a digital ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-28",
     "rss_html": "In October, Apis Creative secured a National Institutes of Health Small Business Innovative <b>Research grant</b> of $259,610 to develop a digital&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www.ukr.net/news/details/health/121185324.html": {
     "title": "Ветерани можуть отримувати ліки безоплатно або з доплатою. Читайте на UKR.NET",
     "snippet": "Аптекам їхню вартість відшкодовує Національна служба здоров'я України (НСЗУ). Реклама. Які захворювання охоплює програма . До програми входять ліки ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "Аптекам їхню вартість відшкодовує Національна служба здоров'я <b>України</b> (НСЗУ). Реклама. Які захворювання охоплює <b>програма</b>. До програми входять ліки&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://gorod.dp.ua/news/267889": {
     "title": "У Дніпрі провели форум, присвячений працевлаштуванню ветеранів",
     "snippet": "Допомога тим, хто повертається з фронту до мирного життя, - вкрай актуальне питання для сучасної України . Адже не кожен з захисників країни в ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "Допомога тим, хто повертається з фронту до мирного життя, - вкрай актуальне питання для сучасної <b>України</b>. Адже не кожен з захисників країни в&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://kg.ua/news/kremenchuk-ta-regioni/773-nevpiznani-tila-zagiblih-ta-412-mln-grn-potrebi-na-zhitlo-dlya": {
     "title": "773 невпізнані тіла загиблих та 412 млн грн потреби на житло для ветеранів : цифри ...",
     "snippet": "Станом на 21 грудня 2026 року статус ветеранів війни та членів сімей загиблих Захисників і Захисниць України на Полтавщині встановлено 80 330 ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "Станом на 21 грудня 2026 року статус <b>ветеранів</b> війни та членів сімей загиблих Захисників і Захисниць <b>України</b> на Полтавщині встановлено 80 330&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.instagram.com/p/DhfOFjxMQ_N/": {
     "title": "Станом на 21 грудня 2026 року статус ветеранів війни та членів сімей загиблих ... - Instagram",
     "snippet": "Підтримка Захисників і Захисниць України , ветеранів та родин полеглих ... Програма підтримки ветеранів війни та родин загиблих на 2027–2031 роки",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "Підтримка Захисників і Захисниць <b>України</b>, <b>ветеранів</b> та родин полеглих ... <b>Програма</b> підтримки <b>ветеранів</b> війни та родин загиблих на 2027–2031 роки",
     "search": {
@@ -539,22 +465,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://loda.gov.ua/news/186956": {
     "title": "Львівщина отримає додатково понад 84 млн грн на придбання житла для ветеранів та ...",
     "snippet": "24 грудня Кабінет Міністрів України ухвалив рішення про спрямування майже 965 млн грн на виплату житлових компенсацій ще 370 ветеранам з ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "24 грудня Кабінет Міністрів <b>України</b> ухвалив рішення про спрямування майже 965 млн грн на виплату житлових компенсацій ще 370 <b>ветеранам</b> з&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.instagram.com/p/DhfMyL9NRMT/": {
     "title": "CHRIST I AM KAMAU INVISIBLE MY WORD VISIBLE JESUS YAHWEH on Instagram",
     "snippet": "Photo by Bible Based National Youth Fellowship on December 17, 2026. May be a.",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-28",
     "rss_html": "Photo by Bible Based National <b>Youth Fellowship</b> on December 17, 2026. May be a.",
     "search": {
@@ -563,12 +489,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.youtube.com/watch?v=W448AV6p7MA": {
     "title": "#bmw #operskie # гранта #mersedes #тюнинг #lada #priora #bpan #тонировка - YouTube",
     "snippet": "Go to channel TactiScope · For the First Time Ever, a Ukrainian F-16 Shot Down Putin's Best Fighter — Here's How. TactiScope. New. 142K views.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "Go to channel TactiScope &middot; For the First Time Ever, a Ukrainian F-16 Shot Down Putin's Best Fighter — Here's How. TactiScope. New. 142K views.",
     "search": {
@@ -577,16 +503,93 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.ukr.net/news/details/economics/121189741.html": {
     "title": "Фонд енергоефективності відновив прийом заявок на “Енергодім” та “ВідновиДІМ”",
     "snippet": "Об'єднання співвласників знову можуть подати заявку на грант за програмами «Енергодім» та «ВідновиДІМ ... Фонд відновив прийом заявок після поповнення ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-28",
     "rss_html": "Об'єднання співвласників знову можуть подати заявку на <b>грант</b> за програмами «Енергодім» та «ВідновиДІМ ... Фонд відновив <b>прийом заявок</b> після поповнення&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/": {
+    "title": "AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding",
+    "snippet": "Understanding the Landscape of AI Funding for Nonprofits The integration of Artificial Intelligence (AI) into the social sector is no longer a futuristic concept but a present-day reality, offering unprecedented opportunities for NGOs to enhance their impact. However, navigating the landscape of AI grants can seem daunting for beginners. This guide aims to demystify the... [Read More] The post AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\" rel=\"nofollow\" title=\"AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding\"><img alt=\"Photo AI grants for NGOs funding guide\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-75-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of AI Funding for Nonprofits The integration of Artificial Intelligence (AI) into the social sector is no longer a futuristic concept but a present-day reality, offering unprecedented opportunities for NGOs to enhance their impact. However, navigating the landscape of AI grants can seem daunting for beginners. This guide aims to demystify the...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-a-complete-beginners-guide-to-finding-and-securing-funding/\">AI Grants for NGOs: A Complete Beginner’s Guide to Finding and Securing Funding</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/": {
+    "title": "International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide",
+    "snippet": "Understanding the Landscape of International Climate Grants for NGOs Navigating the world of international climate finance can feel daunting for non-governmental organizations (NGOs) venturing into grant applications. For 2027, the landscape is characterized by a growing emphasis on tangible impact, community-driven solutions, and resilience-building. This guide aims to demystify the process, providing a clear roadmap... [Read More] The post International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\" rel=\"nofollow\" title=\"International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide\"><img alt=\"Photo International Climate Grants NGOs 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-76-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of International Climate Grants for NGOs Navigating the world of international climate finance can feel daunting for non-governmental organizations (NGOs) venturing into grant applications. For 2027, the landscape is characterized by a growing emphasis on tangible impact, community-driven solutions, and resilience-building. This guide aims to demystify the process, providing a clear roadmap...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-ngos-in-2027-a-complete-beginners-guide/\">International Climate Grants for NGOs in 2027: A Complete Beginner’s Guide</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/": {
+    "title": "Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide",
+    "snippet": "Navigating the Humanitarian Funding Landscape in 2027: A Beginner’s Compass The global humanitarian landscape in 2027 presents both significant needs and evolving funding streams for non-governmental organizations (NGOs). As the international community grapples with persistent crises and emerging challenges, understanding the nuances of humanitarian finance is paramount for effective program delivery. For beginners entering this... [Read More] The post Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\" rel=\"nofollow\" title=\"Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide\"><img alt=\"Photo Humanitarian NGO funding 2027 guide\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-77-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Humanitarian Funding Landscape in 2027: A Beginner&#8217;s Compass The global humanitarian landscape in 2027 presents both significant needs and evolving funding streams for non-governmental organizations (NGOs). As the international community grapples with persistent crises and emerging challenges, understanding the nuances of humanitarian finance is paramount for effective program delivery. For beginners entering this...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-ngos-in-2027-a-complete-beginners-guide/\">Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/": {
+    "title": "How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience",
+    "snippet": "Navigating the Shifting Sands: A Beginner’s Guide to NGO Financial Resilience in 2027 The landscape of non-profit funding is in constant flux, and 2027 presents a particularly nuanced challenge for non-governmental organizations (NGOs) worldwide. As international aid budgets face reductions and donor priorities evolve, many organizations, especially those at the grassroots level, are experiencing increased... [Read More] The post How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience first appeared on fundsforNGOs .",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "<p>Navigating the Shifting Sands: A Beginner&#8217;s Guide to NGO Financial Resilience in 2027 The landscape of non-profit funding is in constant flux, and 2027 presents a particularly nuanced challenge for non-governmental organizations (NGOs) worldwide. As international aid budgets face reductions and donor priorities evolve, many organizations, especially those at the grassroots level, are experiencing increased...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-ngos-can-survive-funding-reductions-in-2027-a-complete-beginners-guide-to-financial-resilience/\">How NGOs Can Survive Funding Reductions in 2027: A Complete Beginner’s Guide to Financial Resilience</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-28",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://dyvys.info/2026/12/28/veteranam-zi-lvivshhyny-vydilyat-ponad-80-miljoniv-gryven-na-zhytlo/": {
+    "title": "Ветеранам зі Львівщини виділять понад 80 мільйонів гривень на житло - Дивись.info",
+    "snippet": "... ветеранів та 163 родин полеглих воїнів. Також житло для захисників працює обласна програма . За нею придбали 18 квартир у 2026-му, а в наступному ...",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "... <b>ветеранів</b> та 163 родин полеглих воїнів. Також житло для захисників працює обласна <b>програма</b>. За нею придбали 18 квартир у 2026-му, а в наступному&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://hsc.gov.ua/2026/12/28/robota-dlya-veteraniv-ta-veteranok-pidsumki-2026-roku/": {
+    "title": "Робота для ветеранів та ветеранок: підсумки 2026 року | Головний сервісний центр ...",
+    "snippet": "Загалом сьогодні в нашій команді по всій Україні працює 202 ветерани . ... програма для всіх ветеранів , яка передбачає: професійну підготовку та ...",
+    "attempts": 1,
+    "added": "2026-12-28",
+    "rss_html": "Загалом сьогодні в нашій команді по всій <b>Україні</b> працює 202 <b>ветерани</b>. ... <b>програма</b> для всіх <b>ветеранів</b>, яка передбачає: професійну підготовку та&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
   }
 }
