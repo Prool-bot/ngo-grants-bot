@@ -1452,6 +1452,9 @@ def build_and_send(emoji: str, title: str, link: str, description: str,
         if not any(_content):
             print(f"[{source_label}] Skipped (порожній допис: немає фінансування/аудиторії/умов): {final_title[:60]}")
             return _SkippedIrrelevant()
+        if not deadline and not (ai.get("audience") or ai.get("key_conditions") or ai.get("eligible_categories")):
+            print(f"[{source_label}] Skipped (розмитий допис: немає дедлайну, аудиторії й умов): {final_title[:60]}")
+            return _SkippedIrrelevant()
         if _digest_title or len(_named3) >= 3 or len(_paren_named) >= 4:
             print(f"[{source_label}] Skipped (дайджест/добірка кількох фондів, не одне оголошення): {final_title[:60]}")
             return _SkippedIrrelevant()
