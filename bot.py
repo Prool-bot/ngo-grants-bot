@@ -124,6 +124,7 @@ TG_CHANNELS = [
     ("grantovyphishky", "Грантові фішки",         False, False),
     ("houseofeurope",   "House of Europe",        False, False),
     ("grants_here",     "Гранти та можливості",   False, False),  # 20K+ підписників, Connection Agency
+    ("Mozhlyvosti",     "Можливості",             False, False),  # додано 30.12.2026: лише конкурси для України
     ("GrantUP",          "GrantUP",                True,  False),  # мікс-контент (донати, новини не про гранти) —
                                                               # строгий режим: якщо AI впаде, пост
                                                               # пропускається, а не публікується сирим
