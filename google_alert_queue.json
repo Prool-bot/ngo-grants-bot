@@ -2,7 +2,7 @@
   "https://one.kr.ua/ru/news/66883": {
     "title": "Два конкурса и по 150 тысяч гривен в качестве награды: в Кривом Роге ищут авторов ...",
     "snippet": "Кадры на вес золота: в Кривом Роге возобновили престижный конкурс профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО « ...",
-    "attempts": 311,
+    "attempts": 312,
     "added": "2026-12-17",
     "rss_html": "Кадры на вес золота: в Кривом Роге возобновили престижный <b>конкурс</b> профессионального мастерства WorldSkills Ukraine ... Конкурсы проводит ОО «&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 284,
+    "attempts": 285,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -22,7 +22,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 169,
+    "attempts": 170,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -32,7 +32,7 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 10,
+    "attempts": 11,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
@@ -41,14 +41,56 @@
     },
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
-  "https://www.artjobs.com/homepage?destination=node/5982%23comment-form&page=0%2C0%2C0%2C0%2C0%2C0%2C0": {
-    "title": "Official Art Jobs & Open Calls",
-    "snippet": "Through an extensive portfolio behind-the-scenes and a... Open Call : Founding Artists 2027, online exhibition for US artists and artisans (no entry ...",
+  "https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/": {
+    "title": "Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)",
+    "snippet": "The United Nations Development Programme (UNDP) offers a grant opportunity aimed at supporting innovative development projects across eligible countries. This funding is designed to assist NGOs and similar organizations in implementing projects that align with UNDP's objectives for sustainable development. The deadline for application submissions is not specified; interested parties should regularly check the official UNDP website for updates. The post Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam) first appeared on fundsforNGOs .",
     "attempts": 10,
     "added": "2026-12-30",
-    "rss_html": "Through an extensive portfolio behind-the-scenes and a... <b>Open Call</b>: Founding <b>Artists</b> 2027, online <b>exhibition</b> for US <b>artists</b> and artisans (no entry&nbsp;...",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/\" rel=\"nofollow\" title=\"Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)\"><img alt=\"CFPs: Environmental Resilience and Recovery Project in Ukraine\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/02/environment-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations Development Programme (UNDP) offers a grant opportunity aimed at supporting innovative development projects across eligible countries. This funding is designed to assist NGOs and similar organizations in implementing projects that align with UNDP's objectives for sustainable development. The deadline for application submissions is not specified; interested parties should regularly check the official UNDP website for updates.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/\">Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-30",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 10
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/42-how-ngos-can-raise-funds-for-digital-learning-centres-in-underserved-communities/": {
+    "title": "42. How NGOs Can Raise Funds for Digital Learning Centres in Underserved Communities",
+    "snippet": "Unlocking Digital Futures: Strategic Fundraising for Learning Centres in Underserved Communities The proliferation of digital technologies has created a chasm between those with access to information and skills and those without. For Non-Governmental Organizations (NGOs) dedicated to bridging this gap, establishing digital learning centres in underserved communities presents a critical pathway to empowerment, education, and... [Read More] The post 42. How NGOs Can Raise Funds for Digital Learning Centres in Underserved Communities first appeared on fundsforNGOs .",
+    "attempts": 10,
+    "added": "2026-12-30",
+    "rss_html": "... <b>Civil Society</b> &middot; Community Development &middot; Democracy and Good Governance ... <b>Open Call</b>: City of North Vancouver Municipal Community Grants (Canada).",
+    "search": {
+      "at": "2026-12-30",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 10
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/": {
+    "title": "10 Warning Signs of Fake Grant Opportunities and Online Funding Scams",
+    "snippet": "Unmasking Deceptive Offers: 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams For non-profit organizations, especially those operating at the grassroots level in developing countries, securing funding is often a critical lifeline. The promise of grant money can bring immense hope, enabling vital projects to reach fruition. However, in the digital age, this... [Read More] The post 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams first appeared on fundsforNGOs .",
+    "attempts": 10,
+    "added": "2026-12-30",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\" rel=\"nofollow\" title=\"10 Warning Signs of Fake Grant Opportunities and Online Funding Scams\"><img alt=\"Photo fake grant scam warning signs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-463-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Unmasking Deceptive Offers: 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams For non-profit organizations, especially those operating at the grassroots level in developing countries, securing funding is often a critical lifeline. The promise of grant money can bring immense hope, enabling vital projects to reach fruition. However, in the digital age, this...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\">10 Warning Signs of Fake Grant Opportunities and Online Funding Scams</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "search": {
+      "at": "2026-12-30",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 10
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/": {
+    "title": "Apply Now: Restoration Funding Scheme for Churches in Malta",
+    "snippet": "The Restoration Funding Scheme by Arts Council Malta aims to provide financial support for the restoration and conservation of immovable cultural property within Malta and Gozo. This opportunity is open for applications until 9 February 2027, 12:00 pm. Late submissions will not be accepted. The post Apply Now: Restoration Funding Scheme for Churches in Malta first appeared on fundsforNGOs .",
+    "attempts": 10,
+    "added": "2026-12-30",
+    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/\" rel=\"nofollow\" title=\"Apply Now: Restoration Funding Scheme for Churches in Malta\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/01/art-3-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Restoration Funding Scheme by Arts Council Malta aims to provide financial support for the restoration and conservation of immovable cultural property within Malta and Gozo. This opportunity is open for applications until 9 February 2027, 12:00 pm. Late submissions will not be accepted.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/\">Apply Now: Restoration Funding Scheme for Churches in Malta</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
       "at": "2026-12-30",
       "url": null
@@ -58,81 +100,10 @@
     "source_attempts": 10,
     "review_notified": true
   },
-  "https://www.applykite.com/positions/postdoctoral-research-grant-in-cognitive-neuroscience-and-mri-neuroimaging-l2jtuzrpqb": {
-    "title": "Postdoctoral Research Grant in Cognitive | Coimbra - ApplyKite",
-    "snippet": "Postdoctoral Research Grant in Cognitive Neuroscience and MRI Neuroimaging University of Coimbra in Portugal. Degree Level. Postdoc. Field of study.",
-    "attempts": 10,
-    "added": "2026-12-30",
-    "rss_html": "Postdoctoral <b>Research Grant</b> in Cognitive Neuroscience and MRI Neuroimaging University of Coimbra in Portugal. Degree Level. Postdoc. Field of study.",
-    "search": {
-      "at": "2026-12-30",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/": {
-    "title": "Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)",
-    "snippet": "The United Nations Development Programme (UNDP) offers a grant opportunity aimed at supporting innovative development projects across eligible countries. This funding is designed to assist NGOs and similar organizations in implementing projects that align with UNDP's objectives for sustainable development. The deadline for application submissions is not specified; interested parties should regularly check the official UNDP website for updates. The post Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam) first appeared on fundsforNGOs .",
-    "attempts": 9,
-    "added": "2026-12-30",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/\" rel=\"nofollow\" title=\"Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)\"><img alt=\"CFPs: Environmental Resilience and Recovery Project in Ukraine\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/02/environment-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations Development Programme (UNDP) offers a grant opportunity aimed at supporting innovative development projects across eligible countries. This funding is designed to assist NGOs and similar organizations in implementing projects that align with UNDP's objectives for sustainable development. The deadline for application submissions is not specified; interested parties should regularly check the official UNDP website for updates.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/undp-grant-opportunity-support-for-development-projects/\">Call for Concept Papers: Global Environment Fund Small Projects Grant Program (Vietnam)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-30",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 9
-  },
-  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/42-how-ngos-can-raise-funds-for-digital-learning-centres-in-underserved-communities/": {
-    "title": "42. How NGOs Can Raise Funds for Digital Learning Centres in Underserved Communities",
-    "snippet": "Unlocking Digital Futures: Strategic Fundraising for Learning Centres in Underserved Communities The proliferation of digital technologies has created a chasm between those with access to information and skills and those without. For Non-Governmental Organizations (NGOs) dedicated to bridging this gap, establishing digital learning centres in underserved communities presents a critical pathway to empowerment, education, and... [Read More] The post 42. How NGOs Can Raise Funds for Digital Learning Centres in Underserved Communities first appeared on fundsforNGOs .",
-    "attempts": 9,
-    "added": "2026-12-30",
-    "rss_html": "... <b>Civil Society</b> &middot; Community Development &middot; Democracy and Good Governance ... <b>Open Call</b>: City of North Vancouver Municipal Community Grants (Canada).",
-    "search": {
-      "at": "2026-12-30",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 9
-  },
-  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/": {
-    "title": "10 Warning Signs of Fake Grant Opportunities and Online Funding Scams",
-    "snippet": "Unmasking Deceptive Offers: 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams For non-profit organizations, especially those operating at the grassroots level in developing countries, securing funding is often a critical lifeline. The promise of grant money can bring immense hope, enabling vital projects to reach fruition. However, in the digital age, this... [Read More] The post 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams first appeared on fundsforNGOs .",
-    "attempts": 9,
-    "added": "2026-12-30",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\" rel=\"nofollow\" title=\"10 Warning Signs of Fake Grant Opportunities and Online Funding Scams\"><img alt=\"Photo fake grant scam warning signs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-463-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Unmasking Deceptive Offers: 10 Warning Signs of Fake Grant Opportunities and Online Funding Scams For non-profit organizations, especially those operating at the grassroots level in developing countries, securing funding is often a critical lifeline. The promise of grant money can bring immense hope, enabling vital projects to reach fruition. However, in the digital age, this...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-warning-signs-of-fake-grant-opportunities-and-online-funding-scams/\">10 Warning Signs of Fake Grant Opportunities and Online Funding Scams</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-30",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 9
-  },
-  "https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/": {
-    "title": "Apply Now: Restoration Funding Scheme for Churches in Malta",
-    "snippet": "The Restoration Funding Scheme by Arts Council Malta aims to provide financial support for the restoration and conservation of immovable cultural property within Malta and Gozo. This opportunity is open for applications until 9 February 2027, 12:00 pm. Late submissions will not be accepted. The post Apply Now: Restoration Funding Scheme for Churches in Malta first appeared on fundsforNGOs .",
-    "attempts": 9,
-    "added": "2026-12-30",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/\" rel=\"nofollow\" title=\"Apply Now: Restoration Funding Scheme for Churches in Malta\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/01/art-3-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Restoration Funding Scheme by Arts Council Malta aims to provide financial support for the restoration and conservation of immovable cultural property within Malta and Gozo. This opportunity is open for applications until 9 February 2027, 12:00 pm. Late submissions will not be accepted.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-restoration-funding-scheme-for-churches-in-malta/\">Apply Now: Restoration Funding Scheme for Churches in Malta</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
-    "search": {
-      "at": "2026-12-30",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 9,
-    "review_notified": true
-  },
   "https://www2.fundsforngos.org/fellowships/cfps-inclusive-social-services-supporting-the-rights-of-people-with-disabilities-and-mental-health-ukraine/": {
     "title": "CFPs: Inclusive Social Services Supporting the Rights of People with Disabilities and Mental Health (Ukraine)",
     "snippet": "The International Renaissance Foundation (IRF) and East Europe Foundation invite applications from regional civil society organisations for the Inclusive Social Services contest. The initiative offers grants with an optimal project budget of up to UAH 2 million to improve inclusive social services, protect the rights of people with disabilities, advance deinstitutionalisation and strengthen civil society... [Read More] The post CFPs: Inclusive Social Services Supporting the Rights of People with Disabilities and Mental Health (Ukraine) first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-inclusive-social-services-supporting-the-rights-of-people-with-disabilities-and-mental-health-ukraine/\" rel=\"nofollow\" title=\"CFPs: Inclusive Social Services Supporting the Rights of People with Disabilities and Mental Health (Ukraine)\"><img alt=\"Ukraine Mental Health Initiative for National Development Activity\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/11/mental-health-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The International Renaissance Foundation (IRF) and East Europe Foundation invite applications from regional civil society organisations for the Inclusive Social Services contest. The initiative offers grants with an optimal project budget of up to UAH 2 million to improve inclusive social services, protect the rights of people with disabilities, advance deinstitutionalisation and strengthen civil society...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/cfps-inclusive-social-services-supporting-the-rights-of-people-with-disabilities-and-mental-health-ukraine/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-inclusive-social-services-supporting-the-rights-of-people-with-disabilities-and-mental-health-ukraine/\">CFPs: Inclusive Social Services Supporting the Rights of People with Disabilities and Mental Health (Ukraine)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -141,12 +112,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/fellowships/request-for-applications-b-p-koirala-india-nepal-foundation-projects/": {
     "title": "Request for Applications: B.P. Koirala India-Nepal Foundation Projects",
     "snippet": "The B.P. Koirala India-Nepal Foundation (BPKF) invites applications from individuals and organisations for project grant support aimed at strengthening people-to-people ties between India and Nepal. Interested applicants must complete an online Google Form and submit the prescribed BPKF Application Form by email to the Foundation’s Kathmandu Secretariat. Opportunity at a Glance Opportunity: B.P. Koirala India-Nepal... [Read More] The post Request for Applications: B.P. Koirala India-Nepal Foundation Projects first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-b-p-koirala-india-nepal-foundation-projects/\" rel=\"nofollow\" title=\"Request for Applications: B.P. Koirala India-Nepal Foundation Projects\"><img alt=\"Torn paper label reading INNOVATION on a light-gray puzzle background.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/innovation-2-1-300x200.png\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The B.P. Koirala India-Nepal Foundation (BPKF) invites applications from individuals and organisations for project grant support aimed at strengthening people-to-people ties between India and Nepal. Interested applicants must complete an online Google Form and submit the prescribed BPKF Application Form by email to the Foundation’s Kathmandu Secretariat. Opportunity at a Glance Opportunity: B.P. Koirala India-Nepal...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-b-p-koirala-india-nepal-foundation-projects/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/request-for-applications-b-p-koirala-india-nepal-foundation-projects/\">Request for Applications: B.P. Koirala India-Nepal Foundation Projects</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -155,12 +126,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/fellowships/call-for-eois-support-for-national-psychological-service-reform-in-education-ukraine/": {
     "title": "Call for EOIs: Support for National Psychological Service Reform in Education (Ukraine)",
     "snippet": "UNICEF invites expressions of interest from national implementing partners to support the implementation of Ukraine’s National Psychological Service Reform in Education. The partnership aims to strengthen school-based mental health and psychosocial support (MHPSS) through standardized tools, workforce development, referral mechanisms, institutional capacity building and quality assurance. Opportunity at a Glance Opportunity: Support to Implementation of... [Read More] The post Call for EOIs: Support for National Psychological Service Reform in Education (Ukraine) first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-eois-support-for-national-psychological-service-reform-in-education-ukraine/\" rel=\"nofollow\" title=\"Call for EOIs: Support for National Psychological Service Reform in Education (Ukraine)\"><img alt=\"Agriculture Risk Management Education Partnerships Competitive Grants Program (United States)\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/06/education-3-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>UNICEF invites expressions of interest from national implementing partners to support the implementation of Ukraine’s National Psychological Service Reform in Education. The partnership aims to strengthen school-based mental health and psychosocial support (MHPSS) through standardized tools, workforce development, referral mechanisms, institutional capacity building and quality assurance. Opportunity at a Glance Opportunity: Support to Implementation of...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-eois-support-for-national-psychological-service-reform-in-education-ukraine/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-eois-support-for-national-psychological-service-reform-in-education-ukraine/\">Call for EOIs: Support for National Psychological Service Reform in Education (Ukraine)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -169,12 +140,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/fellowships/call-for-proposals-spring-feature-film-grants/": {
     "title": "Call for Proposals: Spring Feature Film Grants",
     "snippet": "The Doha Film Institute invites applications for its Spring Feature Film Grants 2027, offering creative and financial support to filmmakers developing narrative, documentary, experimental and essay films. The programme supports eligible feature film projects at different production stages, helping emerging cinematic voices bring stories that resonate with global audiences to the screen. Opportunity at a... [Read More] The post Call for Proposals: Spring Feature Film Grants first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-spring-feature-film-grants/\" rel=\"nofollow\" title=\"Call for Proposals: Spring Feature Film Grants\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/02/film-1-300x200.png\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Doha Film Institute invites applications for its Spring Feature Film Grants 2027, offering creative and financial support to filmmakers developing narrative, documentary, experimental and essay films. The programme supports eligible feature film projects at different production stages, helping emerging cinematic voices bring stories that resonate with global audiences to the screen. Opportunity at a...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-spring-feature-film-grants/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-proposals-spring-feature-film-grants/\">Call for Proposals: Spring Feature Film Grants</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -183,13 +154,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-international-donors-are-investing-in-community-led-climate-enterprises/": {
     "title": "Why International Donors Are Investing in Community-Led Climate Enterprises",
     "snippet": "The Ascendancy of Locally Driven Climate Action: Why International Donors Are Backing Community-Led Enterprises The global imperative to address climate change has seen a significant evolution in how international development funding is deployed. Increasingly, a paradigm shift is underway, moving away from solely top-down, large-scale interventions towards a more nuanced, community-centric approach. International donors are... [Read More] The post Why International Donors Are Investing in Community-Led Climate Enterprises first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "... <b>civil society</b> organizations, social enterprises, women, and young ... <b>Open Call</b>: Information Society Innovation Fund (Asia Pacific)&nbsp;...",
     "search": {
@@ -198,12 +169,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/19-understanding-impact-investing-can-ngos-benefit-from-this-alternative-funding-model/": {
     "title": "19. Understanding Impact Investing: Can NGOs Benefit from This Alternative Funding Model?",
     "snippet": "The Expanding Landscape of Impact Investing for NGOs The world of development finance is constantly evolving, and for Non-Governmental Organizations (NGOs), staying abreast of new funding models is crucial for sustained impact. Among these emerging avenues, impact investing has garnered significant attention. This approach moves beyond traditional grant-making to channel private capital towards ventures that... [Read More] The post 19. Understanding Impact Investing: Can NGOs Benefit from This Alternative Funding Model? first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/19-understanding-impact-investing-can-ngos-benefit-from-this-alternative-funding-model/\" rel=\"nofollow\" title=\"19. Understanding Impact Investing: Can NGOs Benefit from This Alternative Funding Model?\"><img alt=\"Photo Impact Investing NGOs Benefits\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-467-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Expanding Landscape of Impact Investing for NGOs The world of development finance is constantly evolving, and for Non-Governmental Organizations (NGOs), staying abreast of new funding models is crucial for sustained impact. Among these emerging avenues, impact investing has garnered significant attention. This approach moves beyond traditional grant-making to channel private capital towards ventures that...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/19-understanding-impact-investing-can-ngos-benefit-from-this-alternative-funding-model/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/19-understanding-impact-investing-can-ngos-benefit-from-this-alternative-funding-model/\">19. Understanding Impact Investing: Can NGOs Benefit from This Alternative Funding Model?</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -212,12 +183,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/43-how-ngos-can-secure-grants-for-women-led-green-enterprises/": {
     "title": "43. How NGOs Can Secure Grants for Women-Led Green Enterprises",
     "snippet": "Navigating the Funding Landscape for Women-Led Green Enterprises The intersection of gender equality and environmental sustainability presents a critical frontier for international development. As the world grapples with climate change and seeks to foster inclusive economic growth, supporting women-led businesses in the green economy has become a priority for numerous donors. For Non-Governmental Organizations (NGOs),... [Read More] The post 43. How NGOs Can Secure Grants for Women-Led Green Enterprises first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/43-how-ngos-can-secure-grants-for-women-led-green-enterprises/\" rel=\"nofollow\" title=\"43. How NGOs Can Secure Grants for Women-Led Green Enterprises\"><img alt=\"Photo NGOs grants women-led green enterprises\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-468-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Women-Led Green Enterprises The intersection of gender equality and environmental sustainability presents a critical frontier for international development. As the world grapples with climate change and seeks to foster inclusive economic growth, supporting women-led businesses in the green economy has become a priority for numerous donors. For Non-Governmental Organizations (NGOs),...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/43-how-ngos-can-secure-grants-for-women-led-green-enterprises/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/43-how-ngos-can-secure-grants-for-women-led-green-enterprises/\">43. How NGOs Can Secure Grants for Women-Led Green Enterprises</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -226,12 +197,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www2.fundsforngos.org/cat/how-to-build-your-own-database-of-potential-donors/": {
     "title": "How to Build Your Own Database of Potential Donors",
     "snippet": "Building Your Donor Database: A Step-by-Step Guide for NGOs Every successful nonprofit, from the smallest grassroots initiative to a large international organization, relies on a strong network of supporters. At the heart of this network is a well-managed database of potential donors. This isn’t just a list of names and addresses; it’s a dynamic tool... [Read More] The post How to Build Your Own Database of Potential Donors first appeared on fundsforNGOs .",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-30",
     "rss_html": "<p>Building Your Donor Database: A Step-by-Step Guide for NGOs Every successful nonprofit, from the smallest grassroots initiative to a large international organization, relies on a strong network of supporters. At the heart of this network is a well-managed database of potential donors. This isn&#8217;t just a list of names and addresses; it&#8217;s a dynamic tool...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-to-build-your-own-database-of-potential-donors/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-to-build-your-own-database-of-potential-donors/\">How to Build Your Own Database of Potential Donors</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -240,12 +211,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.youtube.com/watch?v=8ScTgijzFKs": {
     "title": "NTUT \"Beauty Professor\" Involved in $1.1 Million Research Grant Fraud via Invoice ...",
     "snippet": "NTUT \"Beauty Professor\" Involved in $1.1 Million Research Grant Fraud via Invoice Swapping! Relea... @setnews-ch54 No likes 8 views 6 min ago.",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "NTUT &quot;Beauty Professor&quot; Involved in $1.1 Million <b>Research Grant</b> Fraud via Invoice Swapping! Relea... @setnews-ch54 No likes 8 views 6 min ago.",
     "search": {
@@ -254,12 +225,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-build-your-own-database-of-potential-donors/": {
     "title": "How to Build Your Own Database of Potential Donors",
     "snippet": "Building Your Donor Database: A Step-by-Step Guide for NGOs Every successful nonprofit, from the smallest grassroots initiative to a large international organization, relies on a strong network of supporters. At the heart of this network is a well-managed database of potential donors. This isn’t just a list of names and addresses; it’s a dynamic tool... [Read More] The post How to Build Your Own Database of Potential Donors first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-build-your-own-database-of-potential-donors/\" rel=\"nofollow\" title=\"How to Build Your Own Database of Potential Donors\"><img alt=\"Photo building donor database tutorial\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-469-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Building Your Donor Database: A Step-by-Step Guide for NGOs Every successful nonprofit, from the smallest grassroots initiative to a large international organization, relies on a strong network of supporters. At the heart of this network is a well-managed database of potential donors. This isn&#8217;t just a list of names and addresses; it&#8217;s a dynamic tool...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-build-your-own-database-of-potential-donors/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-build-your-own-database-of-potential-donors/\">How to Build Your Own Database of Potential Donors</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -268,12 +239,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/": {
     "title": "12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa",
     "snippet": "Navigating Africa’s vast coastlines, intricate river systems, and numerous islands presents unique logistical challenges for Non-Governmental Organizations (NGOs) dedicated to improving lives and environments. Essential to their work, whether it’s delivering vital healthcare, responding to emergencies, or safeguarding marine ecosystems, are reliable boats, water ambulances, and specialized marine equipment. Securing funding for these crucial assets... [Read More] The post 12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/\" rel=\"nofollow\" title=\"12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa\"><img alt=\"Photo NGO marine funding Africa boats ambulances equipment\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-470-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating Africa&#8217;s vast coastlines, intricate river systems, and numerous islands presents unique logistical challenges for Non-Governmental Organizations (NGOs) dedicated to improving lives and environments. Essential to their work, whether it’s delivering vital healthcare, responding to emergencies, or safeguarding marine ecosystems, are reliable boats, water ambulances, and specialized marine equipment. Securing funding for these crucial assets...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/\">12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -282,12 +253,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/20-how-small-ngos-can-develop-low-cost-ai-projects-that-attract-international-donors/": {
     "title": "20. How Small NGOs Can Develop Low-Cost AI Projects That Attract International Donors",
     "snippet": "Cultivating Innovation: How Small NGOs Can Leverage Low-Cost AI to Capture International Donor Interest In the rapidly evolving landscape of international development, Artificial Intelligence (AI) is no longer a fringe technology but a powerful tool capable of transforming how non-governmental organizations (NGOs) operate and engage with their supporters. For small and grassroots organizations in developing... [Read More] The post 20. How Small NGOs Can Develop Low-Cost AI Projects That Attract International Donors first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/20-how-small-ngos-can-develop-low-cost-ai-projects-that-attract-international-donors/\" rel=\"nofollow\" title=\"20. How Small NGOs Can Develop Low-Cost AI Projects That Attract International Donors\"><img alt=\"Photo small NGO AI projects fundraising\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-471-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Cultivating Innovation: How Small NGOs Can Leverage Low-Cost AI to Capture International Donor Interest In the rapidly evolving landscape of international development, Artificial Intelligence (AI) is no longer a fringe technology but a powerful tool capable of transforming how non-governmental organizations (NGOs) operate and engage with their supporters. For small and grassroots organizations in developing...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/20-how-small-ngos-can-develop-low-cost-ai-projects-that-attract-international-donors/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/20-how-small-ngos-can-develop-low-cost-ai-projects-that-attract-international-donors/\">20. How Small NGOs Can Develop Low-Cost AI Projects That Attract International Donors</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -296,12 +267,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-seed-funding-for-youth-led-environmental-innovations/": {
     "title": "How NGOs Can Secure Seed Funding for Youth-Led Environmental Innovations",
     "snippet": "Securing seed funding for youth-led environmental innovations presents a significant opportunity for Non-Governmental Organizations (NGOs) to amplify the impact of young environmental leaders. These early-stage investments are crucial for transforming nascent ideas into tangible projects that address pressing environmental challenges. For small and grassroots organizations in developing countries, accessing such funding can be transformative, providing... [Read More] The post How NGOs Can Secure Seed Funding for Youth-Led Environmental Innovations first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-seed-funding-for-youth-led-environmental-innovations/\" rel=\"nofollow\" title=\"How NGOs Can Secure Seed Funding for Youth-Led Environmental Innovations\"><img alt=\"Photo NGO seed funding youth environmental innovations\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-472-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Securing seed funding for youth-led environmental innovations presents a significant opportunity for Non-Governmental Organizations (NGOs) to amplify the impact of young environmental leaders. These early-stage investments are crucial for transforming nascent ideas into tangible projects that address pressing environmental challenges. For small and grassroots organizations in developing countries, accessing such funding can be transformative, providing...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-seed-funding-for-youth-led-environmental-innovations/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-seed-funding-for-youth-led-environmental-innovations/\">How NGOs Can Secure Seed Funding for Youth-Led Environmental Innovations</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -310,12 +281,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/20-how-ngos-can-partner-with-local-banks-and-financial-institutions-to-fund-community-projects/": {
     "title": "20. How NGOs Can Partner with Local Banks and Financial Institutions to Fund Community Projects",
     "snippet": "Leveraging Local Banks for Community Project Funding: A Strategic Imperative for NGOs Non-governmental organizations (NGOs) are pivotal in driving community development, often confronting the perennial challenge of securing sustainable funding. While traditional avenues like international grants and governmental aid remain crucial, a less explored yet increasingly viable partnership lies within local banks and financial institutions.... [Read More] The post 20. How NGOs Can Partner with Local Banks and Financial Institutions to Fund Community Projects first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "The EBRD's emphasis on <b>civil society</b> collaboration to improve project implementation and impact often involves such technical exchanges. ... <b>Open Call</b>&nbsp;...",
     "search": {
@@ -324,12 +295,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/44-20-project-ideas-combining-womens-empowerment-technology-and-sustainable-livelihoods/": {
     "title": "44. 20 Project Ideas Combining Women’s Empowerment, Technology and Sustainable Livelihoods",
     "snippet": "Bridging Divides: Innovative Projects for Women’s Empowerment, Technology, and Sustainable Livelihoods The intersection of women’s empowerment, technology, and sustainable livelihoods presents a potent pathway for transformative development. As the global landscape evolves, driven by digital innovation and the urgent need for climate resilience, equipping women with the tools, skills, and market access to thrive is... [Read More] The post 44. 20 Project Ideas Combining Women’s Empowerment, Technology and Sustainable Livelihoods first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/44-20-project-ideas-combining-womens-empowerment-technology-and-sustainable-livelihoods/\" rel=\"nofollow\" title=\"44. 20 Project Ideas Combining Women’s Empowerment, Technology and Sustainable Livelihoods\"><img alt=\"Photo Women empowerment technology sustainable projects\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-474-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Bridging Divides: Innovative Projects for Women’s Empowerment, Technology, and Sustainable Livelihoods The intersection of women&#8217;s empowerment, technology, and sustainable livelihoods presents a potent pathway for transformative development. As the global landscape evolves, driven by digital innovation and the urgent need for climate resilience, equipping women with the tools, skills, and market access to thrive is...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/44-20-project-ideas-combining-womens-empowerment-technology-and-sustainable-livelihoods/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/44-20-project-ideas-combining-womens-empowerment-technology-and-sustainable-livelihoods/\">44. 20 Project Ideas Combining Women’s Empowerment, Technology and Sustainable Livelihoods</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -338,12 +309,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/cat/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/": {
     "title": "The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa",
     "snippet": "Meta Description: Navigate the complex landscape of 2027 emergency and humanitarian equipment grants in Africa with this definitive research cheat sheet. Discover key donors, funding windows, and strategic approaches for securing vital resources. Navigating the 2027 Humanitarian Equipment Funding Landscape in Africa The year 2027 presents both significant challenges and opportunities for organizations seeking grants... [Read More] The post The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa first appeared on fundsforNGOs .",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-30",
     "rss_html": "<p>Meta Description: Navigate the complex landscape of 2027 emergency and humanitarian equipment grants in Africa with this definitive research cheat sheet. Discover key donors, funding windows, and strategic approaches for securing vital resources. Navigating the 2027 Humanitarian Equipment Funding Landscape in Africa The year 2027 presents both significant challenges and opportunities for organizations seeking grants...&#160;<a href=\"https://www2.fundsforngos.org/cat/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/\">The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -352,12 +323,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www2.fundsforngos.org/fellowships/call-for-proposals-social-entrepreneurship-and-socio-economic-innovations-grants-ukraine/": {
     "title": "Call for Proposals: Social Entrepreneurship and Socio-Economic Innovations Grants ( Ukraine )",
     "snippet": "... Open Call : City of North Vancouver Municipal Community Grants (Canada) ... Civil Society Organizations in Uzbekistan. CFAs: Fulbright Teaching ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "... <b>Open Call</b>: City of North Vancouver Municipal Community Grants (Canada) ... <b>Civil Society</b> Organizations in Uzbekistan. CFAs: Fulbright Teaching&nbsp;...",
     "search": {
@@ -366,13 +337,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/18-how-ngos-can-secure-funding-for-womens-participation-in-science-technology-engineering-and-mathematics-stem/": {
     "title": "18. How NGOs Can Secure Funding for Women's Participation in Science, Technology ...",
     "snippet": "Calls for civil society partners, such as the WeSTEM 2.0 initiative ... Open Call : City of North Vancouver Municipal Community Grants (Canada).",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "Calls for <b>civil society</b> partners, such as the WeSTEM 2.0 initiative ... <b>Open Call</b>: City of North Vancouver Municipal Community Grants (Canada).",
     "search": {
@@ -381,13 +352,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/": {
     "title": "The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa",
     "snippet": "Meta Description: Navigate the complex landscape of 2027 emergency and humanitarian equipment grants in Africa with this definitive research cheat sheet. Discover key donors, funding windows, and strategic approaches for securing vital resources. Navigating the 2027 Humanitarian Equipment Funding Landscape in Africa The year 2027 presents both significant challenges and opportunities for organizations seeking grants... [Read More] The post The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/\" rel=\"nofollow\" title=\"The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa\"><img alt=\"Photo 2027 Africa humanitarian equipment grants research\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-476-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Meta Description: Navigate the complex landscape of 2027 emergency and humanitarian equipment grants in Africa with this definitive research cheat sheet. Discover key donors, funding windows, and strategic approaches for securing vital resources. Navigating the 2027 Humanitarian Equipment Funding Landscape in Africa The year 2027 presents both significant challenges and opportunities for organizations seeking grants...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/\">The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -396,12 +367,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-how-ngos-can-secure-funding-for-projects-combining-livelihoods-and-peacebuilding/": {
     "title": "21. How NGOs Can Secure Funding for Projects Combining Livelihoods and Peacebuilding",
     "snippet": "Integrating Livelihoods and Peacebuilding: A Strategic Funding Approach for NGOs The intricate link between economic well-being and lasting peace is increasingly recognized by international development and humanitarian actors. For Non-Governmental Organizations (NGOs) working in fragile and conflict-affected contexts, securing funding for projects that strategically combine livelihoods and peacebuilding initiatives presents a significant, yet achievable, challenge.... [Read More] The post 21. How NGOs Can Secure Funding for Projects Combining Livelihoods and Peacebuilding first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-how-ngos-can-secure-funding-for-projects-combining-livelihoods-and-peacebuilding/\" rel=\"nofollow\" title=\"21. How NGOs Can Secure Funding for Projects Combining Livelihoods and Peacebuilding\"><img alt=\"Photo NGO funding livelihoods peacebuilding projects\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-477-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Integrating Livelihoods and Peacebuilding: A Strategic Funding Approach for NGOs The intricate link between economic well-being and lasting peace is increasingly recognized by international development and humanitarian actors. For Non-Governmental Organizations (NGOs) working in fragile and conflict-affected contexts, securing funding for projects that strategically combine livelihoods and peacebuilding initiatives presents a significant, yet achievable, challenge....&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-how-ngos-can-secure-funding-for-projects-combining-livelihoods-and-peacebuilding/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-how-ngos-can-secure-funding-for-projects-combining-livelihoods-and-peacebuilding/\">21. How NGOs Can Secure Funding for Projects Combining Livelihoods and Peacebuilding</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -410,12 +381,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-green-business-ideas-that-ngos-can-develop-to-attract-grants-and-generate-income/": {
     "title": "15 Green Business Ideas That NGOs Can Develop to Attract Grants and Generate Income",
     "snippet": "Leveraging Green Business Models for NGO Sustainability and Impact Non-governmental organizations (NGOs) worldwide are increasingly seeking diversified funding streams beyond traditional grants to ensure long-term sustainability and enhance their operational impact. Developing green business ideas presents a powerful dual strategy: attracting specific grants focused on environmental solutions and generating earned income through commercially viable ventures.... [Read More] The post 15 Green Business Ideas That NGOs Can Develop to Attract Grants and Generate Income first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-green-business-ideas-that-ngos-can-develop-to-attract-grants-and-generate-income/\" rel=\"nofollow\" title=\"15 Green Business Ideas That NGOs Can Develop to Attract Grants and Generate Income\"><img alt=\"Photo green business ideas for NGOs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-478-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Leveraging Green Business Models for NGO Sustainability and Impact Non-governmental organizations (NGOs) worldwide are increasingly seeking diversified funding streams beyond traditional grants to ensure long-term sustainability and enhance their operational impact. Developing green business ideas presents a powerful dual strategy: attracting specific grants focused on environmental solutions and generating earned income through commercially viable ventures....&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-green-business-ideas-that-ngos-can-develop-to-attract-grants-and-generate-income/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-green-business-ideas-that-ngos-can-develop-to-attract-grants-and-generate-income/\">15 Green Business Ideas That NGOs Can Develop to Attract Grants and Generate Income</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -424,12 +395,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-15-ways-ngos-can-engage-businesses-beyond-traditional-csr-donations/": {
     "title": "21. 15 Ways NGOs Can Engage Businesses Beyond Traditional CSR Donations",
     "snippet": "Shifting the Paradigm: Beyond the Donation Box – 15 Ways NGOs Can Forge Deeper Business Partnerships The landscape of non-profit engagement with the private sector is evolving rapidly. While Corporate Social Responsibility (CSR) donations have long been a cornerstone of this relationship, a more dynamic and mutually beneficial approach is emerging. This shift is driven... [Read More] The post 21. 15 Ways NGOs Can Engage Businesses Beyond Traditional CSR Donations first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-15-ways-ngos-can-engage-businesses-beyond-traditional-csr-donations/\" rel=\"nofollow\" title=\"21. 15 Ways NGOs Can Engage Businesses Beyond Traditional CSR Donations\"><img alt=\"Photo NGO business engagement strategies beyond CSR donations\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"240\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-479-300x240.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Shifting the Paradigm: Beyond the Donation Box – 15 Ways NGOs Can Forge Deeper Business Partnerships The landscape of non-profit engagement with the private sector is evolving rapidly. While Corporate Social Responsibility (CSR) donations have long been a cornerstone of this relationship, a more dynamic and mutually beneficial approach is emerging. This shift is driven...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-15-ways-ngos-can-engage-businesses-beyond-traditional-csr-donations/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/21-15-ways-ngos-can-engage-businesses-beyond-traditional-csr-donations/\">21. 15 Ways NGOs Can Engage Businesses Beyond Traditional CSR Donations</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -438,12 +409,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/45-how-ngos-can-access-funding-for-community-based-peacebuilding-and-conflict-resolution/": {
     "title": "45. How NGOs Can Access Funding for Community-Based Peacebuilding and Conflict Resolution",
     "snippet": "Navigating the Funding Landscape for Community-Based Peacebuilding Securing funding for community-based peacebuilding and conflict resolution initiatives is a critical challenge for Non-Governmental Organizations (NGOs), particularly those operating at the grassroots level in developing countries. These organizations often work in the most challenging environments, addressing the root causes of conflict and fostering sustainable peace through localized,... [Read More] The post 45. How NGOs Can Access Funding for Community-Based Peacebuilding and Conflict Resolution first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "This program explicitly welcomes applications from US or foreign not-for-profit organizations, <b>civil society</b> ... <b>Open Call</b>: Information Society&nbsp;...",
     "search": {
@@ -452,12 +423,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www2.fundsforngos.org/cat/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/": {
     "title": "How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities",
     "snippet": "From Brainstorm to Budget: Transforming Untapped Project Ideas into Fundable Initiatives Many dedicated NGOs begin with a spark of passion and a powerful vision for change. Yet, a common hurdle for these organizations, especially those rooted in communities and operating with limited resources, is the journey from a compelling project idea to securing the necessary... [Read More] The post How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities first appeared on fundsforNGOs .",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-30",
     "rss_html": "<p>From Brainstorm to Budget: Transforming Untapped Project Ideas into Fundable Initiatives Many dedicated NGOs begin with a spark of passion and a powerful vision for change. Yet, a common hurdle for these organizations, especially those rooted in communities and operating with limited resources, is the journey from a compelling project idea to securing the necessary...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/\">How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -466,12 +437,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www.opencallartist.com/o/c7f2cf87-3621-41a9-a756-70665c907f02/concurso-nuevos-creadores-2026-pintura-y-escultura": {
     "title": "Concurso Nuevos Creadores 2026: Pintura y Escultura - Call for Artists - OpenCall | Artist",
     "snippet": "Concurso Nuevos Creadores 2026: Pintura y Escultura. New Creators Competition 2026: Painting and Sculpture. An open call . Artists aged 14 to 35 ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "Concurso Nuevos Creadores 2026: Pintura y Escultura. New Creators Competition 2026: Painting and Sculpture. An <b>open call</b>. <b>Artists</b> aged 14 to 35&nbsp;...",
     "search": {
@@ -480,13 +451,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://opportuning.art/opportunity/0636b572-1653-4bfa-9564-aa7a24e8420e": {
     "title": "2028 Exhibition Gallery Application · Deadline 31 Dec 2026 | Opportuning",
     "snippet": "2028 Exhibition Gallery Application. Open call opportunity. Deadline: 2026-12-31. Found by Opportuning. This is one of 9,056 open calls for artists ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "2028 <b>Exhibition</b> Gallery Application. <b>Open call</b> opportunity. Deadline: 2026-12-31. Found by Opportuning. This is one of 9,056 open calls for <b>artists</b>&nbsp;...",
     "search": {
@@ -495,13 +466,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www.youtube.com/watch?v=w8GRI9HNypo": {
     "title": "OBC PhD Fellowship : ₹37,000 Mahina, 2,506 Scholars Ko Mila - YouTube",
     "snippet": "... #ResearchScholar #PhDLife. OBC PhD Fellowship : ₹37,000 Mahina, 2,506 Scholars Ko Mila. @labtechinnovations No likes 4 views 7 min ago. #PhD. more.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "... #ResearchScholar #PhDLife. OBC <b>PhD Fellowship</b>: ₹37,000 Mahina, 2,506 Scholars Ko Mila. @labtechinnovations No likes 4 views 7 min ago. #PhD. more.",
     "search": {
@@ -510,12 +481,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.youtube.com/playlist?list=PLe-hLZngzcoQ": {
     "title": "Labtech Innovations - PhD Fellowship & Scholarship Guide - YouTube",
     "snippet": "PhD fellowship , JRF, scholarship aur research funding guides — eligibility, stipend, last dates aur application process, Hinglish me. ...more",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<b>PhD fellowship</b>, JRF, scholarship aur research funding guides — eligibility, stipend, last dates aur application process, Hinglish me. ...more",
     "search": {
@@ -524,22 +495,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.bssnews.net/others/461867": {
     "title": "Govt to prioritise research, make all-out efforts to increase funding for research: Muhit | Others",
     "snippet": "The state minister made the remarks as the chief guest at a research grant announcement ceremony at the Bangladesh Medical Research Council (BMRC) in ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "The state minister made the remarks as the chief guest at a <b>research grant</b> announcement ceremony at the Bangladesh Medical Research Council (BMRC) in&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/": {
     "title": "How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities",
     "snippet": "From Brainstorm to Budget: Transforming Untapped Project Ideas into Fundable Initiatives Many dedicated NGOs begin with a spark of passion and a powerful vision for change. Yet, a common hurdle for these organizations, especially those rooted in communities and operating with limited resources, is the journey from a compelling project idea to securing the necessary... [Read More] The post How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/\" rel=\"nofollow\" title=\"How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities\"><img alt=\"Photo NGO project funding strategies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-481-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>From Brainstorm to Budget: Transforming Untapped Project Ideas into Fundable Initiatives Many dedicated NGOs begin with a spark of passion and a powerful vision for change. Yet, a common hurdle for these organizations, especially those rooted in communities and operating with limited resources, is the journey from a compelling project idea to securing the necessary...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-turn-your-ngos-unfunded-project-ideas-into-funding-opportunities/\">How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -548,12 +519,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-step-by-step-grant-readiness-checklist-for-ngos-seeking-mobile-clinics-and-outreach-vehicles-in-south-asia/": {
     "title": "A Step-by-Step Grant Readiness Checklist for NGOs Seeking Mobile Clinics and Outreach Vehicles in South Asia",
     "snippet": "Understanding the Need: Why Mobile Clinics and Outreach Vehicles Are Crucial in South Asia South Asia, a region characterized by its vast and diverse populations, presents unique challenges in healthcare access. Millions live in remote rural areas, urban slums, or geographically isolated communities where fixed healthcare facilities are scarce, inaccessible, or overburdened. For Non-Governmental Organizations... [Read More] The post A Step-by-Step Grant Readiness Checklist for NGOs Seeking Mobile Clinics and Outreach Vehicles in South Asia first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-step-by-step-grant-readiness-checklist-for-ngos-seeking-mobile-clinics-and-outreach-vehicles-in-south-asia/\" rel=\"nofollow\" title=\"A Step-by-Step Grant Readiness Checklist for NGOs Seeking Mobile Clinics and Outreach Vehicles in South Asia\"><img alt=\"Photo NGO mobile clinic grant checklist South Asia\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"187\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-482-300x187.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Need: Why Mobile Clinics and Outreach Vehicles Are Crucial in South Asia South Asia, a region characterized by its vast and diverse populations, presents unique challenges in healthcare access. Millions live in remote rural areas, urban slums, or geographically isolated communities where fixed healthcare facilities are scarce, inaccessible, or overburdened. For Non-Governmental Organizations...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-step-by-step-grant-readiness-checklist-for-ngos-seeking-mobile-clinics-and-outreach-vehicles-in-south-asia/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-step-by-step-grant-readiness-checklist-for-ngos-seeking-mobile-clinics-and-outreach-vehicles-in-south-asia/\">A Step-by-Step Grant Readiness Checklist for NGOs Seeking Mobile Clinics and Outreach Vehicles in South Asia</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -562,12 +533,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-15-innovative-project-ideas-for-preventing-violent-extremism-through-community-development/": {
     "title": "22. 15 Innovative Project Ideas for Preventing Violent Extremism Through Community Development",
     "snippet": "Fostering Resilient Communities: Fifteen Innovative Approaches to Preventing Violent Extremism Preventing violent extremism (PVE) is a complex global challenge that requires multifaceted, community-centered solutions. While security measures play a role, evidence increasingly highlights the critical importance of grassroots development initiatives that address underlying drivers of radicalization and foster social cohesion. NGOs, particularly those operating at... [Read More] The post 22. 15 Innovative Project Ideas for Preventing Violent Extremism Through Community Development first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-15-innovative-project-ideas-for-preventing-violent-extremism-through-community-development/\" rel=\"nofollow\" title=\"22. 15 Innovative Project Ideas for Preventing Violent Extremism Through Community Development\"><img alt=\"Photo community development violent extremism prevention projects\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-483-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Fostering Resilient Communities: Fifteen Innovative Approaches to Preventing Violent Extremism Preventing violent extremism (PVE) is a complex global challenge that requires multifaceted, community-centered solutions. While security measures play a role, evidence increasingly highlights the critical importance of grassroots development initiatives that address underlying drivers of radicalization and foster social cohesion. NGOs, particularly those operating at...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-15-innovative-project-ideas-for-preventing-violent-extremism-through-community-development/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-15-innovative-project-ideas-for-preventing-violent-extremism-through-community-development/\">22. 15 Innovative Project Ideas for Preventing Violent Extremism Through Community Development</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -576,12 +547,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-find-corporate-partners-for-water-sanitation-and-community-infrastructure-projects/": {
     "title": "How NGOs Can Find Corporate Partners for Water, Sanitation and Community Infrastructure Projects",
     "snippet": "Identifying Corporate Allies: Strategic Alignment for WASH and Infrastructure Projects For non-governmental organizations (NGOs) dedicated to improving water access, sanitation, and community infrastructure, securing corporate partnerships can be a transformative catalyst. This collaboration offers not only financial resources but also access to expertise, networks, and a broader platform for impact. However, navigating the landscape of... [Read More] The post How NGOs Can Find Corporate Partners for Water, Sanitation and Community Infrastructure Projects first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-find-corporate-partners-for-water-sanitation-and-community-infrastructure-projects/\" rel=\"nofollow\" title=\"How NGOs Can Find Corporate Partners for Water, Sanitation and Community Infrastructure Projects\"><img alt=\"Photo NGO corporate partnerships water sanitation projects\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-484-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Identifying Corporate Allies: Strategic Alignment for WASH and Infrastructure Projects For non-governmental organizations (NGOs) dedicated to improving water access, sanitation, and community infrastructure, securing corporate partnerships can be a transformative catalyst. This collaboration offers not only financial resources but also access to expertise, networks, and a broader platform for impact. However, navigating the landscape of...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-find-corporate-partners-for-water-sanitation-and-community-infrastructure-projects/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-find-corporate-partners-for-water-sanitation-and-community-infrastructure-projects/\">How NGOs Can Find Corporate Partners for Water, Sanitation and Community Infrastructure Projects</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -590,12 +561,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-how-ngos-can-secure-corporate-donations-of-computers-vehicles-and-essential-equipment/": {
     "title": "22. How NGOs Can Secure Corporate Donations of Computers, Vehicles and Essential Equipment",
     "snippet": "Navigating Corporate In-Kind Donations: A Strategic Guide for NGOs The landscape of non-profit operations in developing countries is often characterized by resource constraints, where even essential tools can pose significant financial hurdles. Securing donations of computers, vehicles, and other vital equipment from corporations can be a transformative strategy for Non-Governmental Organizations (NGOs), particularly small and... [Read More] The post 22. How NGOs Can Secure Corporate Donations of Computers, Vehicles and Essential Equipment first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-how-ngos-can-secure-corporate-donations-of-computers-vehicles-and-essential-equipment/\" rel=\"nofollow\" title=\"22. How NGOs Can Secure Corporate Donations of Computers, Vehicles and Essential Equipment\"><img alt=\"Photo NGO corporate donations computers vehicles equipment\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-485-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating Corporate In-Kind Donations: A Strategic Guide for NGOs The landscape of non-profit operations in developing countries is often characterized by resource constraints, where even essential tools can pose significant financial hurdles. Securing donations of computers, vehicles, and other vital equipment from corporations can be a transformative strategy for Non-Governmental Organizations (NGOs), particularly small and...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-how-ngos-can-secure-corporate-donations-of-computers-vehicles-and-essential-equipment/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/22-how-ngos-can-secure-corporate-donations-of-computers-vehicles-and-essential-equipment/\">22. How NGOs Can Secure Corporate Donations of Computers, Vehicles and Essential Equipment</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -604,12 +575,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/46-how-ngos-can-use-community-data-and-local-evidence-to-strengthen-grant-applications/": {
     "title": "46. How NGOs Can Use Community Data and Local Evidence to Strengthen Grant Applications",
     "snippet": "Establishing Urgency with Local Data Grantmakers increasingly demand robust evidence to justify funding requests. For NGOs, particularly those operating at the grassroots level in developing countries, demonstrating a clear and pressing need is paramount. This isn’t just about stating a problem; it’s about quantifying it and illustrating its immediate impact on the community. Local quantitative... [Read More] The post 46. How NGOs Can Use Community Data and Local Evidence to Strengthen Grant Applications first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/46-how-ngos-can-use-community-data-and-local-evidence-to-strengthen-grant-applications/\" rel=\"nofollow\" title=\"46. How NGOs Can Use Community Data and Local Evidence to Strengthen Grant Applications\"><img alt=\"Photo NGOs community data grant applications\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-486-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Establishing Urgency with Local Data Grantmakers increasingly demand robust evidence to justify funding requests. For NGOs, particularly those operating at the grassroots level in developing countries, demonstrating a clear and pressing need is paramount. This isn&#8217;t just about stating a problem; it&#8217;s about quantifying it and illustrating its immediate impact on the community. Local quantitative...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/46-how-ngos-can-use-community-data-and-local-evidence-to-strengthen-grant-applications/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/46-how-ngos-can-use-community-data-and-local-evidence-to-strengthen-grant-applications/\">46. How NGOs Can Use Community Data and Local Evidence to Strengthen Grant Applications</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -618,12 +589,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-approach-international-donors-for-the-first-time/": {
     "title": "How to Approach International Donors for the First Time",
     "snippet": "Understanding the Donor Landscape Approaching an international donor for the first time can feel like navigating uncharted waters. For small and grassroots organizations in developing countries, securing international funding is often crucial for expanding impact and sustaining vital programs. However, the sheer diversity of potential donors and their specific requirements can be daunting. The key... [Read More] The post How to Approach International Donors for the First Time first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-approach-international-donors-for-the-first-time/\" rel=\"nofollow\" title=\"How to Approach International Donors for the First Time\"><img alt=\"Photo approaching international donors first time\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-487-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Donor Landscape Approaching an international donor for the first time can feel like navigating uncharted waters. For small and grassroots organizations in developing countries, securing international funding is often crucial for expanding impact and sustaining vital programs. However, the sheer diversity of potential donors and their specific requirements can be daunting. The key...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-approach-international-donors-for-the-first-time/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-approach-international-donors-for-the-first-time/\">How to Approach International Donors for the First Time</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -632,12 +603,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.ukr.net/ru/news/details/society/121211785.html": {
     "title": "В Україні стартував прийом заявок на конкурс учнівських робіт про Голокост - Ukr.net",
     "snippet": "В Україні стартував прийом заявок на конкурс учнівських робіт про Голокост ... Час обрали на честь року київської прем'єри твору – 1916- го . Також ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "В <b>Україні</b> стартував <b>прийом заявок</b> на конкурс учнівських робіт про Голокост ... Час обрали на честь року київської прем'єри твору – 1916-<b>го</b>. Також&nbsp;...",
     "search": {
@@ -646,23 +617,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://dubno.rayon.in.ua/news/1127127-shhe-troje-veteraniv-iz-dubenskoyi-gromadi-otrimali-po-95-tisiac-griven-na-pobutovu-texniku": {
     "title": "Троє ветеранів із Дубенської громади отримали по 95 тисяч гривень на побутову техніку",
     "snippet": "Виплати здійснюють у межах спільного проєкту Кабінету Міністрів України та Товариства Червоного Хреста України . « Програма спрямована на підтримку ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "Виплати здійснюють у межах спільного проєкту Кабінету Міністрів <b>України</b> та Товариства Червоного Хреста <b>України</b>. «<b>Програма</b> спрямована на підтримку&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://hk.jooble.org/jdp/1942830513073824365": {
     "title": "Hong Kong PhD Fellowship Scheme 2027/28 - Fully Funded PhD Opportunities - Jooble HK",
     "snippet": "香港 Archpedia 的 Hong Kong PhD Fellowship Scheme 2027/28 - Fully Funded PhD Opportunities (全职) 職缺。 與 Jooble 一起探索新的職涯機會.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "香港 Archpedia 的 Hong Kong <b>PhD Fellowship</b> Scheme 2027/28 - Fully Funded PhD Opportunities (全职) 職缺。 與 Jooble 一起探索新的職涯機會.",
     "search": {
@@ -671,22 +642,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://insurancenewsnet.com/oarticle/researchers-work-from-national-center-for-geriatrics-and-gerontology-focuses-on-blood-proteins-nonlinear-association-between-hemoglobin-levels-and-incident-disability-in-older-adults-mediat": {
     "title": "Researchers' Work from National Center for Geriatrics and Gerontology Focuses on Blood ...",
     "snippet": "Longitudinal observational study.” Funders for this research include Health Labor Sciences research grant from the Japanese Ministry of Health , Labor ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "Longitudinal observational study.” Funders for this research include Health Labor Sciences <b>research grant</b> from the Japanese Ministry of Health , Labor&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/from-flood-vulnerability-to-a-compelling-rescue-boat-grant-proposal-in-bangladesh-case-study/": {
     "title": "From Flood Vulnerability to a Compelling Rescue Boat Grant Proposal in Bangladesh (Case Study)",
     "snippet": "Meta Description: Learn how to craft a winning rescue boat grant proposal for Bangladesh, drawing lessons from recent flood crises and highlighting critical needs. This case study offers practical advice for NGOs seeking funding for vital disaster response equipment. Understanding Bangladesh’s Enduring Flood Vulnerability Bangladesh, a nation intrinsically linked to its mighty rivers, faces a... [Read More] The post From Flood Vulnerability to a Compelling Rescue Boat Grant Proposal in Bangladesh (Case Study) first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/from-flood-vulnerability-to-a-compelling-rescue-boat-grant-proposal-in-bangladesh-case-study/\" rel=\"nofollow\" title=\"From Flood Vulnerability to a Compelling Rescue Boat Grant Proposal in Bangladesh (Case Study)\"><img alt=\"Photo Bangladesh flood rescue boat grant proposal\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-488-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Meta Description: Learn how to craft a winning rescue boat grant proposal for Bangladesh, drawing lessons from recent flood crises and highlighting critical needs. This case study offers practical advice for NGOs seeking funding for vital disaster response equipment. Understanding Bangladesh&#8217;s Enduring Flood Vulnerability Bangladesh, a nation intrinsically linked to its mighty rivers, faces a...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/from-flood-vulnerability-to-a-compelling-rescue-boat-grant-proposal-in-bangladesh-case-study/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/from-flood-vulnerability-to-a-compelling-rescue-boat-grant-proposal-in-bangladesh-case-study/\">From Flood Vulnerability to a Compelling Rescue Boat Grant Proposal in Bangladesh (Case Study)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -695,12 +666,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www2.fundsforngos.org/cat/23-how-ngos-can-raise-funds-for-youth-entrepreneurship-in-conflict-affected-communities/": {
     "title": "23. How NGOs Can Raise Funds for Youth Entrepreneurship in Conflict-Affected Communities",
     "snippet": "Strategic Donor Engagement for Youth Entrepreneurship in Conflict Zones The imperative to foster youth entrepreneurship in conflict-affected communities is not merely a developmental aspiration; it is a critical pathway to sustainable peace, economic recovery, and social reintegration. Young people in these volatile environments often possess immense potential, creativity, and a deep understanding of local needs,... [Read More] The post 23. How NGOs Can Raise Funds for Youth Entrepreneurship in Conflict-Affected Communities first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "<p>Strategic Donor Engagement for Youth Entrepreneurship in Conflict Zones The imperative to foster youth entrepreneurship in conflict-affected communities is not merely a developmental aspiration; it is a critical pathway to sustainable peace, economic recovery, and social reintegration. Young people in these volatile environments often possess immense potential, creativity, and a deep understanding of local needs,...&#160;<a href=\"https://www2.fundsforngos.org/cat/23-how-ngos-can-raise-funds-for-youth-entrepreneurship-in-conflict-affected-communities/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/23-how-ngos-can-raise-funds-for-youth-entrepreneurship-in-conflict-affected-communities/\">23. How NGOs Can Raise Funds for Youth Entrepreneurship in Conflict-Affected Communities</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -709,12 +680,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/23-how-ngos-can-develop-employee-volunteering-partnerships-with-companies/": {
     "title": "23. How NGOs Can Develop Employee Volunteering Partnerships with Companies",
     "snippet": "Laying the Foundation: Needs Assessment and Strategic Alignment Developing successful employee volunteering partnerships with companies requires a clear-eyed understanding of an NGO’s genuine needs and a strategic approach to aligning these with corporate objectives. This initial phase is critical for building a foundation of mutual benefit and long-term sustainability. For small and grassroots organizations in... [Read More] The post 23. How NGOs Can Develop Employee Volunteering Partnerships with Companies first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/23-how-ngos-can-develop-employee-volunteering-partnerships-with-companies/\" rel=\"nofollow\" title=\"23. How NGOs Can Develop Employee Volunteering Partnerships with Companies\"><img alt=\"Photo NGO employee volunteering partnerships companies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-491-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Laying the Foundation: Needs Assessment and Strategic Alignment Developing successful employee volunteering partnerships with companies requires a clear-eyed understanding of an NGO&#8217;s genuine needs and a strategic approach to aligning these with corporate objectives. This initial phase is critical for building a foundation of mutual benefit and long-term sustainability. For small and grassroots organizations in...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/23-how-ngos-can-develop-employee-volunteering-partnerships-with-companies/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/23-how-ngos-can-develop-employee-volunteering-partnerships-with-companies/\">23. How NGOs Can Develop Employee Volunteering Partnerships with Companies</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -723,12 +694,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/47-how-ngos-can-develop-monitoring-and-evaluation-systems-on-a-limited-budget/": {
     "title": "47. How NGOs Can Develop Monitoring and Evaluation Systems on a Limited Budget",
     "snippet": "Prioritizing Impact: Building Effective M&E on a Lean Budget Developing robust Monitoring and Evaluation (M&E) systems is crucial for Non-Governmental Organizations (NGOs), especially those operating in resource-constrained environments. While the ideal scenario often involves substantial investment, evidence-based practices demonstrate that effective M&E is achievable even on a limited budget. The key lies in strategic prioritization,... [Read More] The post 47. How NGOs Can Develop Monitoring and Evaluation Systems on a Limited Budget first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/47-how-ngos-can-develop-monitoring-and-evaluation-systems-on-a-limited-budget/\" rel=\"nofollow\" title=\"47. How NGOs Can Develop Monitoring and Evaluation Systems on a Limited Budget\"><img alt=\"Photo NGO monitoring evaluation budget tips\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-492-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Prioritizing Impact: Building Effective M&#038;E on a Lean Budget Developing robust Monitoring and Evaluation (M&#038;E) systems is crucial for Non-Governmental Organizations (NGOs), especially those operating in resource-constrained environments. While the ideal scenario often involves substantial investment, evidence-based practices demonstrate that effective M&#038;E is achievable even on a limited budget. The key lies in strategic prioritization,...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/47-how-ngos-can-develop-monitoring-and-evaluation-systems-on-a-limited-budget/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/47-how-ngos-can-develop-monitoring-and-evaluation-systems-on-a-limited-budget/\">47. How NGOs Can Develop Monitoring and Evaluation Systems on a Limited Budget</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -737,12 +708,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www2.fundsforngos.org/cat/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/": {
     "title": "10 Sample Emails NGOs Can Use to Introduce Themselves to Donors",
     "snippet": "Why an Introduction Email is Your First Impression For any Non-Governmental Organisation (NGO), especially those operating at the grassroots level in developing countries, securing consistent funding is paramount to sustaining and expanding their vital work. While many NGOs excel at programme delivery and community engagement, the art of introducing themselves effectively to potential donors can... [Read More] The post 10 Sample Emails NGOs Can Use to Introduce Themselves to Donors first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-30",
     "rss_html": "<p>Why an Introduction Email is Your First Impression For any Non-Governmental Organisation (NGO), especially those operating at the grassroots level in developing countries, securing consistent funding is paramount to sustaining and expanding their vital work. While many NGOs excel at programme delivery and community engagement, the art of introducing themselves effectively to potential donors can...&#160;<a href=\"https://www2.fundsforngos.org/cat/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/\">10 Sample Emails NGOs Can Use to Introduce Themselves to Donors</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -751,22 +722,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://7dniv.rv.ua/suspilstvo/zhytlo-veteranam-sarnenska-hromada/": {
     "title": "Семеро ветеранів Сарненської громади цьогоріч придбали власне житло",
     "snippet": "Програма підтримки діє для людей, які повністю або частково втрат… ... Українські колядки та віншування звучали 27 грудня у Дубенському міському ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<b>Програма</b> підтримки діє для людей, які повністю або частково втрат… ... Українські колядки та віншування звучали 27 грудня у Дубенському міському&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/": {
     "title": "10 Sample Emails NGOs Can Use to Introduce Themselves to Donors",
     "snippet": "Why an Introduction Email is Your First Impression For any Non-Governmental Organisation (NGO), especially those operating at the grassroots level in developing countries, securing consistent funding is paramount to sustaining and expanding their vital work. While many NGOs excel at programme delivery and community engagement, the art of introducing themselves effectively to potential donors can... [Read More] The post 10 Sample Emails NGOs Can Use to Introduce Themselves to Donors first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/\" rel=\"nofollow\" title=\"10 Sample Emails NGOs Can Use to Introduce Themselves to Donors\"><img alt=\"Photo NGO introduction email templates to donors\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-493-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Why an Introduction Email is Your First Impression For any Non-Governmental Organisation (NGO), especially those operating at the grassroots level in developing countries, securing consistent funding is paramount to sustaining and expanding their vital work. While many NGOs excel at programme delivery and community engagement, the art of introducing themselves effectively to potential donors can...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-sample-emails-ngos-can-use-to-introduce-themselves-to-donors/\">10 Sample Emails NGOs Can Use to Introduce Themselves to Donors</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -775,12 +746,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-beginners-guide-to-securing-international-grants-for-disaster-preparedness-and-emergency-equipment-in-south-asia-in-2027/": {
     "title": "A Beginner’s Guide to Securing International Grants for Disaster Preparedness and Emergency Equipment in South Asia in 2027",
     "snippet": "Understanding the Landscape of International Disaster Preparedness Grants in South Asia for 2027 Securing international grants for disaster preparedness and emergency equipment in South Asia in 2027 requires a strategic approach, particularly for beginners. The region, prone to a wide array of natural hazards, consistently receives attention and funding from international bodies dedicated to enhancing... [Read More] The post A Beginner’s Guide to Securing International Grants for Disaster Preparedness and Emergency Equipment in South Asia in 2027 first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-beginners-guide-to-securing-international-grants-for-disaster-preparedness-and-emergency-equipment-in-south-asia-in-2027/\" rel=\"nofollow\" title=\"A Beginner’s Guide to Securing International Grants for Disaster Preparedness and Emergency Equipment in South Asia in 2027\"><img alt=\"Photo International grants disaster preparedness South Asia 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-494-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Understanding the Landscape of International Disaster Preparedness Grants in South Asia for 2027 Securing international grants for disaster preparedness and emergency equipment in South Asia in 2027 requires a strategic approach, particularly for beginners. The region, prone to a wide array of natural hazards, consistently receives attention and funding from international bodies dedicated to enhancing...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-beginners-guide-to-securing-international-grants-for-disaster-preparedness-and-emergency-equipment-in-south-asia-in-2027/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/a-beginners-guide-to-securing-international-grants-for-disaster-preparedness-and-emergency-equipment-in-south-asia-in-2027/\">A Beginner’s Guide to Securing International Grants for Disaster Preparedness and Emergency Equipment in South Asia in 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -789,12 +760,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-access-funding-for-child-friendly-justice-systems/": {
     "title": "24. How NGOs Can Access Funding for Child-Friendly Justice Systems",
     "snippet": "Navigating the Funding Landscape for Child-Friendly Justice Systems Securing funding for initiatives that promote child-friendly justice systems presents a unique set of challenges and opportunities for non-governmental organizations (NGOs), particularly those operating at the grassroots level in developing countries. The global discourse around child rights and protection has increasingly emphasized the need for legal and... [Read More] The post 24. How NGOs Can Access Funding for Child-Friendly Justice Systems first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-access-funding-for-child-friendly-justice-systems/\" rel=\"nofollow\" title=\"24. How NGOs Can Access Funding for Child-Friendly Justice Systems\"><img alt=\"Photo NGO funding child-friendly justice systems\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-495-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Child-Friendly Justice Systems Securing funding for initiatives that promote child-friendly justice systems presents a unique set of challenges and opportunities for non-governmental organizations (NGOs), particularly those operating at the grassroots level in developing countries. The global discourse around child rights and protection has increasingly emphasized the need for legal and...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-access-funding-for-child-friendly-justice-systems/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-access-funding-for-child-friendly-justice-systems/\">24. How NGOs Can Access Funding for Child-Friendly Justice Systems</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -803,12 +774,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-access-funding-for-anticipatory-action-and-disaster-preparedness/": {
     "title": "How African NGOs Can Access Funding for Anticipatory Action and Disaster Preparedness",
     "snippet": "Navigating the Funding Landscape for Anticipatory Action and Disaster Preparedness in Africa The imperative for African NGOs to shift from reactive disaster response to proactive anticipatory action and robust disaster preparedness is undeniable. As climate change intensifies extreme weather events, and humanitarian needs escalate, securing dedicated funding for these preventative measures is paramount. Fortunately, a... [Read More] The post How African NGOs Can Access Funding for Anticipatory Action and Disaster Preparedness first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-access-funding-for-anticipatory-action-and-disaster-preparedness/\" rel=\"nofollow\" title=\"How African NGOs Can Access Funding for Anticipatory Action and Disaster Preparedness\"><img alt=\"Photo African NGOs anticipatory action funding\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"178\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-496-300x178.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Navigating the Funding Landscape for Anticipatory Action and Disaster Preparedness in Africa The imperative for African NGOs to shift from reactive disaster response to proactive anticipatory action and robust disaster preparedness is undeniable. As climate change intensifies extreme weather events, and humanitarian needs escalate, securing dedicated funding for these preventative measures is paramount. Fortunately, a...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-access-funding-for-anticipatory-action-and-disaster-preparedness/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-access-funding-for-anticipatory-action-and-disaster-preparedness/\">How African NGOs Can Access Funding for Anticipatory Action and Disaster Preparedness</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -817,12 +788,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-approach-family-foundations-for-small-and-flexible-grants/": {
     "title": "24. How NGOs Can Approach Family Foundations for Small and Flexible Grants",
     "snippet": "Cultivating Connections: A Strategic Approach to Securing Small, Flexible Grants from Family Foundations For many Non-Governmental Organizations (NGOs), particularly those operating at the grassroots level in developing countries, securing consistent and flexible funding is paramount to sustained impact. While large institutional donors and government grants often dominate discussions, a significant and often overlooked avenue for... [Read More] The post 24. How NGOs Can Approach Family Foundations for Small and Flexible Grants first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-approach-family-foundations-for-small-and-flexible-grants/\" rel=\"nofollow\" title=\"24. How NGOs Can Approach Family Foundations for Small and Flexible Grants\"><img alt=\"Photo NGOs family foundations small grants approach\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"225\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-497-300x225.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Cultivating Connections: A Strategic Approach to Securing Small, Flexible Grants from Family Foundations For many Non-Governmental Organizations (NGOs), particularly those operating at the grassroots level in developing countries, securing consistent and flexible funding is paramount to sustained impact. While large institutional donors and government grants often dominate discussions, a significant and often overlooked avenue for...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-approach-family-foundations-for-small-and-flexible-grants/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-approach-family-foundations-for-small-and-flexible-grants/\">24. How NGOs Can Approach Family Foundations for Small and Flexible Grants</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -831,12 +802,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/48-how-small-ngos-can-form-consortiums-to-compete-for-larger-international-grants/": {
     "title": "48. How Small NGOs Can Form Consortiums to Compete for Larger International Grants",
     "snippet": "The Power of Unity: How Small NGOs Can Access Larger International Grants Through Consortiums The landscape of international development funding is often characterized by large-scale grants designed to tackle complex, multi-faceted challenges. For small and grassroots Non-Governmental Organizations (NGOs) operating in developing countries, these substantial funding opportunities can seem out of reach due to limited... [Read More] The post 48. How Small NGOs Can Form Consortiums to Compete for Larger International Grants first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/48-how-small-ngos-can-form-consortiums-to-compete-for-larger-international-grants/\" rel=\"nofollow\" title=\"48. How Small NGOs Can Form Consortiums to Compete for Larger International Grants\"><img alt=\"Photo Small NGO consortium international grants\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-498-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Power of Unity: How Small NGOs Can Access Larger International Grants Through Consortiums The landscape of international development funding is often characterized by large-scale grants designed to tackle complex, multi-faceted challenges. For small and grassroots Non-Governmental Organizations (NGOs) operating in developing countries, these substantial funding opportunities can seem out of reach due to limited...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/48-how-small-ngos-can-form-consortiums-to-compete-for-larger-international-grants/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/48-how-small-ngos-can-form-consortiums-to-compete-for-larger-international-grants/\">48. How Small NGOs Can Form Consortiums to Compete for Larger International Grants</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -845,12 +816,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/cat/how-to-find-the-right-person-to-contact-at-a-donor-foundation/": {
     "title": "How to Find the Right Person to Contact at a Donor Foundation",
     "snippet": "Unlocking Donor Engagement: Your Guide to Connecting with the Right Foundation Contact For any non-profit organization, particularly those operating at the grassroots level, securing funding is a critical endeavor. This journey often involves engaging with donor foundations, entities that hold the key to vital resources. However, the path to these resources is paved with strategic... [Read More] The post How to Find the Right Person to Contact at a Donor Foundation first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-30",
     "rss_html": "<p>Unlocking Donor Engagement: Your Guide to Connecting with the Right Foundation Contact For any non-profit organization, particularly those operating at the grassroots level, securing funding is a critical endeavor. This journey often involves engaging with donor foundations, entities that hold the key to vital resources. However, the path to these resources is paved with strategic...&#160;<a href=\"https://www2.fundsforngos.org/cat/how-to-find-the-right-person-to-contact-at-a-donor-foundation/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/cat/how-to-find-the-right-person-to-contact-at-a-donor-foundation/\">How to Find the Right Person to Contact at a Donor Foundation</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -859,12 +830,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://ca.indeed.com/q-research-grant-specialist-l-british-columbia-jobs.html": {
     "title": "Research grant specialist jobs in British Columbia - Indeed",
     "snippet": "17 Research Grant Specialist jobs ranging from $53K to $96K available in British Columbia on Indeed.com. Apply to Research Coordinator, ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "17 <b>Research Grant</b> Specialist jobs ranging from $53K to $96K available in British Columbia on Indeed.com. Apply to Research Coordinator,&nbsp;...",
     "search": {
@@ -873,12 +844,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.jobleads.com/pt/job/research-grant-in-artificial-intelligence-and-reinforcement-learning-for-hexagonal-board-games--lisboa--e57abdf04ef7fdad6c92983bcca147b7c": {
     "title": "Research Grant in Artificial Intelligence and Reinforcement Learning for Hexagonal Board Games",
     "snippet": "Resumo da oferta. INESC-ID offers a three-month research grant , starting in January 2027, to develop and evaluate generalizable AI agents that learn ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "Resumo da oferta. INESC-ID offers a three-month <b>research grant</b>, starting in January 2027, to develop and evaluate generalizable AI agents that learn&nbsp;...",
     "search": {
@@ -887,12 +858,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://x.com/PhdScanner/status/2137899400634777911": {
     "title": "Energy and Petroleum Engineering ‍ Supervisor: Nestor Cardozo Deadline: 29 January 2027 Start",
     "snippet": "PhD Fellowship in Energy Engineering and Geosciences — University of Stavanger Stavanger, Norway Department: Energy and Petroleum ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "<b>PhD Fellowship</b> in Energy Engineering and Geosciences — University of Stavanger Stavanger, Norway Department: Energy and Petroleum&nbsp;...",
     "search": {
@@ -901,22 +872,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://budni.robota.ua/career/granti-ta-kompensatsiyi-za-naym-veteraniv-i-vpo": {
     "title": "Гранти та компенсації за найм ветеранів і ВПО у 2026-2027 роках - Budni - robota.ua",
     "snippet": "Вона регулюється постановою Кабінету Міністрів України №124 від 10 лютого 2023 року зі змінами. У період воєнного стану роботодавець може отримати ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "Вона регулюється постановою Кабінету Міністрів <b>України</b> №124 від 10 лютого 2023 року зі змінами. У період воєнного стану роботодавець може отримати&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-the-right-person-to-contact-at-a-donor-foundation/": {
     "title": "How to Find the Right Person to Contact at a Donor Foundation",
     "snippet": "Unlocking Donor Engagement: Your Guide to Connecting with the Right Foundation Contact For any non-profit organization, particularly those operating at the grassroots level, securing funding is a critical endeavor. This journey often involves engaging with donor foundations, entities that hold the key to vital resources. However, the path to these resources is paved with strategic... [Read More] The post How to Find the Right Person to Contact at a Donor Foundation first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-the-right-person-to-contact-at-a-donor-foundation/\" rel=\"nofollow\" title=\"How to Find the Right Person to Contact at a Donor Foundation\"><img alt=\"Photo donor foundation contact person search\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-499-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Unlocking Donor Engagement: Your Guide to Connecting with the Right Foundation Contact For any non-profit organization, particularly those operating at the grassroots level, securing funding is a critical endeavor. This journey often involves engaging with donor foundations, entities that hold the key to vital resources. However, the path to these resources is paved with strategic...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-the-right-person-to-contact-at-a-donor-foundation/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-find-the-right-person-to-contact-at-a-donor-foundation/\">How to Find the Right Person to Contact at a Donor Foundation</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -925,12 +896,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-to-do-when-donors-ignore-your-funding-request/": {
     "title": "What to Do When Donors Ignore Your Funding Request",
     "snippet": "What to Do When Donors Ignore Your Funding Request It’s a disheartening experience for any NGO: you’ve poured your energy into crafting a compelling funding request, identifying a potential donor who aligns with your mission, and sending it off with hopeful anticipation. Then… silence. Days turn into weeks, and your carefully prepared proposal or funding... [Read More] The post What to Do When Donors Ignore Your Funding Request first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-30",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-to-do-when-donors-ignore-your-funding-request/\" rel=\"nofollow\" title=\"What to Do When Donors Ignore Your Funding Request\"><img alt=\"Photo donor funding request ignored strategies\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"150\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/wpautoblog-image-500-300x150.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>What to Do When Donors Ignore Your Funding Request It’s a disheartening experience for any NGO: you&#8217;ve poured your energy into crafting a compelling funding request, identifying a potential donor who aligns with your mission, and sending it off with hopeful anticipation. Then… silence. Days turn into weeks, and your carefully prepared proposal or funding...&#160;<a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-to-do-when-donors-ignore-your-funding-request/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-to-do-when-donors-ignore-your-funding-request/\">What to Do When Donors Ignore Your Funding Request</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -939,12 +910,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://opportuning.art/opportunity/f7843e73-6d5c-47a5-bf8a-81459443b17a": {
     "title": "Blue – A Virtual Photography… — Funded · Deadline 30 Dec 2026 - Opportuning",
     "snippet": "Blue – A Virtual Photography Exhibition & Collection is an open call ... Selected artists will have their work featured in a virtual exhibition ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2026-12-30",
     "rss_html": "Blue – A Virtual Photography <b>Exhibition</b> &amp; Collection is an <b>open call</b> ... Selected <b>artists</b> will have their work featured in a virtual <b>exhibition</b>&nbsp;...",
     "search": {
@@ -953,12 +924,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.instagram.com/p/DhiTh6Ujr7Y/": {
     "title": "Officially wrapped up the EAC Youth Fellowship in Arusha! Good conversations, Grateful ...",
     "snippet": "Last week in Arusha, Tanzania, I had the honour of graduating from the 4th Cohort of the East African Community (EAC) Youth Fellowship , an ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-30",
     "rss_html": "Last week in Arusha, Tanzania, I had the honour of graduating from the 4th Cohort of the East African Community (EAC) <b>Youth Fellowship</b>, an&nbsp;...",
     "search": {
@@ -967,12 +939,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.facebook.com/kresaCC/posts/kalamazoo-county-students-dont-let-the-cost-of-your-craft-hold-you-back-educatio/1836608428005032/": {
     "title": "EFA student grant for Kalamazoo County students 2027 - Facebook",
     "snippet": "Kalamazoo RESA Career Connect | EFA student grant for Kalamazoo County students 2027. EFA student grant for Kalamazoo County students 2027.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-30",
     "rss_html": "Kalamazoo RESA Career Connect | EFA <b>student grant</b> for Kalamazoo County students 2027. EFA <b>student grant</b> for Kalamazoo County students 2027.",
     "search": {
@@ -981,12 +953,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.youtube.com/watch?v=LuXeGKt3HaI": {
     "title": "WISE PhD Fellowship : Mahila Scholars Ko ₹37,000 + HRA - YouTube",
     "snippet": "WISE PhD Fellowship me mahila scholars ko ₹37000 + HRA milta hai — is video me eligibility, fellowship amount aur apply karne se pehle ki zaroori ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-30",
     "rss_html": "WISE <b>PhD Fellowship</b> me mahila scholars ko ₹37000 + HRA milta hai — is video me eligibility, fellowship amount aur apply karne se pehle ki zaroori&nbsp;...",
     "search": {
@@ -995,24 +967,52 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.eastendbeacon.com/this-mornings-bulletin-12-30-26/": {
     "title": "This Morning's Bulletin — 12.30.26 | East End Beacon",
     "snippet": "... open call for artists of all disciplines to submit proposals by Feb. 15. Find Out More. • There are just a few days left to enter East End Arts ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-30",
     "rss_html": "... <b>open call</b> for <b>artists</b> of all disciplines to submit proposals by Feb. 15. Find Out More. • There are just a few days left to enter East End Arts&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.youtube.com/watch?v=zJvhOPOkYgc": {
     "title": "[Daily Must-Watch] Taipei Tech Professor Suspected of $1 Million Research Grant Fraud - YouTube",
     "snippet": "[Daily Must-Watch] Taipei Tech Professor Suspected of $1 Million Research Grant Fraud; \"Receipt S... @中天新聞CtiNews 6 likes 2.4K views 12h ago.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-30",
     "rss_html": "[Daily Must-Watch] Taipei Tech Professor Suspected of $1 Million <b>Research Grant</b> Fraud; &quot;Receipt S... @中天新聞CtiNews 6 likes 2.4K views 12h ago.",
+    "search": {
+      "at": "2026-12-30",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://scholarshipdb.net/postdoctoral-in-optical-communication-scholarships-in-Norway": {
+    "title": "89 postdoctoral-in-optical-communication positions in Norway - ScholarshipDb.Net",
+    "snippet": "PhD Fellowship in the area of railway systems/ railway sleepers in UHPC · OsloMet | Oslo, Oslo | Norway | 2 months ago. Skip to main content Search ...",
+    "attempts": 1,
+    "added": "2026-12-30",
+    "rss_html": "<b>PhD Fellowship</b> in the area of railway systems/ railway sleepers in UHPC &middot; OsloMet | Oslo, Oslo | Norway | 2 months ago. Skip to main content Search&nbsp;...",
+    "search": {
+      "at": "2026-12-30",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://dk.jooble.org/jdp/-246720617662969460": {
+    "title": "PhD Fellowship in Disease Velocity and Precision Medicine in Crohn's Disease (DRIVE-CD)",
+    "snippet": "Jobtilbud hos Aalborg Universitet for PhD Fellowship in Disease Velocity and Precision Medicine in Crohn's Disease (DRIVE-CD) (Fuld tid) i ...",
+    "attempts": 1,
+    "added": "2026-12-30",
+    "rss_html": "Jobtilbud hos Aalborg Universitet for <b>PhD Fellowship</b> in Disease Velocity and Precision Medicine in Crohn's Disease (DRIVE-CD) (Fuld tid) i&nbsp;...",
     "search": {
       "at": "2026-12-30",
       "url": null
