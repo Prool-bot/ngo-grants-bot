@@ -2603,7 +2603,13 @@ def run_tg_channel(username: str, channel_name: str,
             posted_links.add(item_key)
             continue
 
-        first_line = text.split("\n")[0].strip() or text[:200]
+        # Пости деяких каналів (@Mozhlyvosti) починаються з рядка-хештега
+        # («#конкурси») — це не заголовок; беремо перший змістовний рядок.
+        _lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
+        _real = [ln for ln in _lines
+                 if not re.fullmatch(r"(?:[#\W]*#\w+[\s,]*)+", ln)
+                 and len(re.findall(r"[^\W\d_]", ln)) >= 6]
+        first_line = (_real[0] if _real else (text.split("\n")[0].strip() or text[:200]))[:200]
 
         print(f"[@{username}] Processing: {first_line[:60]}")
         deadline = extract_deadline(text)
