@@ -2,7 +2,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 303,
+    "attempts": 304,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 188,
+    "attempts": 189,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -22,7 +22,7 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 29,
+    "attempts": 30,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
@@ -31,56 +31,22 @@
     },
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
-  },
-  "https://budni.robota.ua/career/granti-ta-kompensatsiyi-za-naym-veteraniv-i-vpo": {
-    "title": "Гранти та компенсації за найм ветеранів і ВПО у 2026-2027 роках - Budni - robota.ua",
-    "snippet": "Вона регулюється постановою Кабінету Міністрів України №124 від 10 лютого 2023 року зі змінами. У період воєнного стану роботодавець може отримати ...",
-    "attempts": 22,
-    "added": "2026-12-30",
-    "rss_html": "Вона регулюється постановою Кабінету Міністрів <b>України</b> №124 від 10 лютого 2023 року зі змінами. У період воєнного стану роботодавець може отримати&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 10
-  },
-  "https://startupfunds.in/funding/776-foundation-fellowship/faq": {
-    "title": "776 Fellowship FAQs: Eligibility, Amount & Documents - startupfunds.in",
-    "snippet": "Answers to the questions founders most often ask about 776 Fellowship: ₹95L Climate Grant for Founders Aged 18 to 24 — who qualifies, ...",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "Answers to the questions founders most often ask about 776 Fellowship: ₹95L <b>Climate Grant</b> for Founders Aged 18 to 24 — who qualifies,&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://x.com/CleanAirMoms/status/2138000910189986227": {
-    "title": "Moms Clean Air Force on X: \"One Way to Get a Climate Grant Back: Call It Something Else ...",
-    "snippet": "One Way to Get a Climate Grant Back: Call It Something Else ⁉️ nytimes.com/2026/12/21/cli…",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "One Way to Get a <b>Climate Grant</b> Back: Call It Something Else ⁉️     nytimes.com/2026/12/21/cli…",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
+    "source_attempts": 4
   },
   "https://atomgrants.com/grant/dr-dario-cruz-oncology-research-grant-portuguese-league-against-cancer": {
     "title": "Dr. Dário Cruz Oncology Research Grant 2027 | Atom Grants",
     "snippet": "Dr. Dário Cruz Oncology Research Grant supports research teams in central Portugal to carry out clearly defined studies of breast disease and ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-31",
     "rss_html": "Dr. Dário Cruz Oncology <b>Research Grant</b> supports research teams in central Portugal to carry out clearly defined studies of breast disease and&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.instagram.com/p/Dhl2UMwRy99/": {
     "title": "COMMON GROUND Open Call for a Wearable Art Residency in the Kazakh Steppe ... - Instagram",
     "snippet": "... exhibition in Astana and a project presentation at Central Saint ... The PAiR Residency Open Call invites artists living and working in the ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-31",
     "rss_html": "... <b>exhibition</b> in Astana and a project presentation at Central Saint ... The PAiR Residency <b>Open Call</b> invites <b>artists</b> living and working in the&nbsp;...",
     "search": {
@@ -89,38 +55,24 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://7dniv.rv.ua/v-ukraini/hranty-dlia-hromadskykh-orhanizatsii-rivnenshchyny/": {
     "title": "Громадські організації Рівненщини можуть отримати до 650 тисяч гривень на свої проєкти",
     "snippet": "На підтримку громадських ініціатив у 2027 році держава передбачила 15 мільйонів гривень. Отримати фінансування можуть, зокрема, організації, ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-31",
     "rss_html": "На підтримку громадських ініціатив у 2027 році держава передбачила 15 мільйонів гривень. Отримати фінансування можуть, зокрема, організації,&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www.globalsouthopportunities.com/2026/12/31/youth-83/": {
     "title": "Pan-African Youth Leadership Academy 2027: Apply for the Free Virtual Leadership Masterclass – 50 Places Available",
     "snippet": "Pan-African Youth Leadership Academy 2027: Apply for the Free Virtual Leadership Masterclass – 50 Places Available 2 hours ago",
-    "attempts": 6,
-    "added": "2026-12-31",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 6
-  },
-  "https://www.globalsouthopportunities.com/2026/12/31/economic-10/": {
-    "title": "Economic History Society Postdoctoral Fellowships 2027: Funded Research Opportunity at ...",
-    "snippet": "... Journalism Fellowship in the United States. 19 minutes ago. Climate Assessment Specialist – East Africa at IMPACT Initiatives, Kenya: Salary Up to ...",
     "attempts": 7,
     "added": "2026-12-31",
-    "rss_html": "... <b>Journalism Fellowship</b> in the United States. 19 minutes ago. Climate Assessment Specialist – East Africa at IMPACT Initiatives, Kenya: Salary Up to&nbsp;...",
     "search": {
       "at": "2026-12-31",
       "url": null
@@ -129,20 +81,34 @@
     "source_status": "source_unresolved",
     "source_attempts": 7
   },
+  "https://www.globalsouthopportunities.com/2026/12/31/economic-10/": {
+    "title": "Economic History Society Postdoctoral Fellowships 2027: Funded Research Opportunity at ...",
+    "snippet": "... Journalism Fellowship in the United States. 19 minutes ago. Climate Assessment Specialist – East Africa at IMPACT Initiatives, Kenya: Salary Up to ...",
+    "attempts": 8,
+    "added": "2026-12-31",
+    "rss_html": "... <b>Journalism Fellowship</b> in the United States. 19 minutes ago. Climate Assessment Specialist – East Africa at IMPACT Initiatives, Kenya: Salary Up to&nbsp;...",
+    "search": {
+      "at": "2026-12-31",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 8
+  },
   "https://petra.gov.jo/account/index.php/en/news/maan-awqaf-directorate-participates-in-climate-change-water-conservation-training": {
     "title": "Maan Awqaf Directorate participates in climate change, water conservation training",
     "snippet": "... Research Grant . 27/12/2026 | 21:12:01. Zarqa Expands School Capacity With JD15 Million in Infrastructure Projects in 2026. 27/12/2026 | 14:53:40. Need ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "... <b>Research Grant</b>. 27/12/2026 | 21:12:01. Zarqa Expands School Capacity With JD15 Million in Infrastructure Projects in 2026. 27/12/2026 | 14:53:40. Need&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.youtube.com/watch?v=F9U20O3SOIU": {
     "title": "ГРАНТИ ДЛЯ ОСББ РОЗБЛОКОВАНО! Як отримати до 35 МЛН і зменшити платіжки за ...",
     "snippet": "Гранти для ОСББ нарешті розблоковано: Фонд енергоефективності відновив прийом заявок ... Go to channel Здорова Україна · СПІТЬ ЯК НЕМОВЛЯ БЕЗ ХІМІЇ ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "Гранти для ОСББ нарешті розблоковано: Фонд енергоефективності відновив <b>прийом заявок</b> ... Go to channel Здорова <b>Україна</b> &middot; СПІТЬ ЯК НЕМОВЛЯ БЕЗ ХІМІЇ&nbsp;...",
     "search": {
@@ -151,27 +117,27 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/listing/year-end-funding-alert-global-grants-and-funding-opportunities-closing-in-january-2027/": {
     "title": "Year-End Funding Alert: Global Grants and Funding Opportunities Closing in January 2027",
     "snippet": "[December 2026] Don’t let the year-end rush make you miss important funding opportunities! Several global grants, awards, and funding programmes are approaching their application deadlines in January 2027. This compilation brings together funding opportunities for NGOs, nonprofit organisations, social enterprises, researchers, and other eligible applicants worldwide. Explore the available calls, review their eligibility requirements, and... [Read More] The post Year-End Funding Alert: Global Grants and Funding Opportunities Closing in January 2027 first appeared on fundsforNGOs .",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
-    "rss_html": "<a href=\"https://www2.fundsforngos.org/listing/year-end-funding-alert-global-grants-and-funding-opportunities-closing-in-january-2027/\" rel=\"nofollow\" title=\"Year-End Funding Alert: Global Grants and Funding Opportunities Closing in January 2027\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"169\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/12/IMAGES-300x169.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>[December 2026] Don&#8217;t let the year-end rush make you miss important funding opportunities! Several global grants, awards, and funding programmes are approaching their application deadlines in January 2027. This compilation brings together funding opportunities for NGOs, nonprofit organisations, social enterprises, researchers, and other eligible applicants worldwide. Explore the available calls, review their eligibility requirements, and...&#160;<a href=\"https://www2.fundsforngos.org/listing/year-end-funding-alert-global-grants-and-funding-opportunities-closing-in-january-2027/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/listing/year-end-funding-alert-global-grants-and-funding-opportunities-closing-in-january-2027/\">Year-End Funding Alert: Global Grants and Funding Opportunities Closing in January 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
+    "rss_html": "... <b>Open Call</b> for Branco Weiss Fellowship – Society in Science Program ... <b>artists</b> to showcase innovative video works. Hosted by the FluxusMuseum&nbsp;...",
     "search": {
       "at": "2026-12-31",
       "url": null
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.opencallartist.com/opportunities/contemporary-artists?type=open_call&page=4&sort=newest": {
     "title": "Open Calls for Contemporary Artists : Grants, Residencies & Shows - OpenCall | Artist",
     "snippet": "29th Annual NO DEAD ARTISTS . Open call in New Orleans, LA. Fee not stated. Solo exhibition at Ferrara Showman Gallery in 2026 for the grand prize ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "29th Annual NO DEAD <b>ARTISTS</b>. <b>Open call</b> in New Orleans, LA. Fee not stated. Solo <b>exhibition</b> at Ferrara Showman Gallery in 2026 for the grand prize&nbsp;...",
     "search": {
@@ -180,13 +146,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://x.com/JasonEWhite/status/2138414142121791827": {
     "title": "Jason White, Greater Dubuque Development CEO on X: \"Epworth's Bonert and Kennedy ...",
     "snippet": "Epworth's Bonert and Kennedy Farm received a $12336 Choose Iowa Dairy Innovation Grant to invest in technology that improves herd management and ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "Epworth's Bonert and Kennedy Farm received a $12336 Choose Iowa Dairy <b>Innovation Grant</b> to invest in technology that improves herd management and&nbsp;...",
     "search": {
@@ -195,12 +161,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www2.fundsforngos.org/fellowships/open-call-female-filmmakers-support-program-2027/": {
     "title": "Open Call: Female Filmmakers Support Program 2027",
     "snippet": "The UNIQA SEE FUTURE Foundation, in partnership with the Sarajevo Film Festival and Slano Film Days, invites applications for the third edition of the Female Filmmakers Support Programme (FFSP) 2027. This initiative aims to empower women in the film industry across six Southeast European countries. The application deadline is 20 February 2027. The post Open Call: Female Filmmakers Support Program 2027 first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/open-call-female-filmmakers-support-program-2027/\" rel=\"nofollow\" title=\"Open Call: Female Filmmakers Support Program 2027\"><img alt=\"Submissions open for Technical Assistance Preparation of SNAPs\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/film-1-300x200.png\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The UNIQA SEE FUTURE Foundation, in partnership with the Sarajevo Film Festival and Slano Film Days, invites applications for the third edition of the Female Filmmakers Support Programme (FFSP) 2027. This initiative aims to empower women in the film industry across six Southeast European countries. The application deadline is 20 February 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/open-call-female-filmmakers-support-program-2027/\">Open Call: Female Filmmakers Support Program 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -209,13 +175,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/cfps-co-funding-strategic-energy-technology-plan-renewable-fuel-value-chains-at-eu-national-regional-and-local-level/": {
     "title": "CFPs: Co-funding Strategic Energy Technology Plan Renewable Fuel Value Chains at EU, National, Regional, and Local Level",
     "snippet": "This article outlines the Horizon Europe funding opportunity for renewable energy projects, offered by the European Commission. This initiative aims to support innovative projects that contribute to sustainable energy development within the EU. The deadline for submissions is 30 September 2026. The post CFPs: Co-funding Strategic Energy Technology Plan Renewable Fuel Value Chains at EU, National, Regional, and Local Level first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-co-funding-strategic-energy-technology-plan-renewable-fuel-value-chains-at-eu-national-regional-and-local-level/\" rel=\"nofollow\" title=\"CFPs: Co-funding Strategic Energy Technology Plan Renewable Fuel Value Chains at EU, National, Regional, and Local Level\"><img alt=\"Nominations open for Anjani Mashelkar Prize in India\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/11/innovation-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>This article outlines the Horizon Europe funding opportunity for renewable energy projects, offered by the European Commission. This initiative aims to support innovative projects that contribute to sustainable energy development within the EU. The deadline for submissions is 30 September 2026.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-co-funding-strategic-energy-technology-plan-renewable-fuel-value-chains-at-eu-national-regional-and-local-level/\">CFPs: Co-funding Strategic Energy Technology Plan Renewable Fuel Value Chains at EU, National, Regional, and Local Level</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -224,12 +190,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://artfond.me/en/opportunities/4225-wasser-global-lokal": {
     "title": "Wasser global lokal — Open call · Deadline January 18, 2027 - ArtFond",
     "snippet": "Galerie für nachhaltige Kunst in Berlin is organizing an international open call for the exhibition \"Wasser global lokal\". Artists are invited to ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "Galerie für nachhaltige Kunst in Berlin is organizing an international <b>open call</b> for the <b>exhibition</b> &quot;Wasser global lokal&quot;. <b>Artists</b> are invited to&nbsp;...",
     "search": {
@@ -238,13 +204,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/cfps-alignment-of-national-legislation-and-policies-with-eu-acquis-for-rail-infrastructure-management-and-capacity-building-macedonia/": {
     "title": "CFPs: Alignment of National Legislation and Policies with EU Acquis for Rail Infrastructure Management and Capacity Building (Macedonia)",
     "snippet": "The EU Funding & Tenders Portal offers a range of funding opportunities, including the Horizon for Ukraine initiative. This program aims to support projects that help stabilize and rebuild the economy in Ukraine through innovation and collaboration. Applications are open to eligible organizations seeking financial support for projects that align with the program’s objectives. The post CFPs: Alignment of National Legislation and Policies with EU Acquis for Rail Infrastructure Management and Capacity Building (Macedonia) first appeared on fundsforNGOs .",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-alignment-of-national-legislation-and-policies-with-eu-acquis-for-rail-infrastructure-management-and-capacity-building-macedonia/\" rel=\"nofollow\" title=\"CFPs: Alignment of National Legislation and Policies with EU Acquis for Rail Infrastructure Management and Capacity Building (Macedonia)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/11/grants-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The EU Funding &#038; Tenders Portal offers a range of funding opportunities, including the Horizon for Ukraine initiative. This program aims to support projects that help stabilize and rebuild the economy in Ukraine through innovation and collaboration. Applications are open to eligible organizations seeking financial support for projects that align with the program’s objectives.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-alignment-of-national-legislation-and-policies-with-eu-acquis-for-rail-infrastructure-management-and-capacity-building-macedonia/\">CFPs: Alignment of National Legislation and Policies with EU Acquis for Rail Infrastructure Management and Capacity Building (Macedonia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -253,13 +219,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-2027-2028-armenia/": {
     "title": "Call for Applications: Fulbright Teaching Excellence and Achievement Program 2027-2028 (Armenia)",
     "snippet": "The U.S. Embassy in Armenia invites secondary-level teachers from Armenia to apply for the Fulbright Teaching Excellence and Achievement (Fulbright TEA) Program for 2027-2028. This distinguished program offers a six-week professional development opportunity in the United States, where teachers can enhance their subject knowledge and teaching skills. Applications are due by 7 February 2027. The post Call for Applications: Fulbright Teaching Excellence and Achievement Program 2027-2028 (Armenia) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-2027-2028-armenia/\" rel=\"nofollow\" title=\"Call for Applications: Fulbright Teaching Excellence and Achievement Program 2027-2028 (Armenia)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/12/teacher-3-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The U.S. Embassy in Armenia invites secondary-level teachers from Armenia to apply for the Fulbright Teaching Excellence and Achievement (Fulbright TEA) Program for 2027-2028. This distinguished program offers a six-week professional development opportunity in the United States, where teachers can enhance their subject knowledge and teaching skills. Applications are due by 7 February 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-2027-2028-armenia/\">Call for Applications: Fulbright Teaching Excellence and Achievement Program 2027-2028 (Armenia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -268,13 +234,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/cfps-2027-2028-fulbright-teaching-excellence-and-achievement-program-ukraine/": {
     "title": "CFPs: 2027–2028 Fulbright Teaching Excellence and Achievement Program (Ukraine)",
     "snippet": "The 2027-2028 Fulbright Teaching Excellence and Achievement (Fulbright TEA) Program invites international secondary-level teachers to enhance their professional skills in the United States. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs and administered by IREX, this program offers a six-week academic and cultural exchange. The application deadline is 7 February 2027, 23:59 Kyiv time. The post CFPs: 2027–2028 Fulbright Teaching Excellence and Achievement Program (Ukraine) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfps-2027-2028-fulbright-teaching-excellence-and-achievement-program-ukraine/\" rel=\"nofollow\" title=\"CFPs: 2027–2028 Fulbright Teaching Excellence and Achievement Program (Ukraine)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/01/teacher-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The 2027-2028 Fulbright Teaching Excellence and Achievement (Fulbright TEA) Program invites international secondary-level teachers to enhance their professional skills in the United States. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs and administered by IREX, this program offers a six-week academic and cultural exchange. The application deadline is 7 February 2027, 23:59 Kyiv time.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfps-2027-2028-fulbright-teaching-excellence-and-achievement-program-ukraine/\">CFPs: 2027–2028 Fulbright Teaching Excellence and Achievement Program (Ukraine)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -283,23 +249,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://unyglobal.org/programs/": {
     "title": "Programs · UNY Global youth fellowship , online course and entrepreneurs week",
     "snippet": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/fellowships/2027-2028-fulbright-teaching-excellence-and-achievement-program-turkmenistan/": {
     "title": "2027-2028 Fulbright Teaching Excellence and Achievement Program (Turkmenistan)",
     "snippet": "The U.S. Embassy in Ashgabat announces the 2027-2028 Fulbright Teaching Excellence and Achievement (TEA) Program, a professional development opportunity for international secondary-level teachers. Sponsored by the U.S. Department of State, this program offers participants a six-week intensive training in the United States to enhance their teaching skills and knowledge. The application deadline is 20 January 2027. The post 2027-2028 Fulbright Teaching Excellence and Achievement Program (Turkmenistan) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/2027-2028-fulbright-teaching-excellence-and-achievement-program-turkmenistan/\" rel=\"nofollow\" title=\"2027-2028 Fulbright Teaching Excellence and Achievement Program (Turkmenistan)\"><img alt=\"21st Call for Proposals under Biotechnology Ignition Grant Program in India\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/06/technology-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The U.S. Embassy in Ashgabat announces the 2027-2028 Fulbright Teaching Excellence and Achievement (TEA) Program, a professional development opportunity for international secondary-level teachers. Sponsored by the U.S. Department of State, this program offers participants a six-week intensive training in the United States to enhance their teaching skills and knowledge. The application deadline is 20 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/2027-2028-fulbright-teaching-excellence-and-achievement-program-turkmenistan/\">2027-2028 Fulbright Teaching Excellence and Achievement Program (Turkmenistan)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -308,13 +274,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/cfas-2027-fulbright-teaching-excellence-and-achievement-program-israel/": {
     "title": "CFAs: 2027 Fulbright Teaching Excellence and Achievement Program (Israel)",
     "snippet": "The U.S. Embassy in Jerusalem, in collaboration with the U.S. Department of State’s Bureau of Educational and Cultural Affairs (ECA), is inviting applications for the 2027 Fulbright Teaching Excellence and Achievement (TEA) Program. This opportunity is designed for international secondary-level teachers to enhance their professional development in the United States. The application deadline is 1 March 2027. The post CFAs: 2027 Fulbright Teaching Excellence and Achievement Program (Israel) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfas-2027-fulbright-teaching-excellence-and-achievement-program-israel/\" rel=\"nofollow\" title=\"CFAs: 2027 Fulbright Teaching Excellence and Achievement Program (Israel)\"><img alt=\"Teacher\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/01/teacher-4-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The U.S. Embassy in Jerusalem, in collaboration with the U.S. Department of State’s Bureau of Educational and Cultural Affairs (ECA), is inviting applications for the 2027 Fulbright Teaching Excellence and Achievement (TEA) Program. This opportunity is designed for international secondary-level teachers to enhance their professional development in the United States. The application deadline is 1 March 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfas-2027-fulbright-teaching-excellence-and-achievement-program-israel/\">CFAs: 2027 Fulbright Teaching Excellence and Achievement Program (Israel)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -323,13 +289,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-invited-for-eastern-europe-journalism-fellowship/": {
     "title": "Applications Invited for Eastern Europe Journalism Fellowship",
     "snippet": "The Vaclav Havel Journalism Fellowship offers aspiring journalists from Eastern Europe the opportunity to enhance their skills and contribute to media pluralism and independence. Sponsored by the Ministry of Foreign Affairs of the Czech Republic and Radio Free Europe/Radio Liberty (RFE/RL), this fellowship fosters professional growth and supports independent journalism. Applications are open until 31 January 2027. The post Applications Invited for Eastern Europe Journalism Fellowship first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-eastern-europe-journalism-fellowship/\" rel=\"nofollow\" title=\"Applications Invited for Eastern Europe Journalism Fellowship\"><img alt=\"Grants to strengthen the Role and Capacities of Investigative Journalism in Kosovo\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/journalism-7-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Vaclav Havel Journalism Fellowship offers aspiring journalists from Eastern Europe the opportunity to enhance their skills and contribute to media pluralism and independence. Sponsored by the Ministry of Foreign Affairs of the Czech Republic and Radio Free Europe/Radio Liberty (RFE/RL), this fellowship fosters professional growth and supports independent journalism. Applications are open until 31 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-invited-for-eastern-europe-journalism-fellowship/\">Applications Invited for Eastern Europe Journalism Fellowship</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -338,13 +304,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/eoi-iiidem-winter-school-on-democracy-and-governance-program/": {
     "title": "EOI: IIIDEM Winter School on Democracy and Governance Program",
     "snippet": "The IIIDEM Winter School 2027, hosted by the India International Institute of Democracy and Election Management under the Election Commission of India, offers an enriching academic experience for Master's students, PhD candidates, and young researchers. The program, scheduled for 11–23 January 2027 in New Delhi, India, focuses on contemporary democracy, artificial intelligence, democratic governance, electoral processes, and future challenges. Applications are due by 4 January 2027. The post EOI: IIIDEM Winter School on Democracy and Governance Program first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/eoi-iiidem-winter-school-on-democracy-and-governance-program/\" rel=\"nofollow\" title=\"EOI: IIIDEM Winter School on Democracy and Governance Program\"><img alt=\"Action Grants to Promote Judicial Cooperation in Civil and Criminal Matters 2025\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/12/democracy-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The IIIDEM Winter School 2027, hosted by the India International Institute of Democracy and Election Management under the Election Commission of India, offers an enriching academic experience for Master's students, PhD candidates, and young researchers. The program, scheduled for 11–23 January 2027 in New Delhi, India, focuses on contemporary democracy, artificial intelligence, democratic governance, electoral processes, and future challenges. Applications are due by 4 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/eoi-iiidem-winter-school-on-democracy-and-governance-program/\">EOI: IIIDEM Winter School on Democracy and Governance Program</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -353,12 +319,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/fellowships/apply-now-for-private-sector-gender-equality-auditor-training-bosnia-and-herzegovina/": {
     "title": "Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina)",
     "snippet": "The United Nations Development Programme (UNDP) in Bosnia and Herzegovina is inviting applications for a specialist training program aimed at qualifying Gender Equality Seal (GES) auditors for the private sector. This opportunity, part of the \"Gender Equality Accelerator\" program, seeks to train ten professionals. The deadline for applications is 15 January 2027. The post Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-for-private-sector-gender-equality-auditor-training-bosnia-and-herzegovina/\" rel=\"nofollow\" title=\"Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"220\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/06/ASEAN-Women-300x220.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations Development Programme (UNDP) in Bosnia and Herzegovina is inviting applications for a specialist training program aimed at qualifying Gender Equality Seal (GES) auditors for the private sector. This opportunity, part of the \"Gender Equality Accelerator\" program, seeks to train ten professionals. The deadline for applications is 15 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-for-private-sector-gender-equality-auditor-training-bosnia-and-herzegovina/\">Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -367,13 +333,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-open-for-naperekir-career-guidance-program-ukraine/": {
     "title": "Applications Open for Naperekir Career Guidance Program (Ukraine)",
     "snippet": "Klyub Dobrodiyiv is inviting young Ukrainians to apply for the \"Naperekir\" program, a free career orientation initiative designed to assist those aged 18-25 in exploring and defining their professional pathways. The program aims to support young individuals during challenging times, including war and economic instability, by providing personalized guidance. Applications are open until 30 January 2027. The post Applications Open for Naperekir Career Guidance Program (Ukraine) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-open-for-naperekir-career-guidance-program-ukraine/\" rel=\"nofollow\" title=\"Applications Open for Naperekir Career Guidance Program (Ukraine)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/01/youth-19-1-300x200-1.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Klyub Dobrodiyiv is inviting young Ukrainians to apply for the \"Naperekir\" program, a free career orientation initiative designed to assist those aged 18-25 in exploring and defining their professional pathways. The program aims to support young individuals during challenging times, including war and economic instability, by providing personalized guidance. Applications are open until 30 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-open-for-naperekir-career-guidance-program-ukraine/\">Applications Open for Naperekir Career Guidance Program (Ukraine)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -382,13 +348,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/cfas-fulbright-teaching-excellence-and-achievement-program-azerbaijan/": {
     "title": "CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan)",
     "snippet": "The Fulbright Teaching Excellence and Achievement Program (Fulbright TEA) offers international secondary-level teachers a six-week professional development opportunity in the United States. Sponsored by the U.S. Department of State, this program focuses on enhancing teaching methodologies, educational technology, leadership skills, and U.S. history and culture. Applications for the program are open to secondary-level teachers in Azerbaijan, with specific eligibility requirements and deadlines as per the official guidelines. The post CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/cfas-fulbright-teaching-excellence-and-achievement-program-azerbaijan/\" rel=\"nofollow\" title=\"CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan)\"><img alt=\"K-12 Solar Schools Program – US\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"150\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2016/05/teacher-and-students.jpg\" style=\"float: left; margin-right: 5px;\" width=\"150\" /></a><p>The Fulbright Teaching Excellence and Achievement Program (Fulbright TEA) offers international secondary-level teachers a six-week professional development opportunity in the United States. Sponsored by the U.S. Department of State, this program focuses on enhancing teaching methodologies, educational technology, leadership skills, and U.S. history and culture. Applications for the program are open to secondary-level teachers in Azerbaijan, with specific eligibility requirements and deadlines as per the official guidelines.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/cfas-fulbright-teaching-excellence-and-achievement-program-azerbaijan/\">CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -397,12 +363,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-georgia/": {
     "title": "Call for Applications: Fulbright Teaching Excellence and Achievement Program (Georgia)",
     "snippet": "The Fulbright Teaching Excellence and Achievement (TEA) Program, sponsored by the U.S. Department of State, provides international secondary-level teachers with a six-week professional development opportunity in the United States. Participants will enhance their teaching skills, engage with U.S. educators, and explore American culture. The application deadline is 24 January 2027. The post Call for Applications: Fulbright Teaching Excellence and Achievement Program (Georgia) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-georgia/\" rel=\"nofollow\" title=\"Call for Applications: Fulbright Teaching Excellence and Achievement Program (Georgia)\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2022/12/teaching-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Fulbright Teaching Excellence and Achievement (TEA) Program, sponsored by the U.S. Department of State, provides international secondary-level teachers with a six-week professional development opportunity in the United States. Participants will enhance their teaching skills, engage with U.S. educators, and explore American culture. The application deadline is 24 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-fulbright-teaching-excellence-and-achievement-program-georgia/\">Call for Applications: Fulbright Teaching Excellence and Achievement Program (Georgia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -411,13 +377,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience/": {
     "title": "Applications Open: Travel Gants Turning Exchange into Experience",
     "snippet": "The Lutfia Rabbani Foundation offers Travel Grants to support students and professionals aiming to enhance their academic or professional development through experiences in the Arab World or the Netherlands. These grants are designed for research, internships, studies, workshops, exhibitions, and other academic or professional activities. The next application deadline is 15 January 2027 for travel planned between April and June 2027. The post Applications Open: Travel Gants Turning Exchange into Experience first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience/\" rel=\"nofollow\" title=\"Applications Open: Travel Gants Turning Exchange into Experience\"><img alt=\"Travel Grant for inviting International Art Professionals to Finland\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"266\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/03/travel-300x266.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Lutfia Rabbani Foundation offers Travel Grants to support students and professionals aiming to enhance their academic or professional development through experiences in the Arab World or the Netherlands. These grants are designed for research, internships, studies, workshops, exhibitions, and other academic or professional activities. The next application deadline is 15 January 2027 for travel planned between April and June 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience/\">Applications Open: Travel Gants Turning Exchange into Experience</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -426,13 +392,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/apply-now-for-advanced-6g-technology-research-taiwan/": {
     "title": "Apply Now for Advanced 6G Technology Research (Taiwan)",
     "snippet": "The National Science and Technology Council (NSTC) in Taiwan is inviting applications for the 2026 \"6G Advanced Academic Research and Development Program (Experimental Network Expansion).\" This program aims to support cutting-edge research in 6G technology. Applicants must submit their proposals by 26 February 2026. An informational session is scheduled to help applicants understand the program's objectives and requirements. The post Apply Now for Advanced 6G Technology Research (Taiwan) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/apply-now-for-advanced-6g-technology-research-taiwan/\" rel=\"nofollow\" title=\"Apply Now for Advanced 6G Technology Research (Taiwan)\"><img alt=\"Open Call: John Templeton Foundation Grant Program\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/08/research-2-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The National Science and Technology Council (NSTC) in Taiwan is inviting applications for the 2026 \"6G Advanced Academic Research and Development Program (Experimental Network Expansion).\" This program aims to support cutting-edge research in 6G technology. Applicants must submit their proposals by 26 February 2026. An informational session is scheduled to help applicants understand the program's objectives and requirements.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/apply-now-for-advanced-6g-technology-research-taiwan/\">Apply Now for Advanced 6G Technology Research (Taiwan)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -441,13 +407,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/expression-of-interest-open-for-net-zero-emissions-research-project-taiwan/": {
     "title": "Expression of Interest Open for Net-Zero Emissions Research Project (Taiwan)",
     "snippet": "The Taiwan National Science and Technology Council (NSTC) is inviting applications for the 2026 \"Net Zero Emission\" 2050 Forward-Looking Technology Development and Practice Research Project. This initiative seeks to leverage academic research to advance technologies crucial for reducing carbon emissions to net zero by 2050. Applications must be submitted by 5 March 2026. The post Expression of Interest Open for Net-Zero Emissions Research Project (Taiwan) first appeared on fundsforNGOs .",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/expression-of-interest-open-for-net-zero-emissions-research-project-taiwan/\" rel=\"nofollow\" title=\"Expression of Interest Open for Net-Zero Emissions Research Project (Taiwan)\"><img alt=\"Call for Concept Notes: Interreg IPA Romania-Serbia Programme 2025\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/02/energy-1-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Taiwan National Science and Technology Council (NSTC) is inviting applications for the 2026 \"Net Zero Emission\" 2050 Forward-Looking Technology Development and Practice Research Project. This initiative seeks to leverage academic research to advance technologies crucial for reducing carbon emissions to net zero by 2050. Applications must be submitted by 5 March 2026.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/expression-of-interest-open-for-net-zero-emissions-research-project-taiwan/\">Expression of Interest Open for Net-Zero Emissions Research Project (Taiwan)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -456,12 +422,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4
+    "source_attempts": 5
   },
   "https://www.instagram.com/popular/dst-fellowship-for-phd-2026/": {
     "title": "Dst Fellowship For Phd 2026 - Instagram",
     "snippet": "ethereum foundation phd fellowship program · wise phd fellowship · phd fellows · google phd fellowship application deadlines 2026 · post doctoral ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "ethereum foundation <b>phd fellowship</b> program &middot; wise <b>phd fellowship</b> &middot; phd fellows &middot; google <b>phd fellowship</b> application deadlines 2026 &middot; post doctoral&nbsp;...",
     "search": {
@@ -470,12 +436,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award/": {
     "title": "Nominate Outstanding Individuals for IAHR Global Water Award",
     "snippet": "The IAHR Global Water Award in the Young Professional Category is designed to recognize and support emerging engineers and professionals in the water sector. Established by the International Association for Hydro-Environment Engineering and Research (IAHR) Council in 2024, the award is conferred biennially in odd-numbered years. It highlights extraordinary contributions to leadership, scientific excellence, innovation, and several other fields related to water engineering. The deadline for nominations is 31 January 2027. The post Nominate Outstanding Individuals for IAHR Global Water Award first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award/\" rel=\"nofollow\" title=\"Nominate Outstanding Individuals for IAHR Global Water Award\"><img alt=\"CFAs: Next-Generation Analytical Methods for Understanding Biological Nutrient Removal Processes\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2024/10/water-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The IAHR Global Water Award in the Young Professional Category is designed to recognize and support emerging engineers and professionals in the water sector. Established by the International Association for Hydro-Environment Engineering and Research (IAHR) Council in 2024, the award is conferred biennially in odd-numbered years. It highlights extraordinary contributions to leadership, scientific excellence, innovation, and several other fields related to water engineering. The deadline for nominations is 31 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award/\">Nominate Outstanding Individuals for IAHR Global Water Award</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -484,12 +450,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.youtube.com/watch?v=X9YOkNt1Te0": {
     "title": "Esau Ponsil - PYF Songpijang (SP) | 31st December - YouTube",
     "snippet": "... KIPANA - PYF Songpijang (SP) | Watch Night 2026. Presbyterian Youth Fellowship Songpijang - SP. New. 480 views · 32:29. Go to channel The Geo Brief ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "... KIPANA - PYF Songpijang (SP) | Watch Night 2026. Presbyterian <b>Youth Fellowship</b> Songpijang - SP. New. 480 views &middot; 32:29. Go to channel The Geo Brief&nbsp;...",
     "search": {
@@ -498,12 +464,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www2.fundsforngos.org/fellowships/submissions-open-for-innovative-entrepreneurs-program/": {
     "title": "Submissions Open for Innovative Entrepreneurs Program",
     "snippet": "Eisenhower Fellowships offers transformative fellowship opportunities for mid-career professionals and recent graduates through its USA Program, Innovative Entrepreneurs Program, and Global Scholars Program. These programs provide participants with unique opportunities to engage with international leaders, foster professional relationships, and advance their careers. Applications for these programs open on 15 December 2026, with varying deadlines. The post Submissions Open for Innovative Entrepreneurs Program first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-innovative-entrepreneurs-program/\" rel=\"nofollow\" title=\"Submissions Open for Innovative Entrepreneurs Program\"><img alt=\"Gold key labeled &#039;BUSINESS&#039; on a blue keyboard, symbolizing a business focus in a tech context.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/05/business-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>Eisenhower Fellowships offers transformative fellowship opportunities for mid-career professionals and recent graduates through its USA Program, Innovative Entrepreneurs Program, and Global Scholars Program. These programs provide participants with unique opportunities to engage with international leaders, foster professional relationships, and advance their careers. Applications for these programs open on 15 December 2026, with varying deadlines.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/submissions-open-for-innovative-entrepreneurs-program/\">Submissions Open for Innovative Entrepreneurs Program</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -512,12 +478,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award/": {
     "title": "Call for Nominations: Young Professionals for IAHR Global Water Award",
     "snippet": "The IAHR Global Water Award (Individual Category) is a prestigious biennial award established by the International Association for Hydro-Environment Engineering and Research (IAHR) to honor individuals who have made exceptional contributions to water engineering and the hydro-environment sector. This award aims to acknowledge groundbreaking innovations and advancements in the field, with a focus on promoting gender diversity and impactful change. The next nomination deadline is 31 January 2027. The post Call for Nominations: Young Professionals for IAHR Global Water Award first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award/\" rel=\"nofollow\" title=\"Call for Nominations: Young Professionals for IAHR Global Water Award\"><img alt=\"Young Pacific Leaders Small Grants Competition\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2023/04/Youth-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The IAHR Global Water Award (Individual Category) is a prestigious biennial award established by the International Association for Hydro-Environment Engineering and Research (IAHR) to honor individuals who have made exceptional contributions to water engineering and the hydro-environment sector. This award aims to acknowledge groundbreaking innovations and advancements in the field, with a focus on promoting gender diversity and impactful change. The next nomination deadline is 31 January 2027.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award/\">Call for Nominations: Young Professionals for IAHR Global Water Award</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -526,13 +492,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/nominations-open-for-wsis-prizes-2027/": {
     "title": "Nominations Open for WSIS Prizes 2027",
     "snippet": "The WSIS Prizes 2027, organized by the World Summit on the Information Society (WSIS), invites stakeholders to submit projects that leverage digital technologies to advance WSIS Action Lines and contribute to sustainable development. With submissions open until 12 March 2027, this opportunity aims to highlight impactful digital solutions globally. The post Nominations Open for WSIS Prizes 2027 first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/nominations-open-for-wsis-prizes-2027/\" rel=\"nofollow\" title=\"Nominations Open for WSIS Prizes 2027\"><img alt=\"Sustainable Communities Challenge in Ireland\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2018/04/nature-3289812_640-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The WSIS Prizes 2027, organized by the World Summit on the Information Society (WSIS), invites stakeholders to submit projects that leverage digital technologies to advance WSIS Action Lines and contribute to sustainable development. With submissions open until 12 March 2027, this opportunity aims to highlight impactful digital solutions globally.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/nominations-open-for-wsis-prizes-2027/\">Nominations Open for WSIS Prizes 2027</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -541,12 +507,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia/": {
     "title": "Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)",
     "snippet": "The United Nations Development Programme (UNDP) offers a grant opportunity aimed at Non-Governmental Organizations (NGOs) to support development projects worldwide. This opportunity provides financial assistance for initiatives that align with UNDP's objectives. The deadline and detailed application instructions are available on the official UNDP procurement notices website. The post Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia) first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia/\" rel=\"nofollow\" title=\"Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)\"><img alt=\"Red pencil drawing the word COMMUNITY on a white surface.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2026/06/community-3-1-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations Development Programme (UNDP) offers a grant opportunity aimed at Non-Governmental Organizations (NGOs) to support development projects worldwide. This opportunity provides financial assistance for initiatives that align with UNDP's objectives. The deadline and detailed application instructions are available on the official UNDP procurement notices website.</p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia/\">Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -555,13 +521,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/fellowships/call-for-applications-grant-assistance-for-grassroots-projects-armenia/": {
     "title": "Call for Applications: Grant Assistance for Grassroots Projects (Armenia)",
     "snippet": "The Embassy of Japan in Armenia invites applications for its Grant Assistance for Grassroots Projects (GGP), offering funding of up to JPY 25 million (approximately USD 155,000) to NGOs, municipalities and public institutions. The programme supports community-level development initiatives addressing basic human needs, strengthening human security and improving essential infrastructure and services across Armenia. Opportunity... [Read More] The post Call for Applications: Grant Assistance for Grassroots Projects (Armenia) first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-grant-assistance-for-grassroots-projects-armenia/\" rel=\"nofollow\" title=\"Call for Applications: Grant Assistance for Grassroots Projects (Armenia)\"><img alt=\"Operational Phase 7: GEF Small Grants Programme in India\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/01/Grant-3-1-1-1-1-300x200.webp\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The Embassy of Japan in Armenia invites applications for its Grant Assistance for Grassroots Projects (GGP), offering funding of up to JPY 25 million (approximately USD 155,000) to NGOs, municipalities and public institutions. The programme supports community-level development initiatives addressing basic human needs, strengthening human security and improving essential infrastructure and services across Armenia. Opportunity...&#160;<a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-grant-assistance-for-grassroots-projects-armenia/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/fellowships/call-for-applications-grant-assistance-for-grassroots-projects-armenia/\">Call for Applications: Grant Assistance for Grassroots Projects (Armenia)</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -570,13 +536,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "review_notified": true
   },
   "https://www2.fundsforngos.org/civil-society-development/call-for-proposals-reload3-local-democracy-projects-in-bosnia-and-herzegovina/": {
     "title": "Call for Proposals: ReLOaD3 Local Democracy Projects in Bosnia and Herzegovina",
     "snippet": "The United Nations Development Programme (UNDP), in partnership with the City of Novi Travnik, invites applications for the Regional Programme on Local Democracy in the Western Balkans 3 (ReLOaD3). Funded by the European Union, the initiative provides project grants to registered civil society organisations to strengthen collaboration with local government, improve community services and promote... [Read More] The post Call for Proposals: ReLOaD3 Local Democracy Projects in Bosnia and Herzegovina first appeared on fundsforNGOs .",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2026-12-31",
     "rss_html": "<a href=\"https://www2.fundsforngos.org/civil-society-development/call-for-proposals-reload3-local-democracy-projects-in-bosnia-and-herzegovina/\" rel=\"nofollow\" title=\"Call for Proposals: ReLOaD3 Local Democracy Projects in Bosnia and Herzegovina\"><img alt=\"Energia Drumlins Park Community Benefit Fund in Ireland\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"200\" src=\"https://www2.fundsforngos.org/wp-content/uploads/2025/04/community-300x200.jpg\" style=\"float: left; margin-right: 5px;\" width=\"300\" /></a><p>The United Nations Development Programme (UNDP), in partnership with the City of Novi Travnik, invites applications for the Regional Programme on Local Democracy in the Western Balkans 3 (ReLOaD3). Funded by the European Union, the initiative provides project grants to registered civil society organisations to strengthen collaboration with local government, improve community services and promote...&#160;<a href=\"https://www2.fundsforngos.org/civil-society-development/call-for-proposals-reload3-local-democracy-projects-in-bosnia-and-herzegovina/\">[Read&#160;More]</a></p>\n<p>The post <a href=\"https://www2.fundsforngos.org/civil-society-development/call-for-proposals-reload3-local-democracy-projects-in-bosnia-and-herzegovina/\">Call for Proposals: ReLOaD3 Local Democracy Projects in Bosnia and Herzegovina</a> first appeared on <a href=\"https://www2.fundsforngos.org\">fundsforNGOs</a>.</p>",
     "search": {
@@ -585,13 +551,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "review_notified": true
   },
   "https://www.instagram.com/reel/DhmesFfSyhl/": {
     "title": "#Campfire-2026 . . . [JAMBAI, CAMPFIRE 2026 , YOUTH FELLOWSHIP ] - Instagram",
     "snippet": "Campfire-2026 . . . [JAMBAI, CAMPFIRE 2026 , YOUTH FELLOWSHIP ] - @csi_christchurch_jambai on December 30, 2026.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-31",
     "rss_html": "Campfire-2026   . . . [JAMBAI, CAMPFIRE 2026  , <b>YOUTH FELLOWSHIP</b>] - @csi_christchurch_jambai on December 30, 2026.",
     "search": {
@@ -600,6 +566,16 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://loeildelaphotographie.com/en/best-of-december-2026-newton-foundation-helmut-newtons-early-books/": {
+    "title": "Best of December 2026 : Newton Foundation : Helmut Newton's Early Books",
+    "snippet": "Open Call : The La Cense Endowment Fund, establish Open Call : The La Cense Endowment Fund, established in 2018 by William Kriegel,. Open Call ...",
+    "attempts": 1,
+    "added": "2026-12-31",
+    "rss_html": "<b>Open Call</b>: The La Cense Endowment Fund, establish <b>Open Call</b>: The La Cense Endowment Fund, established in 2018 by William Kriegel,. <b>Open Call</b>&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
     "source_attempts": 1
   }
 }
