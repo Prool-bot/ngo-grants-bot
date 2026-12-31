@@ -2,7 +2,7 @@
   "https://sfg.media/newsroom/sfg-media-grant-applications-reader-support/": {
     "title": "За три года мы подали около двенадцати заявок на гранты и не получили ни одного",
     "snippet": "Мы запускали SFG Media в 2022 году. Обычно новое издание сначала ищет финансирование и только потом выходит к читателям. Но решения по грантам ...",
-    "attempts": 313,
+    "attempts": 314,
     "added": "2026-12-18",
     "rss_html": "Почему SFG Media держится на поддержке читателей. SFG Media. Когда в <b>Украине</b> начались первые блэкауты, большая часть нашей редакции была там. Свет&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 198,
+    "attempts": 199,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -22,42 +22,31 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 39,
+    "attempts": 40,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
       "at": "2026-12-30",
       "url": null
     },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 3
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
   },
   "https://unyglobal.org/programs/": {
     "title": "Programs · UNY Global youth fellowship , online course and entrepreneurs week",
     "snippet": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "attempts": 14,
+    "attempts": 15,
     "added": "2026-12-31",
     "rss_html": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
-  },
-  "https://loeildelaphotographie.com/en/best-of-december-2026-newton-foundation-helmut-newtons-early-books/": {
-    "title": "Best of December 2026 : Newton Foundation : Helmut Newton's Early Books",
-    "snippet": "Open Call : The La Cense Endowment Fund, establish Open Call : The La Cense Endowment Fund, established in 2018 by William Kriegel,. Open Call ...",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "<b>Open Call</b>: The La Cense Endowment Fund, establish <b>Open Call</b>: The La Cense Endowment Fund, established in 2018 by William Kriegel,. <b>Open Call</b>&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 10,
-    "review_notified": true
+    "source_attempts": 3
   },
   "https://www.instagram.com/p/DhlKnYIm56p/": {
     "title": "Vaclav Havel Journalism Fellowship щомісячна стипендія, виплата на житло, медичне ...",
     "snippet": "... journalism-fellowship (усі відкриті конкурси – за посиланням у профілі) #ГрантиДляДослідників #Стипендії #ГрантиДляМедіа #гранти #GetGrant ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-31",
     "rss_html": "... <b>journalism-fellowship</b> (усі відкриті конкурси – за посиланням у профілі) #ГрантиДляДослідників #Стипендії #ГрантиДляМедіа #гранти #GetGrant&nbsp;...",
     "search": {
@@ -66,12 +55,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www.youtube.com/shorts/jHHLZuVcoi8": {
     "title": "CHRISTMAS POEM \"LIGHT IN THE DARKNESS\" - GPIB Pancaran Kasih Depok Youth ...",
     "snippet": "CHRISTMAS POEM \"LIGHT IN THE DARKNESS\" - GPIB Pancaran Kasih Depok Youth Fellowship . 12. 0. Share. Video unavailable. This content isn't available ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-31",
     "rss_html": "CHRISTMAS POEM &quot;LIGHT IN THE DARKNESS&quot; - GPIB Pancaran Kasih Depok <b>Youth Fellowship</b>. 12. 0. Share. Video unavailable. This content isn't available&nbsp;...",
     "search": {
@@ -80,52 +69,52 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://app.joinhandshake.com/public/jobs/12188250": {
     "title": "2027 Journalism Fellowship | Chronicle of Higher Education - Handshake",
     "snippet": "Chronicle of Higher Education is looking for 2027 Journalism Fellowship in 1156 15th Street Northwest, Washington,… See this and similar jobs on ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2026-12-31",
     "rss_html": "Chronicle of Higher Education is looking for 2027 <b>Journalism Fellowship</b> in 1156 15th Street Northwest, Washington,… See this and similar jobs on&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://yespress.io/saif-khawaja": {
     "title": "Saif Khawaja - Founder and CEO, Shinkei Systems | YesPress",
     "snippet": "EducationBachelor of Science in Economics, University of Pennsylvania, The Wharton School, Graduate… Known for2018 Sachs arts innovation grant ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2026-12-31",
     "rss_html": "EducationBachelor of Science in Economics, University of Pennsylvania, The Wharton School, Graduate… Known for2018 Sachs arts <b>innovation grant</b>&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://atomgrants.com/grant/gqs-phd-fellowship-citadel-securities/similar-grants": {
     "title": "GQS PhD Fellowship by Citadel 2027 | Atom Grants",
     "snippet": "GQS PhD Fellowship supports doctoral researchers in quantitative fields with academic funding and scientific mentorship to pursue challenging ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "GQS <b>PhD Fellowship</b> supports doctoral researchers in quantitative fields with academic funding and scientific mentorship to pursue challenging&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.congress.gov/statute-compilation/COMPS-10289": {
     "title": "Competitive, Special, and Facilities Research Grant Act - Congress.gov",
     "snippet": "COMPETITIVE, SPECIAL AND FACILITIES RESEARCH GRANT ACT [ Section 2 of Public Law 89–106 ; Approved on August 4, 1965 ] [As Amended Through P.L. 117– ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "COMPETITIVE, SPECIAL AND FACILITIES <b>RESEARCH GRANT</b> ACT [ Section 2 of Public Law 89–106 ; Approved on August 4, 1965 ] [As Amended Through P.L. 117–&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.opencallartist.com/?page=8&sort=newest": {
     "title": "Open Calls for Artists , Residencies & Art Grants",
     "snippet": "Not near Atlanta, GA, but open to you. 30 elsewhere in the country. Black and White Photography Exhibition . Open call at Dusk Gallery ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "Not near Atlanta, GA, but open to you. 30 elsewhere in the country. Black and White Photography <b>Exhibition</b>. <b>Open call</b> at Dusk Gallery&nbsp;...",
     "search": {
@@ -134,13 +123,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://x.com/SpireJim/status/2138567973182840927": {
     "title": "Jim Spire Ssentongo on X: \" PhD fellowship opportunity @MakerereCHUSS\" / X",
     "snippet": "PhD fellowship opportunity @MakerereCHUSS. Image. View media · 9:28 AM · Dec 31, 2026·. 6,153. Views. 2 replies, 30 reposts, 90 likes, 2 bookmarks.",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "<b>PhD fellowship</b> opportunity @MakerereCHUSS. Image. View media &middot; 9:28 AM · Dec 31, 2026·. 6,153. Views. 2 replies, 30 reposts, 90 likes, 2 bookmarks.",
     "search": {
@@ -149,23 +138,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://expcinema.org/site/en/call/open-call-fecimu-2027-7th-international-film-and-multimedia-art-festival": {
     "title": "Open Call | FECIMU 2027 7th International Film and Multimedia Art Festival",
     "snippet": "FECIMU 2027 – International Open Call . The 7th FECIMU International Film and Multimedia Festival invites filmmakers, artists , ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2026-12-31",
     "rss_html": "FECIMU 2027 – International <b>Open Call</b>. The 7th FECIMU International Film and Multimedia Festival invites filmmakers, <b>artists</b>,&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
   },
   "https://www.indeed.com/viewjob?jk=f2fec16286d3428a": {
     "title": "Coordinator, Clinical Trial Coverage Analyses & Budget - Research Grant and Business ... - Indeed",
     "snippet": "Apply for the Coordinator, Clinical Trial Coverage Analyses & Budget - Research Grant and Business (Full Time, 40, Day) job in Honolulu, HI!",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "Apply for the Coordinator, Clinical Trial Coverage Analyses &amp; Budget - <b>Research Grant</b> and Business (Full Time, 40, Day) job in Honolulu, HI!",
     "search": {
@@ -174,42 +163,42 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://atomgrants.com/grant/stream-postdoctoral-research-grant-region-vasternorrland": {
     "title": "STREAM Postdoctoral Research Grant by Region Västernorrland",
     "snippet": "STREAM Postdoctoral Research Grant supports postdoctoral researchers combining research at Umeå universitet with work in Örnsköldsvik to advance…",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "STREAM Postdoctoral <b>Research Grant</b> supports postdoctoral researchers combining research at Umeå universitet with work in Örnsköldsvik to advance…",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://kr.gov.ua/novini/u-krivomu-rozi-pidbili-pidsumki-dvoh-navchalnih-program-dlya-rozvitku-profesijnih-navichok-ta-pidtrimki-veteraniv-i-yihnih-rodin": {
     "title": "У Кривому Розі підбили підсумки двох навчальних програм для розвитку професійних ...",
     "snippet": "Курси пройшли 56 випускників – ветерани , ветеранки та члени їхніх родин. ... програма поєднувала практичну роботу з реальними кейсами, опанування ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "Курси пройшли 56 випускників – <b>ветерани</b>, ветеранки та члени їхніх родин. ... <b>програма</b> поєднувала практичну роботу з реальними кейсами, опанування&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://startupfunds.in/funding/eis-applied-research-small-projects/faq": {
     "title": "Estonia Applied Research Grant for Small Projects FAQs - startupfunds.in",
     "snippet": "Answers to the questions founders most often ask about Estonia Applied Research Grant for Small Projects — up to ₹2.73 Crore — who qualifies, ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "Answers to the questions founders most often ask about Estonia Applied <b>Research Grant</b> for Small Projects — up to ₹2.73 Crore — who qualifies,&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.scientifyresearch.org/grant/healthcare-quality-evidence-integrative-medicine-research-grant-japan/": {
     "title": "Integrative Medicine Research Grant AMED Japan - ScientifyResearch",
     "snippet": "AMED integrative medicine research grant for investigators at institutions in Japan building evidence on Kampo, acupuncture, ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "AMED integrative medicine <b>research grant</b> for investigators at institutions in Japan building evidence on Kampo, acupuncture,&nbsp;...",
     "search": {
@@ -218,12 +207,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.youtube.com/watch?v=gqRdHcCClRQ": {
     "title": "The Nazi Doctor Who Treated Auschwitz Like a Research Grant - YouTube",
     "snippet": "The Nazi Doctor Who Treated Auschwitz Like a Research Grant . @Historychanel-j2c No likes No views 18 min ago.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "The Nazi Doctor Who Treated Auschwitz Like a <b>Research Grant</b>. @Historychanel-j2c No likes No views 18 min ago.",
     "search": {
@@ -232,32 +221,32 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://lv.tax.gov.ua/media-ark/news-ark/1081925.html": {
     "title": "у ДПС приділяють особливу увагу обслуговуванню ветеранів та членів їхніх сімей",
     "snippet": "... ветеранів є важливою складовою підтримки захисників України . ... Програма Європейського Союзу (ЄС) з підтримки управління державними фінансами в ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2026-12-31",
     "rss_html": "... <b>ветеранів</b> є важливою складовою підтримки захисників <b>України</b>. ... <b>Програма</b> Європейського Союзу (ЄС) з підтримки управління державними фінансами в&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://komersant.ua/kozhen-chetvertyj-veteran-potrebuye-dopomogy-z-praczevlashtuvannyam-i-poshukom-svogo-misczya-ta-roli-pislya-zavershennya-sluzhby-e2-80-94-doslidzhennya-gradus-na-zamovlennya-pumb/": {
     "title": "Життя після фронту — дослідження Gradus для ПУМБ виявило головні потреби ветеранів",
     "snippet": "Ветерани Сил оборони України з 2022 року, які мають статус УБД ... 31 Грудня 19:16 Медична програма на 2027 рік: скільки виділять на операції, ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-31",
     "rss_html": "<b>Ветерани</b> Сил оборони <b>України</b> з 2022 року, які мають статус УБД ... 31 Грудня 19:16 Медична <b>програма</b> на 2027 рік: скільки виділять на операції,&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.opencallartist.com/o/0c6f2243-9106-43dd-953b-0d4d49db5265/kunstraum-2027": {
     "title": "KUNSTRAUM 2027 - Artist Residency · Apply by Dec 31, 2026 · OpenCall",
     "snippet": "... open call list with exhibition , grant, and residency opportunities. Community events for all resident and member artists to attend. These ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-31",
     "rss_html": "... <b>open call</b> list with <b>exhibition</b>, grant, and residency opportunities. Community events for all resident and member <b>artists</b> to attend. These&nbsp;...",
     "search": {
@@ -266,12 +255,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.youtube.com/watch?v=U2J6XqNoSUw": {
     "title": "31 Aralık 2026 - YouTube",
     "snippet": "... •44K views · 2:27:16. Go to channel C&SMC Amazing Grace Youth fellowship · PENIEL 2026. C&SMC Amazing Grace Youth fellowship . New. 74 views · 23:01.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-31",
     "rss_html": "... •44K views &middot; 2:27:16. Go to channel C&amp;SMC Amazing Grace <b>Youth fellowship</b> &middot; PENIEL 2026. C&amp;SMC Amazing Grace <b>Youth fellowship</b>. New. 74 views &middot; 23:01.",
     "search": {
@@ -280,14 +269,70 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://x.com/Scholarshipscaf/status/2138562303050342774": {
     "title": "Scholarships Cafe on X: \" PhD Fellowship in Biology Education Research https://t.co/ifWDdIdJcD\" / X",
     "snippet": "PhD Fellowship in Biology Education Research scholarshipscafe.com/scholarship/36…",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2026-12-31",
     "rss_html": "<b>PhD Fellowship</b> in Biology Education Research scholarshipscafe.com/scholarship/36…",
+    "search": {
+      "at": "2026-12-31",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://www.linkedin.com/posts/bhawani-narayan-phd-7a3587b3_this-year-i-received-my-first-research-grant-activity-7544110776798679041-Dv9s": {
+    "title": "Bhawani Narayan, PhD's Post - LinkedIn",
+    "snippet": "This year I received my first research grant for my research on a special project 'AI/Machine Learning-Based Understanding of Supramolecular ...",
+    "attempts": 1,
+    "added": "2026-12-31",
+    "rss_html": "This year I received my first <b>research grant</b> for my research on a special project 'AI/Machine Learning-Based Understanding of Supramolecular&nbsp;...",
+    "search": {
+      "at": "2026-12-31",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.instagram.com/reel/Dhn6d8YqDQa/": {
+    "title": "Want to experience an international youth fellowship in Türkiye? The Youth ... - Instagram",
+    "snippet": "Want to experience an international youth fellowship in Türkiye? The Youth Empowerment Fellowship Türkiye 2027 will take place in Istanbul ...",
+    "attempts": 1,
+    "added": "2026-12-31",
+    "rss_html": "Want to experience an international <b>youth fellowship</b> in Türkiye? The Youth Empowerment Fellowship Türkiye 2027 will take place in Istanbul&nbsp;...",
+    "search": {
+      "at": "2026-12-31",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://x.com/SpireJim/status/2138567973182840927/photo/1": {
+    "title": "Jim Spire Ssentongo on X: \" PhD fellowship opportunity @MakerereCHUSS\" / X",
+    "snippet": "PhD fellowship opportunity @MakerereCHUSS. Image. View media · 9:28 AM · Dec 31, 2026·. 4,905. Views. 1 reply, 21 reposts, 70 likes, 2 bookmarks.",
+    "attempts": 1,
+    "added": "2026-12-31",
+    "rss_html": "<b>PhD fellowship</b> opportunity @MakerereCHUSS. Image. View media &middot; 9:28 AM · Dec 31, 2026·. 4,905. Views. 1 reply, 21 reposts, 70 likes, 2 bookmarks.",
+    "search": {
+      "at": "2026-12-31",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.applykite.com/scholarships/phd-research-fellowship-in-fish-bioacoustics-and-biotremology-1pvzw102f0": {
+    "title": "Special Research Grant (BI-RE) 2027 | Lisbon | ApplyKite",
+    "snippet": "Special Research Grant (BI-RE) · PhD Research Fellowship in Fish Bioacoustics and Biotremology University of Lisbon in Portugal · Apply for this ...",
+    "attempts": 1,
+    "added": "2026-12-31",
+    "rss_html": "Special <b>Research Grant</b> (BI-RE) &middot; PhD Research Fellowship in Fish Bioacoustics and Biotremology University of Lisbon in Portugal &middot; Apply for this&nbsp;...",
     "search": {
       "at": "2026-12-31",
       "url": null
