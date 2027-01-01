@@ -2,7 +2,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 208,
+    "attempts": 209,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 49,
+    "attempts": 50,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
@@ -21,99 +21,43 @@
     },
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://unyglobal.org/programs/": {
     "title": "Programs · UNY Global youth fellowship , online course and entrepreneurs week",
     "snippet": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "attempts": 24,
+    "attempts": 25,
     "added": "2026-12-31",
     "rss_html": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
-  },
-  "https://www.linkedin.com/posts/bhawani-narayan-phd-7a3587b3_this-year-i-received-my-first-research-grant-activity-7544110776798679041-Dv9s": {
-    "title": "Bhawani Narayan, PhD's Post - LinkedIn",
-    "snippet": "This year I received my first research grant for my research on a special project 'AI/Machine Learning-Based Understanding of Supramolecular ...",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "This year I received my first <b>research grant</b> for my research on a special project 'AI/Machine Learning-Based Understanding of Supramolecular&nbsp;...",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://www.instagram.com/reel/Dhn6d8YqDQa/": {
-    "title": "Want to experience an international youth fellowship in Türkiye? The Youth ... - Instagram",
-    "snippet": "Want to experience an international youth fellowship in Türkiye? The Youth Empowerment Fellowship Türkiye 2027 will take place in Istanbul ...",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "Want to experience an international <b>youth fellowship</b> in Türkiye? The Youth Empowerment Fellowship Türkiye 2027 will take place in Istanbul&nbsp;...",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://x.com/SpireJim/status/2138567973182840927/photo/1": {
-    "title": "Jim Spire Ssentongo on X: \" PhD fellowship opportunity @MakerereCHUSS\" / X",
-    "snippet": "PhD fellowship opportunity @MakerereCHUSS. Image. View media · 9:28 AM · Dec 31, 2026·. 4,905. Views. 1 reply, 21 reposts, 70 likes, 2 bookmarks.",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "<b>PhD fellowship</b> opportunity @MakerereCHUSS. Image. View media &middot; 9:28 AM · Dec 31, 2026·. 4,905. Views. 1 reply, 21 reposts, 70 likes, 2 bookmarks.",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
-  },
-  "https://www.applykite.com/scholarships/phd-research-fellowship-in-fish-bioacoustics-and-biotremology-1pvzw102f0": {
-    "title": "Special Research Grant (BI-RE) 2027 | Lisbon | ApplyKite",
-    "snippet": "Special Research Grant (BI-RE) · PhD Research Fellowship in Fish Bioacoustics and Biotremology University of Lisbon in Portugal · Apply for this ...",
-    "attempts": 10,
-    "added": "2026-12-31",
-    "rss_html": "Special <b>Research Grant</b> (BI-RE) &middot; PhD Research Fellowship in Fish Bioacoustics and Biotremology University of Lisbon in Portugal &middot; Apply for this&nbsp;...",
-    "search": {
-      "at": "2026-12-31",
-      "url": null
-    },
-    "last_status": "source_unresolved",
-    "source_status": "source_unresolved",
-    "source_attempts": 10
+    "source_attempts": 3
   },
   "https://www.reddit.com/r/journalismjobs/comments/1yy8u9j/have_you_been_shut_out_of_a_journalism_fellowship/": {
     "title": "Have you been shut out of a journalism fellowship because of visa issues? - Reddit",
     "snippet": "Have you been shut out of a journalism fellowship because of visa issues? Hello, I'm looking into doing a research paper on how journalists from ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2026-12-31",
     "rss_html": "Have you been shut out of a <b>journalism fellowship</b> because of visa issues? Hello, I'm looking into doing a research paper on how journalists from&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.outgoing.world/activity/royal-institute-of-painters-in-water-colours-5e6597a436a0": {
     "title": "Royal Institute of Painters in Water Colours Annual Exhibition Open Call - Outgoing",
     "snippet": "Royal Society of British Artists Open Call . Fri Jan 8, 12pm. Annual art submission deadline. Tue2Feb ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2027-01-01",
     "rss_html": "Royal Society of British <b>Artists Open Call</b>. Fri Jan 8, 12pm. Annual art submission deadline. Tue2Feb&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8,
+    "source_attempts": 9,
     "review_notified": true
   },
   "https://www.instagram.com/p/DhnSZO-F6KM/": {
     "title": "The ASEAN Youth Fellowship gave me a platform to speak openly for the 1st time about my ...",
     "snippet": "I'm still on my way, but 2026 marked the year I started. . 2026 WRAP-UP ✨ Learning highlights ASEAN Youth Fellowship World Bank Youth ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2027-01-01",
     "rss_html": "I'm still on my way, but 2026 marked the year I started. . 2026 WRAP-UP ✨ Learning highlights ASEAN <b>Youth Fellowship</b> World Bank Youth&nbsp;...",
     "search": {
@@ -122,22 +66,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 8
-  },
-  "https://www.liberation.fr/economie/conso/ce-qui-change-au-1er-janvier-2027-prix-du-gaz-et-des-cigarettes-reduction-des-taux-de-remboursement-de-la-secu-calcul-du-dpe-erasmus-20261230_SZ7IFPELA5A37CEVLMTI7QWKGM/": {
-    "title": "Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux ... - Libération",
-    "snippet": "Le Royaume-Uni réintègre le programme Erasmus+ . London Calling ! Enfin une bonne nouvelle pour ce 1 er janvier : six ans après sa sortie effective de l ...",
-    "attempts": 6,
-    "added": "2027-01-01",
-    "rss_html": "Le Royaume-Uni réintègre le programme <b>Erasmus+</b>. London <b>Calling</b> ! Enfin une bonne nouvelle pour ce 1<sup>er</sup> janvier : six ans après sa sortie effective de l&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 6
+    "source_attempts": 9
   },
   "https://x.com/MakerereCHUSS/status/2138666473476510101/photo/1": {
     "title": "Makerere University CHUSS on X: \" PhD fellowship opportunity \" / X",
     "snippet": "PhD fellowship opportunity. Image. View media · Makerere University and 2 others · 3:59 PM · Dec 31, 2026·. 680. Views. 7 reposts, 23 likes, 1 ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2027-01-01",
     "rss_html": "<b>PhD fellowship</b> opportunity. Image. View media &middot; Makerere University and 2 others &middot; 3:59 PM · Dec 31, 2026·. 680. Views. 7 reposts, 23 likes, 1&nbsp;...",
     "search": {
@@ -146,12 +80,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6
+    "source_attempts": 7
   },
   "https://www.facebook.com/realfootballarena/posts/happy-new-year-from-the-ascension-youth-fellowship-ayf-wimpey/1171462692364028/": {
     "title": "Happy New Year from the Ascension Youth Fellowship - AYF Wimpey - Facebook",
     "snippet": "Football ARENA's post. Football ARENA. 20m. Happy New Year from the Ascension Youth Fellowship - AYF Wimpey · Samuel Ogechukwu and 34 others · 35 · 3.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2027-01-01",
     "rss_html": "Football ARENA's post. Football ARENA. 20m. Happy New Year from the Ascension <b>Youth Fellowship</b> - AYF Wimpey &middot; Samuel Ogechukwu and 34 others &middot; 35 &middot; 3.",
     "search": {
@@ -160,17 +94,17 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://digipreneur.network/jobs/opportunity/merge-busan-2027/": {
     "title": "MERGE? Artist Open Call 2027 – Solo Exhibition Support - The Digipreneur Network",
     "snippet": "Artist Open Call 2027 – Solo Exhibition Support. Space MERGE? Busan ... Artists worldwide with no nationality, age, education or career restrictions.",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "Artist <b>Open Call</b> 2027 – Solo <b>Exhibition</b> Support. Space MERGE? Busan ... <b>Artists</b> worldwide with no nationality, age, education or career restrictions.",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 3,
+    "source_attempts": 4,
     "review_notified": true
   }
 }
