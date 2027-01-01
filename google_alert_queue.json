@@ -2,7 +2,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 216,
+    "attempts": 217,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -12,31 +12,21 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 57,
+    "attempts": 58,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
       "at": "2026-12-30",
       "url": null
     },
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
     "source_attempts": 1
-  },
-  "https://unyglobal.org/programs/": {
-    "title": "Programs · UNY Global youth fellowship , online course and entrepreneurs week",
-    "snippet": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "attempts": 32,
-    "added": "2026-12-31",
-    "rss_html": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
   },
   "https://www.facebook.com/scholarshipunion/posts/unu-merit-phd-fellowship-2027-in-netherlands-fully-funded-apply-now-link-in-the/1691923932978221/": {
     "title": "Fully funded UNU-MERIT PhD fellowship 2027 in Netherlands - Facebook",
     "snippet": "UNU-MERIT PhD Fellowship 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of ...",
-    "attempts": 6,
+    "attempts": 7,
     "added": "2027-01-01",
     "rss_html": "UNU-MERIT <b>PhD Fellowship</b> 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of&nbsp;...",
     "search": {
@@ -45,7 +35,55 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 6,
+    "source_attempts": 7,
     "review_notified": true
+  },
+  "https://www.youtube.com/watch?v=lIEOtaOP-Yc": {
+    "title": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts - YouTube",
+    "snippet": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "Appreciating the Naether <b>Youth fellowship</b> at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
+    "search": {
+      "at": "2027-01-01",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://www.ukr.net/news/details/health/121248377.html": {
+    "title": "Українцям нагадали, які медичні пільги передбачені для учасників бойових дій - Ukr.net",
+    "snippet": "Законодавством, зокрема Законом України «Про статус ветеранів війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд ...",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "Законодавством, зокрема Законом <b>України</b> «Про статус <b>ветеранів</b> війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд&nbsp;...",
+    "search": {
+      "at": "2027-01-01",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
+  },
+  "https://project.liga.net/project/spp-development-enerhiia-dlia-krainy/": {
+    "title": "Енергія для країни: 2026 рік SPP Development Ukraine - LIGA.net",
+    "snippet": "... ветеранів . Яким був 2026 рік для SPP Development Ukraine. ... Програма передбачає використання державних освітніх ваучерів, а SPP Development Ukraine ...",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "... <b>ветеранів</b>. Яким був 2026 рік для SPP Development Ukraine. ... <b>Програма</b> передбачає використання державних освітніх ваучерів, а SPP Development Ukraine&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://molbuk.ua/ukraine/368988-grant.html": {
+    "title": "Розвивали власну справу: скільки підприємців на Буковині скористалися грантовими ...",
+    "snippet": "Програма \"Власна справа 2.0\" пропонувала різні можливості для ... За програмою \" Грант для ветеранів та членів їхніх родин\" переможцями ...",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "<b>Програма</b> &quot;Власна справа 2.0&quot; пропонувала різні можливості для ... За програмою &quot;<b>Грант</b> для <b>ветеранів</b> та членів їхніх родин&quot; переможцями&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
+    "source_attempts": 1
   }
 }
