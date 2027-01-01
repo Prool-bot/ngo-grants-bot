@@ -2,7 +2,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 214,
+    "attempts": 215,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -12,7 +12,7 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 55,
+    "attempts": 56,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
@@ -21,33 +21,33 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://unyglobal.org/programs/": {
     "title": "Programs · UNY Global youth fellowship , online course and entrepreneurs week",
     "snippet": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
-    "attempts": 30,
+    "attempts": 31,
     "added": "2026-12-31",
     "rss_html": "UNY Global programs for young people: the 16-week Young Leaders Fellowship Programme, a self-paced online course and Paris Entrepreneurs Week.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://digipreneur.network/jobs/opportunity/merge-busan-2027/": {
     "title": "MERGE? Artist Open Call 2027 – Solo Exhibition Support - The Digipreneur Network",
     "snippet": "Artist Open Call 2027 – Solo Exhibition Support. Space MERGE? Busan ... Artists worldwide with no nationality, age, education or career restrictions.",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "Artist <b>Open Call</b> 2027 – Solo <b>Exhibition</b> Support. Space MERGE? Busan ... <b>Artists</b> worldwide with no nationality, age, education or career restrictions.",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.facebook.com/scholarshipunion/posts/unu-merit-phd-fellowship-2027-in-netherlands-fully-funded-apply-now-link-in-the/1691923932978221/": {
     "title": "Fully funded UNU-MERIT PhD fellowship 2027 in Netherlands - Facebook",
     "snippet": "UNU-MERIT PhD Fellowship 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2027-01-01",
     "rss_html": "UNU-MERIT <b>PhD Fellowship</b> 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of&nbsp;...",
     "search": {
@@ -56,7 +56,7 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   }
 }
