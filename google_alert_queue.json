@@ -2,7 +2,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 219,
+    "attempts": 220,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -12,21 +12,21 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 60,
+    "attempts": 61,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
       "at": "2026-12-30",
       "url": null
     },
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 2
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
   },
   "https://www.facebook.com/scholarshipunion/posts/unu-merit-phd-fellowship-2027-in-netherlands-fully-funded-apply-now-link-in-the/1691923932978221/": {
     "title": "Fully funded UNU-MERIT PhD fellowship 2027 in Netherlands - Facebook",
     "snippet": "UNU-MERIT PhD Fellowship 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "UNU-MERIT <b>PhD Fellowship</b> 2027 in Netherlands | Fully Funded Apply Now: Link in the comment section Benefits: Monthly net stipend of&nbsp;...",
     "search": {
@@ -35,13 +35,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.youtube.com/watch?v=lIEOtaOP-Yc": {
     "title": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts - YouTube",
     "snippet": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "Appreciating the Naether <b>Youth fellowship</b> at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
     "search": {
@@ -50,46 +50,46 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.ukr.net/news/details/health/121248377.html": {
     "title": "Українцям нагадали, які медичні пільги передбачені для учасників бойових дій - Ukr.net",
     "snippet": "Законодавством, зокрема Законом України «Про статус ветеранів війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "Законодавством, зокрема Законом <b>України</b> «Про статус <b>ветеранів</b> війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд&nbsp;...",
     "search": {
       "at": "2027-01-01",
       "url": null
     },
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 2
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 1
   },
   "https://project.liga.net/project/spp-development-enerhiia-dlia-krainy/": {
     "title": "Енергія для країни: 2026 рік SPP Development Ukraine - LIGA.net",
     "snippet": "... ветеранів . Яким був 2026 рік для SPP Development Ukraine. ... Програма передбачає використання державних освітніх ваучерів, а SPP Development Ukraine ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "... <b>ветеранів</b>. Яким був 2026 рік для SPP Development Ukraine. ... <b>Програма</b> передбачає використання державних освітніх ваучерів, а SPP Development Ukraine&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://molbuk.ua/ukraine/368988-grant.html": {
     "title": "Розвивали власну справу: скільки підприємців на Буковині скористалися грантовими ...",
     "snippet": "Програма \"Власна справа 2.0\" пропонувала різні можливості для ... За програмою \" Грант для ветеранів та членів їхніх родин\" переможцями ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "<b>Програма</b> &quot;Власна справа 2.0&quot; пропонувала різні можливості для ... За програмою &quot;<b>Грант</b> для <b>ветеранів</b> та членів їхніх родин&quot; переможцями&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://x.com/MakerereCHUSS/status/2138666473476510101": {
     "title": "PhD fellowship opportunity - Makerere University CHUSS on X",
     "snippet": "PhD fellowship opportunity. Image. View media · Makerere University and 2 others · 3:59 PM · Dec 31, 2026·. 697. Views. 7 reposts, 23 likes, 1 ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "<b>PhD fellowship</b> opportunity. Image. View media &middot; Makerere University and 2 others &middot; 3:59 PM · Dec 31, 2026·. 697. Views. 7 reposts, 23 likes, 1&nbsp;...",
     "search": {
@@ -98,12 +98,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.instagram.com/popular/research-and-innovation-grant-university-of-rochester/": {
     "title": "Research And Innovation Grant University Of Rochester - Instagram",
     "snippet": "Watch short videos about research and innovation grant university of rochester from people around the world.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "Watch short videos about research and <b>innovation grant</b> university of rochester from people around the world.",
     "search": {
@@ -112,42 +112,42 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://agroportal.ua/ru/news/finansy/granti-na-teplici-mayzhe-syagnuli-650-mln-grn-yaki-regioni-lidiruyut": {
     "title": "Гранты на теплицы достигли почти 650 млн грн: какие регионы лидируют",
     "snippet": "... Украины 2026-2031». агробизнес · Швейцария · гранты · commonClass.img_desktop_alt · Публикации · 01 января 2027, 06:14 315. Испытания 2026- го и планы ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "... Украины 2026-2031». агробизнес &middot; Швейцария &middot; гранты &middot; commonClass.img_desktop_alt &middot; Публикации &middot; 01 января 2027, 06:14 315. Испытания 2026-<b>го</b> и планы&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.studocu.com/in/document/apj-abdul-kalam-technological-university/disaster-management/student-innovation-grant-application-format-for-agritech-project/183153281": {
     "title": "Student Innovation Grant Application Format for Agritech Project - Studocu",
     "snippet": "APPLICATION FOR STUDENT INNOVATION GRANT . Social Impact / Agritech Innovation Project – Academic Year 2026– A. PROJECT AND INSTITUTION DETAILS ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "APPLICATION FOR STUDENT <b>INNOVATION GRANT</b>. Social Impact / Agritech Innovation Project – Academic Year 2026– A. PROJECT AND INSTITUTION DETAILS&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://app.dealroom.co/news/note/hungary-opens-22m-grant-call-for-agricultural-innovation": {
     "title": "Hungary opens $22M grant call for agricultural innovation | Dealroom.co",
     "snippet": "What's the deal? Hungary will begin accepting applications on January 28 for an agricultural innovation grant programme worth HUF 7.7 billion (roughly ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "What's the deal? Hungary will begin accepting applications on January 28 for an agricultural <b>innovation grant</b> programme worth HUF 7.7 billion (roughly&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.instagram.com/p/DhpigQNl7cF/": {
     "title": "ARTISTS ' OPEN CALL : A new year, a new opportunity. We are excited to announce Part ...",
     "snippet": "We are excited to announce Part Two of our open call for This Memory - a group exhibition at the beautiful Burgh House in the heart of Hampstead ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "We are excited to announce Part Two of our <b>open call</b> for This Memory - a group <b>exhibition</b> at the beautiful Burgh House in the heart of Hampstead&nbsp;...",
     "search": {
@@ -156,12 +156,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku": {
     "title": "The Solo Show Open Call | ArtConnect",
     "snippet": "Solo Show – Open Call is a curatorial initiative by Uncool Gallery supporting artists through exhibitions, visibility, documentation, ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "Solo Show – <b>Open Call</b> is a curatorial initiative by Uncool Gallery supporting <b>artists</b> through exhibitions, visibility, documentation,&nbsp;...",
     "search": {
@@ -170,36 +171,58 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.designboom.com/art/january-2026-exhibition-radar/": {
     "title": "designboom radar: exhibitions to see around the world this january",
     "snippet": "competitions open call · events promote · design-directory get listed · shop ... exhibition in Europe, with an exhibition design by Atelier Tsuyoshi ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-01",
     "rss_html": "competitions <b>open call</b> &middot; events promote &middot; design-directory get listed &middot; shop ... <b>exhibition</b> in Europe, with an <b>exhibition</b> design by Atelier Tsuyoshi&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.maltatoday.com.mt/comment/opinions/146363/more_erasmus_for_more_europeans": {
     "title": "More Erasmus+ for more Europeans - MaltaToday",
     "snippet": "We support greater participation by EU candidate countries, including Ukraine and Moldova, because education, training and exchanges can help ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-01",
     "rss_html": "We support greater participation by EU candidate countries, including <b>Ukraine</b> and Moldova, because education, training and exchanges can help&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.rfi.fr/fr/europe/20270101-le-royaume-uni-r%C3%A9int%C3%A8gre-le-programme-erasmus-six-ans-apr%C3%A8s-en-%C3%AAtre-sorti-avec-le-brexit": {
     "title": "Le Royaume-Uni réintègre le programme Erasmus+ , six ans après en être sorti avec le Brexit - RFI",
     "snippet": "Guerre en Ukraine : fragile trêve du Nouvel An, Kiev annonce la mort de trois civils. DIRECT du 31 décembre. Europe. Les envoyés spéciaux américains ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-01",
     "rss_html": "Guerre en <b>Ukraine</b>: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils. DIRECT du 31 décembre. Europe. Les envoyés spéciaux américains&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
+    "source_attempts": 2
+  },
+  "https://galinfo.com.ua/news/fond_energoefektyvnosti_z_2_sichnya_pryzupynyaie_pryyom_zayavok_za_programoyu_energodim_457520": {
+    "title": "Фонд енергоефективності з 2 січня призупиняє прийом заявок за програмою \"Енергодім\"",
+    "snippet": "Фонд енергоефективності з 2 січня 2027 року тимчасово призупиняє прийом заявок за програмою «Енергодім»: за тиждень ОСББ подали 29 проєктів на 335 ...",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "Фонд енергоефективності з 2 січня 2027 року тимчасово призупиняє <b>прийом заявок</b> за програмою «Енергодім»: за тиждень ОСББ подали 29 проєктів на 335&nbsp;...",
+    "last_status": "source_unavailable",
+    "source_status": "source_unavailable",
+    "source_attempts": 1
+  },
+  "https://www.berojgarpur.com/tag/phd-fellowship-2027/": {
+    "title": "PhD Fellowship 2027 | BEROJGARPUR - B2R - ROJGARPUR",
+    "snippet": "PhD Fellowship 2027 · ICHR JRF Notification 2027 Out · Find Dream Job · My Saved Updates (0) · Top Trending Jobs · Top Best Jobs · Most Liked by Users · New ...",
+    "attempts": 1,
+    "added": "2027-01-01",
+    "rss_html": "<b>PhD Fellowship</b> 2027 &middot; ICHR JRF Notification 2027 Out &middot; Find Dream Job &middot; My Saved Updates (0) &middot; Top Trending Jobs &middot; Top Best Jobs &middot; Most Liked by Users &middot; New&nbsp;...",
+    "last_status": "source_incomplete",
+    "source_status": "source_incomplete",
     "source_attempts": 1
   }
 }
