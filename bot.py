@@ -457,7 +457,9 @@ KNOWN_AGGREGATOR_DOMAINS = tuple(KNOWN_AGGREGATOR_DOMAINS) + (
     "grok.com", "chatgpt.com", "chat.openai.com", "claude.ai", "perplexity.ai",
     "gemini.google.com", "copilot.microsoft.com",
     "artjobs.com", "opportuning.art", "emprego.com", "applykite.com",
-    "netlify.app", "boostgrants", "gurt.org.ua", "grants-ua.com", "moma.co.uk", "ukr.net", "artfond.me")
+    "netlify.app", "boostgrants", "gurt.org.ua", "grants-ua.com", "moma.co.uk", "ukr.net", "artfond.me",
+    "dityam.com.ua", "scholarshipclaude.com", "cert-verify.org",
+    "curly.click", "bit.ly", "tinyurl.com", "cutt.ly", "t.ly", "rb.gy", "is.gd", "ow.ly", "goo.gl")
 
 # Домени, які самі по собі НІКОЛИ не є сторінкою конкретного гранту — це
 # папка/диск із файлами, яку бот не вміє надійно розібрати на окремі
