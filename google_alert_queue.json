@@ -2,7 +2,7 @@
   "https://www.pravda.ru/economics/2464950-lhyfe-hydrogen-future-economy/": {
     "title": "Экономика будущего времени: как во Франции строят водородный бизнес на грантах и ...",
     "snippet": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш гранта — 18,6 млн евро — в рамках проекта Green ...",
-    "attempts": 226,
+    "attempts": 227,
     "added": "2026-12-23",
     "rss_html": "На минувшей неделе государственный инвестиционный банк Bpifrance перечислил компании второй транш <b>гранта</b> — 18,6 млн евро — в рамках проекта Green&nbsp;...",
     "last_status": "retry",
@@ -12,69 +12,35 @@
   "https://www.ukr.net/news/details/zhytomyr/121205970.html": {
     "title": "У Житомирській громаді ще вісім родин ветеранів отримають гроші на житло - Ukr.net",
     "snippet": "“На сьогодні забезпечення житлом наших ветеранів — пріоритетна програма Мінветеранів України . Загалом у 2026 році громада отримала субвенції 101, 2 ...",
-    "attempts": 67,
+    "attempts": 68,
     "added": "2026-12-30",
     "rss_html": "“На сьогодні забезпечення житлом наших <b>ветеранів</b> — пріоритетна <b>програма</b> Мінветеранів <b>України</b>. Загалом у 2026 році громада отримала субвенції 101, 2&nbsp;...",
     "search": {
       "at": "2026-12-30",
       "url": null
     },
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 1
-  },
-  "https://www.youtube.com/watch?v=lIEOtaOP-Yc": {
-    "title": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts - YouTube",
-    "snippet": "Appreciating the Naether Youth fellowship at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
-    "attempts": 10,
-    "added": "2027-01-01",
-    "rss_html": "Appreciating the Naether <b>Youth fellowship</b> at Kodaikanal IELC Lochend church #shorts ... This content isn't available. Skip video.",
-    "search": {
-      "at": "2027-01-01",
-      "url": null
-    },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 10
+    "source_attempts": 1
   },
   "https://www.ukr.net/news/details/health/121248377.html": {
     "title": "Українцям нагадали, які медичні пільги передбачені для учасників бойових дій - Ukr.net",
     "snippet": "Законодавством, зокрема Законом України «Про статус ветеранів війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд ...",
-    "attempts": 10,
+    "attempts": 11,
     "added": "2027-01-01",
     "rss_html": "Законодавством, зокрема Законом <b>України</b> «Про статус <b>ветеранів</b> війни, гарантії їх соціального захисту», для учасників бойових дій, передбачено ряд&nbsp;...",
     "search": {
       "at": "2027-01-01",
       "url": null
     },
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
     "source_attempts": 1
-  },
-  "https://project.liga.net/project/spp-development-enerhiia-dlia-krainy/": {
-    "title": "Енергія для країни: 2026 рік SPP Development Ukraine - LIGA.net",
-    "snippet": "... ветеранів . Яким був 2026 рік для SPP Development Ukraine. ... Програма передбачає використання державних освітніх ваучерів, а SPP Development Ukraine ...",
-    "attempts": 10,
-    "added": "2027-01-01",
-    "rss_html": "... <b>ветеранів</b>. Яким був 2026 рік для SPP Development Ukraine. ... <b>Програма</b> передбачає використання державних освітніх ваучерів, а SPP Development Ukraine&nbsp;...",
-    "last_status": "source_unavailable",
-    "source_status": "source_unavailable",
-    "source_attempts": 10
-  },
-  "https://molbuk.ua/ukraine/368988-grant.html": {
-    "title": "Розвивали власну справу: скільки підприємців на Буковині скористалися грантовими ...",
-    "snippet": "Програма \"Власна справа 2.0\" пропонувала різні можливості для ... За програмою \" Грант для ветеранів та членів їхніх родин\" переможцями ...",
-    "attempts": 10,
-    "added": "2027-01-01",
-    "rss_html": "<b>Програма</b> &quot;Власна справа 2.0&quot; пропонувала різні можливості для ... За програмою &quot;<b>Грант</b> для <b>ветеранів</b> та членів їхніх родин&quot; переможцями&nbsp;...",
-    "last_status": "source_incomplete",
-    "source_status": "source_incomplete",
-    "source_attempts": 10
   },
   "https://x.com/MakerereCHUSS/status/2138666473476510101": {
     "title": "PhD fellowship opportunity - Makerere University CHUSS on X",
     "snippet": "PhD fellowship opportunity. Image. View media · Makerere University and 2 others · 3:59 PM · Dec 31, 2026·. 697. Views. 7 reposts, 23 likes, 1 ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "<b>PhD fellowship</b> opportunity. Image. View media &middot; Makerere University and 2 others &middot; 3:59 PM · Dec 31, 2026·. 697. Views. 7 reposts, 23 likes, 1&nbsp;...",
     "search": {
@@ -83,12 +49,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.instagram.com/popular/research-and-innovation-grant-university-of-rochester/": {
     "title": "Research And Innovation Grant University Of Rochester - Instagram",
     "snippet": "Watch short videos about research and innovation grant university of rochester from people around the world.",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "Watch short videos about research and <b>innovation grant</b> university of rochester from people around the world.",
     "search": {
@@ -97,42 +63,42 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://agroportal.ua/ru/news/finansy/granti-na-teplici-mayzhe-syagnuli-650-mln-grn-yaki-regioni-lidiruyut": {
     "title": "Гранты на теплицы достигли почти 650 млн грн: какие регионы лидируют",
     "snippet": "... Украины 2026-2031». агробизнес · Швейцария · гранты · commonClass.img_desktop_alt · Публикации · 01 января 2027, 06:14 315. Испытания 2026- го и планы ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "... Украины 2026-2031». агробизнес &middot; Швейцария &middot; гранты &middot; commonClass.img_desktop_alt &middot; Публикации &middot; 01 января 2027, 06:14 315. Испытания 2026-<b>го</b> и планы&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.studocu.com/in/document/apj-abdul-kalam-technological-university/disaster-management/student-innovation-grant-application-format-for-agritech-project/183153281": {
     "title": "Student Innovation Grant Application Format for Agritech Project - Studocu",
     "snippet": "APPLICATION FOR STUDENT INNOVATION GRANT . Social Impact / Agritech Innovation Project – Academic Year 2026– A. PROJECT AND INSTITUTION DETAILS ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "APPLICATION FOR STUDENT <b>INNOVATION GRANT</b>. Social Impact / Agritech Innovation Project – Academic Year 2026– A. PROJECT AND INSTITUTION DETAILS&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://app.dealroom.co/news/note/hungary-opens-22m-grant-call-for-agricultural-innovation": {
     "title": "Hungary opens $22M grant call for agricultural innovation | Dealroom.co",
     "snippet": "What's the deal? Hungary will begin accepting applications on January 28 for an agricultural innovation grant programme worth HUF 7.7 billion (roughly ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "What's the deal? Hungary will begin accepting applications on January 28 for an agricultural <b>innovation grant</b> programme worth HUF 7.7 billion (roughly&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 9
+    "source_attempts": 10
   },
   "https://www.instagram.com/p/DhpigQNl7cF/": {
     "title": "ARTISTS ' OPEN CALL : A new year, a new opportunity. We are excited to announce Part ...",
     "snippet": "We are excited to announce Part Two of our open call for This Memory - a group exhibition at the beautiful Burgh House in the heart of Hampstead ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "We are excited to announce Part Two of our <b>open call</b> for This Memory - a group <b>exhibition</b> at the beautiful Burgh House in the heart of Hampstead&nbsp;...",
     "search": {
@@ -141,13 +107,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku": {
     "title": "The Solo Show Open Call | ArtConnect",
     "snippet": "Solo Show – Open Call is a curatorial initiative by Uncool Gallery supporting artists through exhibitions, visibility, documentation, ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "Solo Show – <b>Open Call</b> is a curatorial initiative by Uncool Gallery supporting <b>artists</b> through exhibitions, visibility, documentation,&nbsp;...",
     "search": {
@@ -156,65 +122,65 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.designboom.com/art/january-2026-exhibition-radar/": {
     "title": "designboom radar: exhibitions to see around the world this january",
     "snippet": "competitions open call · events promote · design-directory get listed · shop ... exhibition in Europe, with an exhibition design by Atelier Tsuyoshi ...",
-    "attempts": 9,
+    "attempts": 10,
     "added": "2027-01-01",
     "rss_html": "competitions <b>open call</b> &middot; events promote &middot; design-directory get listed &middot; shop ... <b>exhibition</b> in Europe, with an <b>exhibition</b> design by Atelier Tsuyoshi&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 9,
+    "source_attempts": 10,
     "review_notified": true
   },
   "https://www.maltatoday.com.mt/comment/opinions/146363/more_erasmus_for_more_europeans": {
     "title": "More Erasmus+ for more Europeans - MaltaToday",
     "snippet": "We support greater participation by EU candidate countries, including Ukraine and Moldova, because education, training and exchanges can help ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2027-01-01",
     "rss_html": "We support greater participation by EU candidate countries, including <b>Ukraine</b> and Moldova, because education, training and exchanges can help&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://www.rfi.fr/fr/europe/20270101-le-royaume-uni-r%C3%A9int%C3%A8gre-le-programme-erasmus-six-ans-apr%C3%A8s-en-%C3%AAtre-sorti-avec-le-brexit": {
     "title": "Le Royaume-Uni réintègre le programme Erasmus+ , six ans après en être sorti avec le Brexit - RFI",
     "snippet": "Guerre en Ukraine : fragile trêve du Nouvel An, Kiev annonce la mort de trois civils. DIRECT du 31 décembre. Europe. Les envoyés spéciaux américains ...",
-    "attempts": 8,
+    "attempts": 9,
     "added": "2027-01-01",
     "rss_html": "Guerre en <b>Ukraine</b>: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils. DIRECT du 31 décembre. Europe. Les envoyés spéciaux américains&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 8
+    "source_attempts": 9
   },
   "https://galinfo.com.ua/news/fond_energoefektyvnosti_z_2_sichnya_pryzupynyaie_pryyom_zayavok_za_programoyu_energodim_457520": {
     "title": "Фонд енергоефективності з 2 січня призупиняє прийом заявок за програмою \"Енергодім\"",
     "snippet": "Фонд енергоефективності з 2 січня 2027 року тимчасово призупиняє прийом заявок за програмою «Енергодім»: за тиждень ОСББ подали 29 проєктів на 335 ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2027-01-01",
     "rss_html": "Фонд енергоефективності з 2 січня 2027 року тимчасово призупиняє <b>прийом заявок</b> за програмою «Енергодім»: за тиждень ОСББ подали 29 проєктів на 335&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 7,
+    "source_attempts": 8,
     "review_notified": true
   },
   "https://www.berojgarpur.com/tag/phd-fellowship-2027/": {
     "title": "PhD Fellowship 2027 | BEROJGARPUR - B2R - ROJGARPUR",
     "snippet": "PhD Fellowship 2027 · ICHR JRF Notification 2027 Out · Find Dream Job · My Saved Updates (0) · Top Trending Jobs · Top Best Jobs · Most Liked by Users · New ...",
-    "attempts": 7,
+    "attempts": 8,
     "added": "2027-01-01",
     "rss_html": "<b>PhD Fellowship</b> 2027 &middot; ICHR JRF Notification 2027 Out &middot; Find Dream Job &middot; My Saved Updates (0) &middot; Top Trending Jobs &middot; Top Best Jobs &middot; Most Liked by Users &middot; New&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 7
+    "source_attempts": 8
   },
   "https://www.youtube.com/watch?v=PmuPntFcz4g": {
     "title": "Tema Christian Youth Fellowship Live Stream || HALLELUFESTO 2026 - YouTube",
     "snippet": "Tema Christian Youth Fellowship Live Stream || HALLELUFESTO 2026 · Choices for families.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2027-01-01",
     "rss_html": "Tema Christian <b>Youth Fellowship</b> Live Stream || HALLELUFESTO 2026 &middot; Choices for families.",
     "search": {
@@ -223,22 +189,22 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://hiringcafe.com/job/research-grant-specialist-iii-guerin-childrens-pediatric-neuroscience-ztnhwaxc1jyeqk86": {
     "title": "Research Grant Specialist III - Guerin Children's - Pediatric Neuroscience - Full-Time, Hybrid",
     "snippet": "Apply for Research Grant Specialist III - Guerin Children's - Pediatric Neuroscience - Full-Time, Hybrid at Cedars-Sinai in Los Angeles, CA.",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2027-01-01",
     "rss_html": "Apply for <b>Research Grant</b> Specialist III - Guerin Children's - Pediatric Neuroscience - Full-Time, Hybrid at Cedars-Sinai in Los Angeles, CA.",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 5
+    "source_attempts": 6
   },
   "https://www.facebook.com/WinterGardenArtAssociation/posts/your-best-work-deserves-to-be-seen-call-to-artists-top-choice-2027-now-open-were/1833829328752131/": {
     "title": "Call to artists : Top Choice 2027 exhibition at Sobo Gallery in Winter Garden, Florida",
     "snippet": "... open call for artists . Selected artists will have the opportunity to feature their artwork at the Orange County Administration Building, expand ...",
-    "attempts": 5,
+    "attempts": 6,
     "added": "2027-01-01",
     "rss_html": "... <b>open call</b> for <b>artists</b>. Selected <b>artists</b> will have the opportunity to feature their artwork at the Orange County Administration Building, expand&nbsp;...",
     "search": {
@@ -247,57 +213,52 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 5,
+    "source_attempts": 6,
     "review_notified": true
   },
   "https://www.artsume.com/programs/d74efc55-db21-447d-aaed-6f1a6d9bf596": {
     "title": "Call For Artists : SPAM, The Holland Project (due Feb 12) - Artsume",
     "snippet": "Artists will be notified of acceptance on a rolling basis, or no ... SPAIN MUSEUM EXHIBITION 2027 — OPEN CALL . Spain · $40 artist fee · See ...",
-    "attempts": 4,
+    "attempts": 5,
     "added": "2027-01-01",
     "rss_html": "<b>Artists</b> will be notified of acceptance on a rolling basis, or no ... SPAIN MUSEUM <b>EXHIBITION</b> 2027 — <b>OPEN CALL</b>. Spain · $40 artist fee · See&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 4,
+    "source_attempts": 5,
     "review_notified": true
   },
   "https://newsday.co.zw/article/us39m-korea-unicef-climate-grant-to-bolster-social-services-4": {
     "title": "US$39m Korea, Unicef climate grant to bolster social services - NewsDay Zimbabwe",
     "snippet": "THE United Nations Children's Fund (Unicef) and the Korea International Cooperation Agency (KOICA) have signed a landmark US$39 million climate grant ...",
-    "attempts": 3,
+    "attempts": 4,
     "added": "2027-01-01",
     "rss_html": "THE United Nations Children's Fund (Unicef) and the Korea International Cooperation Agency (KOICA) have signed a landmark US$39 million <b>climate grant</b>&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 3
+    "source_attempts": 4
   },
   "https://www.crassh.cam.ac.uk/research/fellowships/global-south-fellowships/": {
     "title": "Check the proposal against the call’s theme",
     "snippet": "Ask yourself whether music or sound is really at the centre of the project. If it is, the form for the CRASSH fellowship is on the official page , and questions go to fellowships@crassh.cam.ac.uk.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-02",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
-  },
-  "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions/": {
-    "title": "3. Woods Hole Summer Student Fellowship",
-    "snippet": "Read the Woods Hole Summer Student Fellowship 2027 guide or check the official application instructions .",
-    "attempts": 0
+    "source_attempts": 2
   },
   "https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp": {
     "title": "Where to submit your application",
     "snippet": "Open the official application page to start. Check the official program details for requirements and updates.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-02",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.instagram.com/p/Dhmlmm-jFU6/": {
     "title": "RSA EARLY CAREER RESEARCH GRANT 2027 (UP TO £11,000 FOR REGIONAL STUDIES ...",
     "snippet": "... research-grant -2027-up-to-11-000-for-regional-studies-research-expressions-of-interest-close-3-march-2027 NEED APPLICATION GUIDANCE? MERIT ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "... <b>research-grant</b>-2027-up-to-11-000-for-regional-studies-research-expressions-of-interest-close-3-march-2027 NEED APPLICATION GUIDANCE? MERIT&nbsp;...",
     "search": {
@@ -306,22 +267,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.artsume.com/programs/8927ed8d-e4de-43ee-90a0-fa4c3c3987ad": {
     "title": "RAUM GEBEN L16, BB Stiftung (due Jan 11) - Artsume",
     "snippet": "... artists . The events take place alongside four exhibitions between ... SPAIN MUSEUM EXHIBITION 2027 — OPEN CALL . Spain · $40 artist fee · See ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "... <b>artists</b>. The events take place alongside four exhibitions between ... SPAIN MUSEUM <b>EXHIBITION</b> 2027 — <b>OPEN CALL</b>. Spain · $40 artist fee · See&nbsp;...",
     "last_status": "source_unavailable",
     "source_status": "source_unavailable",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.youtube.com/watch?v=wYOssoFva84": {
     "title": "Tema Christian Youth Fellowship Live Stream || HALLELUFESTO 2027 - YouTube",
     "snippet": "Tema Christian Youth Fellowship Live Stream || HALLELUFESTO 2027 · Choices for families.",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "Tema Christian <b>Youth Fellowship</b> Live Stream || HALLELUFESTO 2027 &middot; Choices for families.",
     "search": {
@@ -330,12 +292,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://x.com/AusAmbLaos/status/2138530602500628909": {
     "title": "Australian Embassy in Laos on X: \" Through Alumni Innovation Grant , @AustraliaAwards ...",
     "snippet": "Through Alumni Innovation Grant , @AustraliaAwards alumnus Aikeo Koomanivong trained 10 blind and low-vision people in audio production, ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "Through Alumni <b>Innovation Grant</b>, @AustraliaAwards alumnus Aikeo Koomanivong trained 10 blind and low-vision people in audio production,&nbsp;...",
     "search": {
@@ -344,22 +306,23 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3
   },
   "https://www.pressreader.com/uk/the-guardian-g2/20270101/281530823187384": {
     "title": "Joining a studio made me take my art seriously | The Guardian - G2 | PressReader",
     "snippet": "Added to that was the unhelpful belief that a studio was something that only “proper” artists needed. ... open call for an outdoor exhibition . When I ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "Added to that was the unhelpful belief that a studio was something that only “proper” <b>artists</b> needed. ... <b>open call</b> for an outdoor <b>exhibition</b>. When I&nbsp;...",
     "last_status": "source_incomplete",
     "source_status": "source_incomplete",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://www.xhbt.org/open-calls/under-the-sea-iv-moku-art-studio": {
     "title": "Under the Sea online exhibition : ocean art open call | XHBT®",
     "snippet": "Under the Sea IV, Moku Art Studio. Artists worldwide can send up to 5 images about the ocean for an online exhibition . Entry is $25, and the deadline ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "Under the Sea IV, Moku Art Studio. <b>Artists</b> worldwide can send up to 5 images about the ocean for an online <b>exhibition</b>. Entry is $25, and the deadline&nbsp;...",
     "search": {
@@ -368,12 +331,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://opencallforartists.com/listing/1604": {
     "title": "Paid Open Call for Artists & Designers - The Department Store, Las Vegas 2027",
     "snippet": "... artists and transformed into an extraordinary immersive art exhibition . ... Open Call for Artists : Your Gateway to Creative Opportunities. Open Call ...",
-    "attempts": 2,
+    "attempts": 3,
     "added": "2027-01-02",
     "rss_html": "... <b>artists</b> and transformed into an extraordinary immersive art <b>exhibition</b>. ... <b>Open Call</b> for <b>Artists</b>: Your Gateway to Creative Opportunities. <b>Open Call</b>&nbsp;...",
     "search": {
@@ -382,12 +346,13 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 2
+    "source_attempts": 3,
+    "review_notified": true
   },
   "https://artfond.me/en/opportunities/4958-the-welcoming-of-the-whales-ocean-art-open-call": {
     "title": "The Welcoming of the Whales Ocean Art Open Call - ArtFond",
     "snippet": "An open call for ocean-themed artwork at the Ocean Institute in Dana Point, organized by Moku Art Studio in partnership with the Ocean Institute ...",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-02",
     "rss_html": "An <b>open call</b> for ocean-themed artwork at the Ocean Institute in Dana Point, organized by Moku Art Studio in partnership with the Ocean Institute&nbsp;...",
     "search": {
@@ -396,12 +361,12 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.facebook.com/groups/1449761568666138/posts/4106033983038870/": {
     "title": "ECWA YOUTH FELLOWSHIP INTERNATIONAL. (EYFI) - Facebook",
     "snippet": "Log in · ECWA YOUTH FELLOWSHIP INTERNATIONAL. (EYFI) · ECWA YOUTH FELLOWSHIP INTERNATIONAL. (EYFI).",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-02",
     "rss_html": "Log in &middot; ECWA <b>YOUTH FELLOWSHIP</b> INTERNATIONAL. (EYFI) &middot; ECWA <b>YOUTH FELLOWSHIP</b> INTERNATIONAL. (EYFI).",
     "search": {
@@ -410,14 +375,28 @@
     },
     "last_status": "source_unresolved",
     "source_status": "source_unresolved",
-    "source_attempts": 1
+    "source_attempts": 2
   },
   "https://www.ukr.net/ru/news/details/ivano_frankivsk/121253620.html": {
     "title": "В Івано-Франківську ветерани та їхні рідні можуть безоплатно навчитися водіння",
     "snippet": "В Івано-Франківську ветерани війни та члени їхніх сімей мають змогу безкоштовно пройти навчання в автошколі або перепідготовку. Програма допоможе.",
-    "attempts": 1,
+    "attempts": 2,
     "added": "2027-01-02",
     "rss_html": "В Івано-Франківську <b>ветерани</b> війни та члени їхніх сімей мають змогу безкоштовно пройти навчання в автошколі або перепідготовку. <b>Програма</b> допоможе.",
+    "search": {
+      "at": "2027-01-02",
+      "url": null
+    },
+    "last_status": "source_unresolved",
+    "source_status": "source_unresolved",
+    "source_attempts": 2
+  },
+  "https://www.jobleads.com/pt/job/research-grant-in-mathematics-centre-for-mathematics-of-the-university-of-coimbra-cmuc--coimbra--e6d917f29f37581065f4898b57c5611a0": {
+    "title": "Research Grant in Mathematics, Centre for Mathematics of the University of Coimbra (CMUC)",
+    "snippet": "Descrição da oferta de emprego. Call for Research Grant Assignment The University of Coimbra opens a call for the assignment of a research grant , with ...",
+    "attempts": 1,
+    "added": "2027-01-02",
+    "rss_html": "Descrição da oferta de emprego. Call for <b>Research Grant</b> Assignment The University of Coimbra opens a call for the assignment of a <b>research grant</b>, with&nbsp;...",
     "search": {
       "at": "2027-01-02",
       "url": null
